@@ -3,12 +3,52 @@
 
 | 项目 | 内容 |
 | --- | --- |
-| 模组名称 | VSCN Vintage Story 汉化包 |
+| 模组名称 | 中文社区汉化包 |
 | 模组 ID | <code>vscnlangpack</code> |
-| 模组版本 | 26.11.7 |
+| 模组版本 | 26.12.4 |
 | 玩法分类 | 界面、汉化与客户端工具 |
 
-版本号用于核对整合包清单；实际启用情况请以游戏的模组管理界面和服务器要求为准。
+## 使用教程 {#guide}
+
+选用简体中文后重新加载游戏，在手册中查询已安装模组的物品名称。需要更新翻译时可配合汉化包更新器。
+
+## 配置教程 {#settings}
+
+当前版本未发现独立的实例配置文件。
+
+更新选项与[汉化包更新器](/mods/entries/vscnlangpackupdater#settings)共用。
+
+### 包内配置资源
+
+路径相对于模组包。展开文件组查看用途和字段。方括号表示数组元素，星号表示按物品、实体或材料代码分别填写。改动资源补丁后重新加载游戏，并检查对应的配方、物品或世界效果。
+
+<details><summary>assets/vscnlangpack/config/package-record.json</summary>
+
+| 资源文件 | 作用 |
+| --- | --- |
+| <code>assets/vscnlangpack/config/package-record.json</code> | schemaVersion 标记结构，modId 与 packageVersion 标记汉化包，entries 记录所收录翻译。由更新器维护。 |
+
+| 资源中的字段 | 作用 |
+| --- | --- |
+| <code>entries</code> | 收录的翻译登记表。 |
+| <code>entries[].contributors</code> | 参与翻译的贡献者。 |
+| <code>entries[].contributors[].name</code> | 此项定义的名称。 |
+| <code>entries[].contributors[].role</code> | 该贡献者的职责。 |
+| <code>entries[].contributors[].url</code> | 登记的项目地址。 |
+| <code>entries[].isGame</code> | 该条目是否属于游戏本体。 |
+| <code>entries[].modId</code> | 对应模组 ID。 |
+| <code>entries[].path</code> | 译文资源路径。 |
+| <code>entries[].project</code> | 翻译项目名。 |
+| <code>entries[].version</code> | 相应翻译或模组版本。 |
+| <code>modId</code> | 对应模组 ID。 |
+| <code>packageVersion</code> | 汉化包版本。 |
+| <code>schemaVersion</code> | 文件结构版本。 |
+
+</details>
+
+## 聊天指令 {#commands}
+
+此版本未注册独立聊天指令。
 
 [返回模组清单](/mods/)
 <!-- generated:end -->

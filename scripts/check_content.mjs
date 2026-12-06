@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
 import { nav, sidebar } from '../docs/.vitepress/navigation.mjs'
 import { expandCatalogue } from '../docs/.vitepress/theme/nutrition.mjs'
 const read = p => fs.readFileSync(p,'utf8')
@@ -37,8 +38,44 @@ assert.equal(mods.length,JSON.parse(read('scripts/inventory-manifest.json')).len
 assert(mods.every(m=>m.title && m.category!=='待分类的新模组'))
 assert.equal(new Set(mods.map(m=>m.id)).size,mods.length)
 assert(mods.every(m=>Object.keys(m).sort().join(',')==='category,id,name,slug,title,version'))
-assert(read('docs/develop/api.md').includes('1.0.3'))
+assert(read('docs/develop/api.md').includes(mods.find(m=>m.id==='vsslssmod').version))
 assert(read('docs/develop/api.md').includes('RegisterFoodV1'))
+const commandBook=JSON.parse(read('scripts/mod-commands.json'))
+const settings=JSON.parse(read('scripts/pack-settings.json'))
+const entriesIndex=read('docs/admin/commands-full.md')
+const settingsIndex=read('docs/admin/modconfig-inventory.md')
+const slugs=mods.map(m=>m.slug).sort()
+const pages=dir=>fs.readdirSync(dir).filter(n=>n.endsWith('.md')).map(n=>n.slice(0,-3)).sort()
+assert.deepEqual(pages('docs/mods/entries'),slugs)
+assert.deepEqual(Object.keys(settings).sort(),slugs)
+const expectedConfigPages=[]
+for(const mod of slugs) {
+  const entry=read('docs/mods/entries/'+mod+'.md')
+  for(const anchor of ['guide','settings','commands']) assert(entry.includes('{#'+anchor+'}'),mod+' '+anchor)
+  assert(entriesIndex.includes('/mods/entries/'+mod+'#commands)') && settingsIndex.includes('/mods/entries/'+mod+'#settings)'),mod)
+  const commands=commandBook[mod] || []
+  assert.equal(new Set(commands.map(c=>c[0])).size,commands.length,mod)
+  for(const [syntax,role,purpose,example] of commands) {
+    assert(role && purpose && example && example.split(' ')[0]===syntax.split(' ')[0],syntax)
+    assert(!/[<>\[\]]/.test(example),example)
+  }
+  const commandRows=entry.split('{#commands}')[1].split('\n').filter(l=>l.startsWith('| <code>'))
+  assert.equal(commandRows.length,commands.length,mod)
+  for(const d of settings[mod].definitions) assert(d.fields.every(f=>f[4]?.trim()),mod+' world settings')
+  for(const name of settings[mod].assets) {
+    if(name.endsWith('/configlib-patches.json')) continue
+    const fields=settings[mod].resourceFields[name]
+    assert(Object.keys(fields).length && Object.values(fields).every(s=>s.trim()),name)
+  }
+  for(const name of settings[mod].files || []) {
+    const slug=createHash('sha256').update(name).digest('hex').slice(0,12)
+    expectedConfigPages.push(slug)
+    const page=read('docs/reference/configs/'+slug+'.md')
+    const rows=page.split(/\r?\n/).filter(l=>l.startsWith('| <code>'))
+    assert(rows.length && rows.every(l=>/^\| <code>.*<\/code> \| \w+ \| <code>.*<\/code> \| .+ \|$/.test(l)),name)
+  }
+}
+assert.deepEqual(pages('docs/reference/configs'),expectedConfigPages.sort())
 // Public pages and downloads must not expose extraction paths or package evidence.
 const publicFiles=[]
 const walkPublic=dir=>{for(const e of fs.readdirSync(dir,{withFileTypes:true})) {

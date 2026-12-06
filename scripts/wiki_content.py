@@ -36,3 +36,13 @@ def adopt(path):
         text = path.read_text(encoding='utf-8')
         if START not in text:
             path.write_text(START + '\n' + text.rstrip() + '\n' + END + '\n', encoding='utf-8')
+
+
+def prune_generated(directory, current):
+    """Retire obsolete pages only when the entire page belongs to the generator."""
+    for path in directory.glob('*.md'):
+        if path.stem in current:
+            continue
+        text = path.read_text(encoding='utf-8').strip()
+        if text.startswith(START) and text.endswith(END) and text.count(START) == text.count(END) == 1:
+            path.unlink()

@@ -10,7 +10,7 @@
 | --- | --- |
 | SERAPH_GAME_DIR | 游戏安装目录 |
 | SERAPH_MODS_DIR | 整合包 Mods 目录 |
-| SERAPH_MODCONFIG_DIR | 服务器 ModConfig 目录 |
+| SERAPH_MODCONFIG_DIR | 当前实例的 ModConfig 目录 |
 | SERAPH_SURVIVAL_SOURCE | 生存模拟项目目录 |
 
 未设置生存模拟目录时，使用 Wiki 同级的 Seraph Living Survival Simulation 项目。其他输入按命令需要提供；缺失时脚本会明确退出。
@@ -21,8 +21,13 @@
 | npm run asset-catalogue | 营养查询数据、配方与游戏内手册 |
 | npm run source-details | 疾病、属性与身体异常说明 |
 | npm run source-feature-pages | 生存配置含义、当前值与校验 |
-| npm run config-inventory | 配置清单与核心模组配置快照 |
-| npm run config-tables | 配置字段表 |
+| npm run config-inventory 或 npm run config-tables | 从安装包及 ModConfig 重建逐字段说明、当前值、配置教程总表、模组条目和指令索引 |
+
+更换整合包后依次运行 inventory、asset-catalogue、config-tables、source-details、source-feature-pages。模组按包内 modinfo 的 ID 和版本识别。清理整页均由生成器维护的退役条目时，保留有人工正文的页面。
+
+逐项配置释义保存在 `scripts/field-help.json`。模组自带的字段帮助也会参与匹配，未收录的字段会使配置生成报错。实例文件归属、使用端、验证步骤与可选文件结构见 `scripts/mod_settings.py`。包内资源的逐字段释义见 `scripts/resource-field-help.json`，同结构文件共用一张表。先核对读取程序再关联文件，避免收录已卸载版本的状态。过滤私有值后只发布字段表，模组的世界参数和资源清单保存在 `scripts/pack-settings.json`。
+
+每条指令在 `scripts/mod-commands.json` 记录语法、权限、用途和示例。按注册与处理逻辑核对服务端斜线、客户端句点、必选参数和会修改存档的操作。玩家使用教程保存在 `scripts/mod_guides.py`。网站部署直接读取生成后的页面。
 
 generated:start/end 标记内由生成器维护，标记外的正文由人工维护。没有标记的已有页面不会被覆盖，新提取结果写入忽略的 scripts/generated/，审核后再合并。已退役的源码索引与公开来源页不会重新生成。
 

@@ -1,5 +1,5 @@
 <!-- generated:start -->
-# 采集收获：配方与手册
+# 野外食物辨识：配方与手册
 
 [返回资料库](/reference/) · [食物检索](/guide/food-catalogue)
 

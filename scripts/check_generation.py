@@ -10,7 +10,7 @@ def files():
     return {p.relative_to(ROOT).as_posix():digest(p) for p in (ROOT/'docs').rglob('*') if p.is_file() and not any(x in ('dist','cache') for x in p.parts)}
 
 def refresh():
-    for script in ['source_details.py','source_feature_pages.py','site_catalogue.py','asset_catalogue.py']:
+    for script in ['inventory.py','asset_catalogue.py','config_tables.py','source_details.py','source_feature_pages.py']:
         subprocess.run([sys.executable,str(ROOT/'scripts'/script)],cwd=ROOT,check=True)
 
 def main():

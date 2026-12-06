@@ -8,7 +8,36 @@
 | 模组版本 | 1.2.4 |
 | 玩法分类 | 建筑、工业与工艺 |
 
-版本号用于核对整合包清单；实际启用情况请以游戏的模组管理界面和服务器要求为准。
+## 使用教程 {#guide}
+
+先收割干草，再用手册查询草绳以及可用干草代替香蒲的配方。按每批消耗预留捆扎材料。
+
+## 配置教程 {#settings}
+
+当前版本未发现独立的实例配置文件。
+
+### 包内配置资源
+
+路径相对于模组包。展开文件组查看用途和字段。方括号表示数组元素，星号表示按物品、实体或材料代码分别填写。改动资源补丁后重新加载游戏，并检查对应的配方、物品或世界效果。
+
+<details><summary>assets/grasstoropes/config/toolsmith/parts/bindings/bindings-grasstoropes.json</summary>
+
+| 资源文件 | 作用 |
+| --- | --- |
+| <code>assets/grasstoropes/config/toolsmith/parts/bindings/bindings-grasstoropes.json</code> | 登记可用的绑扎件，用 id 和属性标签关联部件、模型、纹理及属性组。 |
+
+| 资源中的字段 | 作用 |
+| --- | --- |
+| <code>[].bindingShapePath</code> | 绑扎件使用的模型路径。 |
+| <code>[].bindingStatTag</code> | 指定绑扎件引用的属性组。 |
+| <code>[].bindingTextureOverride</code> | 覆盖绑扎件默认纹理。 |
+| <code>[].id</code> | 供其他条目引用的标识。 |
+
+</details>
+
+## 聊天指令 {#commands}
+
+此版本未注册独立聊天指令。
 
 [配方与游戏内手册](/reference/recipes/grasstoropes)
 

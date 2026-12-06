@@ -1,6 +1,6 @@
 # 指令与排障
 
-下表为常用入口，完整参数、权限和效果分别见[文明模拟](/guide/civilization)、[文明补丁](/guide/patches)及[生存模拟](/guide/survival)。文明模拟的 `/vscncs` 是 `/vsscsmod` 的兼容别名；文明管理员命令需要 `controlserver` 权限或由服务器控制台执行。
+按模组查询玩家、客户端与管理员可用的全部入口，见[整合包指令参考](/admin/commands-full)。下表列出核心模组常用操作。文明模拟的 `/vscncs` 是 `/vsscsmod` 的兼容别名；文明管理员命令需要 `controlserver` 权限或由服务器控制台执行。
 
 | 场景 | 指令 | 对象与用途 |
 | --- | --- | --- |

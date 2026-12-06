@@ -11,7 +11,7 @@
     "build": "vitepress build docs",
     "preview": "vitepress preview docs",
     "inventory": "python scripts/inventory.py",
-    "config-inventory": "python scripts/config_inventory.py && python scripts/seraph_installed_configs.py",
+    "config-inventory": "python scripts/config_tables.py",
     "asset-catalogue": "python scripts/asset_catalogue.py",
     "source-details": "python scripts/source_details.py",
     "source-feature-pages": "python scripts/source_feature_pages.py",

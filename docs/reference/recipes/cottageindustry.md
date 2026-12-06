@@ -181,7 +181,48 @@ Animals are living beings and need to eat. As an animal works, the food it has e
 
 提示：最早存入的粮食会优先排出。
 
-## 手册 7：杠杆压榨机
+## 手册 7：家庭工坊游戏内手册 7
+
+本章节在当前可读取语言资源中没有中文正文。相关材料和加工条件可在下方中文配方摘要查询；原文保留供核对。
+
+<details><summary>查看手册原文</summary>
+
+
+High Bloomery
+
+Bricks, rust, ash
+
+A high bloomery smelts everything a bloomery can, in bulk. The high bloomery is a tall stone furnace that is 5 blocks wide, 5 blocks deep, and can be upwards of 7 blocks tall.
+
+Building
+
+Place the  [handbook://block-cottageindustry:highbloomery-hearth-granite-north] High bloomery hearth in a clear 5x5 space. Next, you will need to add  [handbook://block-cottageindustry:highbloomery-section1-granite-north] High bloomery shaft sections. Each section adds 16 blooms of capacity. Each high bloomery needs at least one shaft section, but can take as many as 4 sections. To finish the main structure, you must place a  [handbook://block-cottageindustry:highbloomery-throat1-granite-north] High bloomery capstone over the final section. Each piece is crafted from stone bricks and refractory bricks; better bricks are needed in much smaller amounts. Tier 3 bricks are not required, but they take far fewer than tier 2, and tier 2 far fewer than tier 1. To complete the structure, you will need to place an  [handbook://block-cokeovendoor-closed-north] iron hatch door at the High Bloomery entrance niche.
+
+Great bellows
+
+The  [handbook://block-cottageindustry:highbloomerybellows-east] Great bellows are required to reach high smelting temperatures in the high bloomery. They are 3 blocks wide, 3 blocks deep, and 3 blocks tall. Place great bellows against the side or back wall of the hearth. Connect the structure to any mechanical power, such as a  [handbook://block-cottageindustry:largewaterwheel-clean-north] large water wheel, windmill or  [handbook://craftinginfo-animalpower] animal sweep. The faster the axle turns, the stronger the air blast and thus hotter. Only one great bellows is needed.
+
+Charging
+
+Climb to the top of the high bloomery and use rightmouse on the mouth to add smeltables, and ctrl + rightmouse to add many. Fuel goes in the same way.
+
+Only one kind of smeltable can be in the furnace at a time. While the furnace is not lit, using shift + rightmouse with an empty hand takes things back out. Items can be added while the high bloomery is actively running.
+
+Firing
+
+To start the process, a good practice is to preheat the high bloomery using firewood, though it is not mandatory to do this. To light the high bloomery, use shift + rightmouse using a torch. Once up to temperature, you may switch to other fuel sources, such as charcoal, or simply using charcoal for the entire duration. The fuel you choose is determined by what temperature you need. Without the bellows installed the fire still burns and eats fuel, but high temperature items, such as iron, will not smelt. Lime is the exception.
+
+An open hatch lets heat out. The furnace still works, but heats and smelts more slowly and burns more fuel. It is also worth noting the furnace itself takes a while to cool off. Using the furnace around the clock greatly reduces fuel costs.
+
+Harvesting
+
+Once the raw resources are processed, you may take them out of the high bloomery through the front iron hatch door, be careful, the items may be hot. Nothing can be taken out of the bloomery until all the ore is smelted. Iron comes out as one large iron bloom; other products come out as they are. The large bloom is too large to work by hand. Place a  [handbook://item-cottageindustry:ironbloom-large] large iron bloom on an anvil under a helve hammer to break it into  [handbook://item-ironbloom] iron blooms.
+
+Tip: The bloomery looks hungry, maybe you should push your friends into it? Maybe not. That's probably a bad idea come to think of it.
+
+</details>
+
+## 手册 8：杠杆压榨机
 
 
 杠杆压榨机
@@ -208,7 +249,7 @@ Animals are living beings and need to eat. As an animal works, the food it has e
 
 提示：压榨用过的布取回时都会变成 [handbook://item-cottageindustry:soiledcloth] 脏布。脏布在腐烂前仍可继续用于压榨，也可以拿去堆肥，或放入水中洗回普通布料。
 
-## 手册 8：磨盘
+## 手册 9：磨盘
 
 
 磨盘
@@ -239,7 +280,7 @@ Animals are living beings and need to eat. As an animal works, the food it has e
 
 提示：在服务器上，这套磨盘不会丢失物品；普通石磨则可能在玩家远离时丢失产物，这是原版掉落物存在的问题。
 
-## 手册 9：石制水果碾磨机
+## 手册 10：石制水果碾磨机
 
 
 石制水果碾磨机
@@ -256,7 +297,7 @@ Animals are living beings and need to eat. As an animal works, the food it has e
 
 空手按shift + rightmouse取出富含果汁的果泥，再放入 [handbook://block-fruitpress-ns] 榨汁机或 [handbook://block-cottageindustry:leverpress-north] 杠杆压榨机压榨。碾磨后的果泥比完整水果能多榨出一些果汁。
 
-## 手册 10：货物储存容器
+## 手册 11：货物储存容器
 
 
 货物储存容器
@@ -273,7 +314,7 @@ Animals are living beings and need to eat. As an animal works, the food it has e
 
 利用机器并合理布置设施，可以自动装填或倒空许多此类容器。它们可以沿 [handbook://block-cottageindustry:cellarskid-north-legs] 地窖滑道滑下，在失去足够速度的位置停下并堆积。如果 [handbook://block-cottageindustry:sack] 麻袋滑过 [handbook://item-cottageindustry:millhopper] 磨坊漏斗，袋中物品会倒入漏斗，之后需要处理留下的空袋。由机器直接装填的容器，如果正下方有滑道，装满后就会从机器落到滑道上。
 
-## 手册 11：木槽与踩果池
+## 手册 12：木槽与踩果池
 
 
 木槽与踩果池
@@ -295,6 +336,37 @@ Animals are living beings and need to eat. As an animal works, the food it has e
 木槽和石制踩果池也能处理需要液体的配方。许多木桶配方，例如鞣革、染色和制作媒染剂，都可以在这里批量完成。先用桶倒入液体，再加入兽皮、布料、原木或其他材料。槽体信息会显示还缺多少液体或物品。两者比例合适后，就会自动开始浸泡。
 
 提示：露天的木槽或踩果池会积存雨水，可能稀释甚至毁掉正在浸泡的材料。使用时请在上方搭好屋顶。
+
+## 手册 13：家庭工坊游戏内手册 13
+
+本章节在当前可读取语言资源中没有中文正文。相关材料和加工条件可在下方中文配方摘要查询；原文保留供核对。
+
+<details><summary>查看手册原文</summary>
+
+
+Weathering Rack
+
+Left out in the rain
+
+A  [handbook://block-cottageindustry:weatheringrack-ns] Weathering rack "ages" building materials in bulk. Items placed on the 1x1 rack will weather through different block variants over time when exposed to rain. A simple way to visualize the chain is as follows: Oak log -&gt; aged log -&gt; debarked aged log -&gt; very aged debarked log -&gt; rotten debarked log -&gt; very rotten debarked log -&gt; rot.
+
+Loading
+
+Use rightmouse to add one item and ctrl + rightmouse to add a stack. A rack holds one kind of item at a time, up to 2 full stacks. Using an empty hand, rightmouse removes one item and ctrl + rightmouse removes a stack. Breaking the rack drops everything on it.
+
+Block variants
+
+Only the base materials can be aged. Things made from aged materials, such as ladders or bookshelves, cannot go on the rack. Each material follows its own aging steps and turns to rot after its last step.
+
+Rain
+
+The rack needs open sky above it; snow does not count. Each step needs its rain first, then the rain has to stop for the step to cure. Rain during the cure sets it back to waiting for the rain to stop. Once cured, the material stays as it is until the next rain and cure. The further along the chain, the more rain each step needs: the first step takes about a day of steady rain, the rotten steps several days. Light rain takes longer. A roof over the rack keeps the rain off, but what has already had its rain still cures. Rain that falls while you are away still counts when you come back.
+
+While it is raining, the rack shows how many more hours of rain are needed. When it is dry, it shows how many more days of rain are needed, or how long until the cure is done.
+
+Tip: Take your materials off once they look right. Anything left on the rack keeps aging until it becomes rot, which you can put in a  [handbook://craftinginfo-compostbay] compost bay.
+
+</details>
 
 ## 配方清单
 
@@ -886,6 +958,71 @@ FPF	_N_	F_F
     "output": {
       "type": "block",
       "code": "cottageindustry:fermentationsilo-stilts-north"
+    }
+  }
+]
+```
+
+</details>
+
+</details>
+
+<details><summary>变体材料（按代码匹配） · forgehearth</summary>
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 P | 变体材料（按代码匹配）<br><code>game:rockpolished-*</code> | 未声明；按配方类型判定 | 允许变体：['granite', 'andesite', 'basalt', 'limestone', 'sandstone', 'peridotite'] |
+| 投入 C | 变体材料（按代码匹配）<br><code>game:cobblestone-*</code> | 未声明；按配方类型判定 | 允许变体：['granite', 'andesite', 'basalt', 'limestone', 'sandstone', 'peridotite'] |
+| 产物 | 变体材料（按代码匹配）<br><code>cottageindustry:forgehearth-{rock}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+P_P	C_C	CCC
+```
+
+<details><summary>技术说明：完整配方</summary>
+
+
+```json
+[
+  {
+    "ingredientPattern": "P_P\tC_C\tCCC",
+    "ingredients": {
+      "P": {
+        "type": "block",
+        "code": "game:rockpolished-*",
+        "name": "rock",
+        "allowedVariants": [
+          "granite",
+          "andesite",
+          "basalt",
+          "limestone",
+          "sandstone",
+          "peridotite"
+        ]
+      },
+      "C": {
+        "type": "block",
+        "code": "game:cobblestone-*",
+        "name": "rock",
+        "allowedVariants": [
+          "granite",
+          "andesite",
+          "basalt",
+          "limestone",
+          "sandstone",
+          "peridotite"
+        ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "cottageindustry:forgehearth-{rock}"
     }
   }
 ]
@@ -1620,6 +1757,602 @@ F_
     "output": {
       "type": "block",
       "code": "cottageindustry:haystack"
+    }
+  }
+]
+```
+
+</details>
+
+</details>
+
+<details><summary>变体材料（按代码匹配）、名称未汉化（见物品代码） · highbloomery</summary>
+
+**方案 1**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:stonebrick-*</code> | 8 | 允许变体：['granite', 'andesite', 'basalt', 'limestone', 'sandstone', 'peridotite'] |
+| 投入 R | 一级耐火砖块<br><code>game:refractorybricks-good-tier1</code> | 64 | 未声明附加限制 |
+| 投入 P | 铁板<br><code>game:metalplate-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 变体材料（按代码匹配）<br><code>cottageindustry:highbloomery-hearth-{rock}-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+SSS	SRS	SPS
+```
+
+**方案 2**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:stonebrick-*</code> | 6 | 允许变体：['granite', 'andesite', 'basalt', 'limestone', 'sandstone', 'peridotite'] |
+| 投入 R | 一级耐火砖块<br><code>game:refractorybricks-good-tier1</code> | 32 | 未声明附加限制 |
+| 投入 N | 铁钉子和垫片<br><code>game:metalnailsandstrips-iron</code> | 2 | 未声明附加限制 |
+| 产物 | 变体材料（按代码匹配）<br><code>cottageindustry:highbloomery-section1-{rock}-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+SSS	SRS	SNS
+```
+
+**方案 3**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:stonebrick-*</code> | 4 | 允许变体：['granite', 'andesite', 'basalt', 'limestone', 'sandstone', 'peridotite'] |
+| 投入 R | 一级耐火砖块<br><code>game:refractorybricks-good-tier1</code> | 16 | 未声明附加限制 |
+| 投入 P | 铁板<br><code>game:metalplate-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 变体材料（按代码匹配）<br><code>cottageindustry:highbloomery-throat1-{rock}-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+SPS	SRS	SSS
+```
+
+**方案 4**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:stonebrick-*</code> | 8 | 允许变体：['granite', 'andesite', 'basalt', 'limestone', 'sandstone', 'peridotite'] |
+| 投入 R | 二级耐火砖块<br><code>game:refractorybricks-good-tier2</code> | 32 | 未声明附加限制 |
+| 投入 P | 铁板<br><code>game:metalplate-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 变体材料（按代码匹配）<br><code>cottageindustry:highbloomery-hearth-{rock}-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+SSS	SRS	SPS
+```
+
+**方案 5**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:stonebrick-*</code> | 6 | 允许变体：['granite', 'andesite', 'basalt', 'limestone', 'sandstone', 'peridotite'] |
+| 投入 R | 二级耐火砖块<br><code>game:refractorybricks-good-tier2</code> | 16 | 未声明附加限制 |
+| 投入 N | 铁钉子和垫片<br><code>game:metalnailsandstrips-iron</code> | 2 | 未声明附加限制 |
+| 产物 | 变体材料（按代码匹配）<br><code>cottageindustry:highbloomery-section1-{rock}-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+SSS	SRS	SNS
+```
+
+**方案 6**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:stonebrick-*</code> | 4 | 允许变体：['granite', 'andesite', 'basalt', 'limestone', 'sandstone', 'peridotite'] |
+| 投入 R | 二级耐火砖块<br><code>game:refractorybricks-good-tier2</code> | 8 | 未声明附加限制 |
+| 投入 P | 铁板<br><code>game:metalplate-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 变体材料（按代码匹配）<br><code>cottageindustry:highbloomery-throat1-{rock}-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+SPS	SRS	SSS
+```
+
+**方案 7**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:stonebrick-*</code> | 8 | 允许变体：['granite', 'andesite', 'basalt', 'limestone', 'sandstone', 'peridotite'] |
+| 投入 R | 三级耐火砖块<br><code>game:refractorybricks-good-tier3</code> | 16 | 未声明附加限制 |
+| 投入 P | 铁板<br><code>game:metalplate-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 变体材料（按代码匹配）<br><code>cottageindustry:highbloomery-hearth-{rock}-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+SSS	SRS	SPS
+```
+
+**方案 8**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:stonebrick-*</code> | 6 | 允许变体：['granite', 'andesite', 'basalt', 'limestone', 'sandstone', 'peridotite'] |
+| 投入 R | 三级耐火砖块<br><code>game:refractorybricks-good-tier3</code> | 8 | 未声明附加限制 |
+| 投入 N | 铁钉子和垫片<br><code>game:metalnailsandstrips-iron</code> | 2 | 未声明附加限制 |
+| 产物 | 变体材料（按代码匹配）<br><code>cottageindustry:highbloomery-section1-{rock}-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+SSS	SRS	SNS
+```
+
+**方案 9**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:stonebrick-*</code> | 4 | 允许变体：['granite', 'andesite', 'basalt', 'limestone', 'sandstone', 'peridotite'] |
+| 投入 R | 三级耐火砖块<br><code>game:refractorybricks-good-tier3</code> | 4 | 未声明附加限制 |
+| 投入 P | 铁板<br><code>game:metalplate-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 变体材料（按代码匹配）<br><code>cottageindustry:highbloomery-throat1-{rock}-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+SPS	SRS	SSS
+```
+
+**方案 10**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 变体材料（按代码匹配）<br><code>game:debarkedlog-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 B | 大型风箱<br><code>game:bellows-large-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 A | 木制传动轴<br><code>game:woodenaxle-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 P | 铁板<br><code>game:metalplate-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>cottageindustry:highbloomerybellows-east</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LBL	APA	LBL
+```
+
+<details><summary>技术说明：完整配方</summary>
+
+
+```json
+[
+  {
+    "ingredientPattern": "SSS\tSRS\tSPS",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:stonebrick-*",
+        "name": "rock",
+        "allowedVariants": [
+          "granite",
+          "andesite",
+          "basalt",
+          "limestone",
+          "sandstone",
+          "peridotite"
+        ],
+        "quantity": 8
+      },
+      "R": {
+        "type": "block",
+        "code": "game:refractorybricks-good-tier1",
+        "quantity": 64
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "cottageindustry:highbloomery-hearth-{rock}-north"
+    }
+  },
+  {
+    "ingredientPattern": "SSS\tSRS\tSNS",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:stonebrick-*",
+        "name": "rock",
+        "allowedVariants": [
+          "granite",
+          "andesite",
+          "basalt",
+          "limestone",
+          "sandstone",
+          "peridotite"
+        ],
+        "quantity": 6
+      },
+      "R": {
+        "type": "block",
+        "code": "game:refractorybricks-good-tier1",
+        "quantity": 32
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-iron",
+        "quantity": 2
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "cottageindustry:highbloomery-section1-{rock}-north"
+    }
+  },
+  {
+    "ingredientPattern": "SPS\tSRS\tSSS",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:stonebrick-*",
+        "name": "rock",
+        "allowedVariants": [
+          "granite",
+          "andesite",
+          "basalt",
+          "limestone",
+          "sandstone",
+          "peridotite"
+        ],
+        "quantity": 4
+      },
+      "R": {
+        "type": "block",
+        "code": "game:refractorybricks-good-tier1",
+        "quantity": 16
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "cottageindustry:highbloomery-throat1-{rock}-north"
+    }
+  },
+  {
+    "ingredientPattern": "SSS\tSRS\tSPS",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:stonebrick-*",
+        "name": "rock",
+        "allowedVariants": [
+          "granite",
+          "andesite",
+          "basalt",
+          "limestone",
+          "sandstone",
+          "peridotite"
+        ],
+        "quantity": 8
+      },
+      "R": {
+        "type": "block",
+        "code": "game:refractorybricks-good-tier2",
+        "quantity": 32
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "cottageindustry:highbloomery-hearth-{rock}-north"
+    }
+  },
+  {
+    "ingredientPattern": "SSS\tSRS\tSNS",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:stonebrick-*",
+        "name": "rock",
+        "allowedVariants": [
+          "granite",
+          "andesite",
+          "basalt",
+          "limestone",
+          "sandstone",
+          "peridotite"
+        ],
+        "quantity": 6
+      },
+      "R": {
+        "type": "block",
+        "code": "game:refractorybricks-good-tier2",
+        "quantity": 16
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-iron",
+        "quantity": 2
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "cottageindustry:highbloomery-section1-{rock}-north"
+    }
+  },
+  {
+    "ingredientPattern": "SPS\tSRS\tSSS",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:stonebrick-*",
+        "name": "rock",
+        "allowedVariants": [
+          "granite",
+          "andesite",
+          "basalt",
+          "limestone",
+          "sandstone",
+          "peridotite"
+        ],
+        "quantity": 4
+      },
+      "R": {
+        "type": "block",
+        "code": "game:refractorybricks-good-tier2",
+        "quantity": 8
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "cottageindustry:highbloomery-throat1-{rock}-north"
+    }
+  },
+  {
+    "ingredientPattern": "SSS\tSRS\tSPS",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:stonebrick-*",
+        "name": "rock",
+        "allowedVariants": [
+          "granite",
+          "andesite",
+          "basalt",
+          "limestone",
+          "sandstone",
+          "peridotite"
+        ],
+        "quantity": 8
+      },
+      "R": {
+        "type": "block",
+        "code": "game:refractorybricks-good-tier3",
+        "quantity": 16
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "cottageindustry:highbloomery-hearth-{rock}-north"
+    }
+  },
+  {
+    "ingredientPattern": "SSS\tSRS\tSNS",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:stonebrick-*",
+        "name": "rock",
+        "allowedVariants": [
+          "granite",
+          "andesite",
+          "basalt",
+          "limestone",
+          "sandstone",
+          "peridotite"
+        ],
+        "quantity": 6
+      },
+      "R": {
+        "type": "block",
+        "code": "game:refractorybricks-good-tier3",
+        "quantity": 8
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-iron",
+        "quantity": 2
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "cottageindustry:highbloomery-section1-{rock}-north"
+    }
+  },
+  {
+    "ingredientPattern": "SPS\tSRS\tSSS",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:stonebrick-*",
+        "name": "rock",
+        "allowedVariants": [
+          "granite",
+          "andesite",
+          "basalt",
+          "limestone",
+          "sandstone",
+          "peridotite"
+        ],
+        "quantity": 4
+      },
+      "R": {
+        "type": "block",
+        "code": "game:refractorybricks-good-tier3",
+        "quantity": 4
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "cottageindustry:highbloomery-throat1-{rock}-north"
+    }
+  },
+  {
+    "ingredientPattern": "LBL\tAPA\tLBL",
+    "ingredients": {
+      "L": {
+        "type": "block",
+        "code": "game:debarkedlog-*-ud"
+      },
+      "B": {
+        "type": "block",
+        "code": "game:bellows-large-*"
+      },
+      "A": {
+        "type": "block",
+        "code": "game:woodenaxle-*"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "cottageindustry:highbloomerybellows-east"
+    }
+  }
+]
+```
+
+</details>
+
+</details>
+
+<details><summary>名称未汉化（见物品代码） · largebellows</summary>
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-{metal}</code> | 4 | 未声明附加限制 |
+| 投入 L | 皮革<br><code>game:leather-normal-plain</code> | 8 | 未声明附加限制 |
+| 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 8 | 排除变体：['agedebony', 'rottenebony'] |
+| 产物 | 名称未汉化（见物品代码）<br><code>game:bellows-large-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+NNN	LLL	PPP
+```
+
+<details><summary>技术说明：完整配方</summary>
+
+
+```json
+[
+  {
+    "ingredientPattern": "NNN\tLLL\tPPP",
+    "ingredients": {
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-{metal}",
+        "quantity": 4
+      },
+      "L": {
+        "type": "item",
+        "code": "game:leather-normal-plain",
+        "quantity": 8
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-*",
+        "name": "wood",
+        "quantity": 8,
+        "skipVariants": [
+          "agedebony",
+          "rottenebony"
+        ]
+      }
+    },
+    "allowedVariants": {
+      "metal": [
+        "copper",
+        "blackbronze",
+        "tinbronze",
+        "bismuthbronze",
+        "iron",
+        "silver",
+        "gold",
+        "meteoriciron",
+        "steel",
+        "electrum"
+      ]
+    },
+    "width": 3,
+    "height": 3,
+    "name": "large bellows",
+    "output": {
+      "type": "block",
+      "code": "game:bellows-large-north"
     }
   }
 ]
@@ -2408,6 +3141,57 @@ SSS	PNP	PPP
 
 </details>
 
+<details><summary>名称未汉化（见物品代码） · pushbeam</summary>
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 F | 木柴<br><code>game:firewood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 排除变体：['copper'] |
+| 产物 | 名称未汉化（见物品代码）<br><code>cottageindustry:pushbeam</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：1。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+FNF
+```
+
+<details><summary>技术说明：完整配方</summary>
+
+
+```json
+[
+  {
+    "ingredientPattern": "FNF",
+    "ingredients": {
+      "F": {
+        "type": "item",
+        "code": "game:firewood"
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-*",
+        "name": "metal",
+        "skipVariants": [
+          "copper"
+        ]
+      }
+    },
+    "width": 3,
+    "height": 1,
+    "output": {
+      "type": "item",
+      "code": "cottageindustry:pushbeam"
+    }
+  }
+]
+```
+
+</details>
+
+</details>
+
 <details><summary>麻袋 · sack</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
@@ -2608,6 +3392,147 @@ B_B	B_B	BBB
     "output": {
       "type": "block",
       "code": "cottageindustry:lagar-{rock}"
+    }
+  }
+]
+```
+
+</details>
+
+</details>
+
+<details><summary>名称未汉化（见物品代码） · weatheringrack</summary>
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 干草叉<br><code>cottageindustry:pitchfork</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
+| 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>cottageindustry:weatheringrack-ns</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+S_S	SFS	PPP
+```
+
+<details><summary>技术说明：完整配方</summary>
+
+
+```json
+[
+  {
+    "ingredientPattern": "S_S\tSFS\tPPP",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      },
+      "F": {
+        "type": "item",
+        "code": "cottageindustry:pitchfork",
+        "isTool": true,
+        "toolDurabilityCost": 4
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-*"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "cottageindustry:weatheringrack-ns",
+      "quantity": 1
+    }
+  }
+]
+```
+
+</details>
+
+</details>
+
+<details><summary>名称未汉化（见物品代码） · wickerbasket</summary>
+
+**方案 1**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 香蒲<br><code>game:cattailtops</code> | 2 | 未声明附加限制 |
+| 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>cottageindustry:wickerbasket</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LSL	L_L	LLL
+```
+
+**方案 2**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 纸莎草<br><code>game:papyrustops</code> | 2 | 未声明附加限制 |
+| 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>cottageindustry:wickerbasket</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LSL	L_L	LLL
+```
+
+<details><summary>技术说明：完整配方</summary>
+
+
+```json
+[
+  {
+    "ingredientPattern": "LSL\tL_L\tLLL",
+    "ingredients": {
+      "L": {
+        "type": "item",
+        "code": "game:cattailtops",
+        "quantity": 2
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "cottageindustry:wickerbasket"
+    }
+  },
+  {
+    "ingredientPattern": "LSL\tL_L\tLLL",
+    "ingredients": {
+      "L": {
+        "type": "item",
+        "code": "game:papyrustops",
+        "quantity": 2
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "cottageindustry:wickerbasket"
     }
   }
 ]

@@ -19,7 +19,7 @@
 | [雕刻工具](/reference/recipes/chiseltools) | 56 | 1 |
 | [铸币](/reference/recipes/coinage) | 10 | 1 |
 | [舒适床铺](/reference/recipes/comfybeds) | 9 | 0 |
-| [家庭工坊](/reference/recipes/cottageindustry) | 26 | 11 |
+| [家庭工坊](/reference/recipes/cottageindustry) | 32 | 13 |
 | [季节温度](/reference/recipes/dynamicseasonaltemperature) | 1 | 0 |
 | [信封与邮件](/reference/recipes/envelopes) | 13 | 1 |
 | [野马](/reference/recipes/equusferus) | 3 | 0 |
@@ -27,14 +27,14 @@
 | [农业改造](/reference/recipes/farmingrevamped) | 1 | 1 |
 | [盐田](/reference/recipes/fieldsofsalt) | 5 | 1 |
 | [食物架](/reference/recipes/foodshelves) | 32 | 1 |
-| [采集收获](/reference/recipes/foragersgamble) | 2 | 0 |
-| [蜂箱与养蜂](/reference/recipes/fromgoldencombs) | 11 | 3 |
+| [野外食物辨识](/reference/recipes/foragersgamble) | 2 | 0 |
 | [上釉陶罐](/reference/recipes/glazedpots) | 11 | 0 |
 | [草绳工艺](/reference/recipes/grasstoropes) | 14 | 0 |
+| [双马耕犁](/reference/recipes/horseplow) | 2 | 1 |
 | [纺纱与纤维工艺](/reference/recipes/spinningwheel) | 10 | 4 |
 | [皮革加工](/reference/recipes/hideracks) | 5 | 1 |
 | [沉浸地图](/reference/recipes/immersivemaps) | 6 | 1 |
-| [无脊椎动物养殖](/reference/recipes/invfarming) | 0 | 1 |
+| [休耕与复耕](/reference/recipes/invfarming) | 0 | 1 |
 | [旅行与移动](/reference/recipes/jaunt) | 1 | 0 |
 | [家具](/reference/recipes/kevinsfurniture) | 21 | 0 |
 | [伐木与原木加工](/reference/recipes/loggingmod) | 0 | 1 |
@@ -48,8 +48,8 @@
 | [海浪](/reference/recipes/roughseas) | 6 | 6 |
 | [乡野烹饪](/reference/recipes/rusticcookery) | 4 | 0 |
 | [脚手架](/reference/recipes/scaffolding) | 1 | 0 |
-| [书写](/reference/recipes/scribe) | 11 | 9 |
-| [生存模拟](/reference/recipes/vsslssmod) | 12 | 18 |
+| [生存模拟](/reference/recipes/vsslssmod) | 16 | 22 |
+| [文明兼容补丁](/reference/recipes/vsscpmod) | 1 | 0 |
 | [技能成长](/reference/recipes/seraphleveling) | 0 | 1 |
 | [造船](/reference/recipes/shipwright) | 15 | 1 |
 | [锻造改进](/reference/recipes/smithingplusplus) | 9 | 1 |
@@ -59,15 +59,20 @@
 | [采石工艺](/reference/recipes/stonequarryrepckfipil) | 10 | 3 |
 | [生存补充](/reference/recipes/survivalcomplements) | 25 | 0 |
 | [酒杯与高脚杯](/reference/recipes/tankardsandgoblets) | 8 | 0 |
-| [工具锻造](/reference/recipes/toolsmith) | 44 | 7 |
+| [工具锻造](/reference/recipes/toolsmith) | 17 | 7 |
 | [灰烬材料](/reference/recipes/ashes) | 7 | 0 |
 | [经济系统](/reference/recipes/vinconomy) | 21 | 0 |
 | [绘画画布](/reference/recipes/vintagecanvas) | 22 | 5 |
 | [乐器扩展](/reference/recipes/vsinstrumentsreduxexpansionc) | 39 | 0 |
 | [束缚交互](/reference/recipes/vsrestraints) | 4 | 0 |
 | [屋顶建造](/reference/recipes/vsroofing) | 0 | 2 |
-| [火箭矢](/reference/recipes/vscnfirearrows) | 0 | 1 |
-| [绳索交互](/reference/recipes/vscnroping) | 2 | 1 |
 | [乐器](/reference/recipes/vsinstrumentsredux) | 15 | 0 |
 | [野生种植](/reference/recipes/wildfarmingfork) | 12 | 1 |
+
+## 安装包中未能读取的条目
+
+| 模组 | 资源文件 | 对本资料库的影响 |
+| --- | --- | --- |
+| 长期储存食品 | <code>assets/pemmican/itemtypes/food/cookedvegetable.json</code> | 文件结尾缺少完整的 JSON 结构，食物表无法从此文件取得物品及其营养定义。 |
+| 酒杯与高脚杯 | <code>assets/tankardsandgoblets/recipes/grid/alcoholbandage.json</code> | 文件结尾缺少完整的 JSON 结构，配方表缺少此文件的材料和产物。 |
 <!-- generated:end -->

@@ -1,135 +1,114 @@
 <!-- generated:start -->
-# 全部整合包配置表
+# 整合包配置字段表
 
-逐文件展开当前服务器配置快照的全部叶子字段，数组使用从 0 开始的索引。这里是文件中的实际值，不是作者默认值；含义未核实的字段保留原名与当前值。
+已收录 **104** 份实例文件，共 **4972** 行。按模组查可选文件、世界设置与包内参数，见[配置教程总表](/admin/modconfig-inventory)。
 
-认证字段、玩家身份列表和连接地址保留字段位置并隐藏值。配置改变后是否需要重启，应按模组加载流程判断；文明主配置的热重载不能用于其他模组。
+当前值来自这个整合包实例的 `ModConfig`。点击文件名可查每项设置的作用、类型、实例值及验证步骤。玩家标识、认证信息、设备名称和连接地址已隐藏。
 
-| 配置文件 | 字段数 | 状态 |
-| --- | ---: | --- |
-| [aculinaryartillery.json](/reference/configs/78e5191d92b2) | 6 | 完整字段表 |
-| [betterhandbook.json](/reference/configs/a630a4a23bdd) | 18 | 完整字段表 |
-| [BetterNails.json](/reference/configs/f91785ad132e) | 21 | 完整字段表 |
-| [Billposting.json](/reference/configs/eced774ffc59) | 1 | 完整字段表 |
-| [BloodTrail-Client.json](/reference/configs/b0cf462804b5) | 22 | 完整字段表 |
-| [BloodTrail-Server.json](/reference/configs/2b81f6212d3a) | 7 | 完整字段表 |
-| [bodyphys.json](/reference/configs/1ec950576a72) | 466 | 完整字段表 |
-| [BolaConfig.json](/reference/configs/6135bfb25fe7) | 22 | 完整字段表 |
-| [ButcheringConfigV3.json](/reference/configs/acdd86c50284) | 14 | 完整字段表 |
-| [candela.json](/reference/configs/22e5915655c9) | 9 | 完整字段表 |
-| [CarryOnConfig.json](/reference/configs/a6f19371500e) | 119 | 完整字段表 |
-| [ChineseCompass.json](/reference/configs/0fbd4d5e91b8) | 1 | 完整字段表 |
-| [ChineseLineBreak.json](/reference/configs/83c6cff788f1) | 8 | 完整字段表 |
-| [chiseledgroundplacement.json](/reference/configs/4a844114432c) | 1 | 完整字段表 |
-| [clusterspawns_config.json](/reference/configs/f0d0e847faa7) | 13 | 完整字段表 |
-| [coinage.json](/reference/configs/be06b59d487f) | 7 | 完整字段表 |
-| [commercially-core.json](/reference/configs/da72924b9a8b) | 1 | 完整字段表 |
-| [cottageindustry.json](/reference/configs/9b103b93b2d1) | 61 | 完整字段表 |
-| [CrawlAndDiveServer.json](/reference/configs/332f7e40e128) | 8 | 完整字段表 |
-| [dead.json](/reference/configs/a73888b38ecf) | 22 | 完整字段表 |
-| [DesirePaths.json](/reference/configs/f24b9e09e2bc) | 14 | 完整字段表 |
-| [downed.json](/reference/configs/03ccc3df745c) | 47 | 完整字段表 |
-| [dynamicseasonaltemperature.json](/reference/configs/cd4f3cfa8e4b) | 11 | 完整字段表 |
-| [extremeweather.json](/reference/configs/a438d1ee8b39) | 96 | 完整字段表 |
-| [FoodShelvesClient.json](/reference/configs/54b797e026e2) | 1 | 完整字段表 |
-| [FoodShelvesServer.json](/reference/configs/7e23314a1f33) | 5 | 完整字段表 |
-| [Footprints-Client.json](/reference/configs/9a90e1833644) | 94 | 完整字段表 |
-| [Footprints-Server.json](/reference/configs/12cb780c2ffb) | 16 | 完整字段表 |
-| [ForagersGambleConfig.json](/reference/configs/42909f31a688) | 70 | 完整字段表 |
-| [fromgoldencombs/fromgoldencombsclient.json](/reference/configs/70b2daf74edf) | 15 | 完整字段表 |
-| [fromgoldencombs/fromgoldencombsserver.json](/reference/configs/af275ffa1391) | 60 | 完整字段表 |
-| [genelib.json](/reference/configs/0f709f467bfa) | 2 | 完整字段表 |
-| [groundworks.json](/reference/configs/890b38d85d74) | 3 | 完整字段表 |
-| [ImmersiveHideworking.json](/reference/configs/f6888907156a) | 2 | 完整字段表 |
-| [jaunt.json](/reference/configs/9268e0bdce60) | 25 | 完整字段表 |
-| [komet.json](/reference/configs/26eafe3f474e) | 104 | 完整字段表 |
-| [launchergo-voice.json](/reference/configs/6fb23ad57cf6) | 8 | 完整字段表 |
-| [launchergoredirect.json](/reference/configs/1d3ba4673e11) | 4 | 完整字段表 |
-| [launchergoserverbridge-player-history.json](/reference/configs/e576bf5060ac) | 1 | 完整字段表 |
-| [launchergoserverbridge.json](/reference/configs/3fac3297c449) | 15 | 完整字段表 |
-| [libgui.json](/reference/configs/4a187826c71d) | 3 | 完整字段表 |
-| [LoggingMod.json](/reference/configs/69cba74758a0) | 35 | 完整字段表 |
-| [naturalfertilizer-client.json](/reference/configs/2c108c4e5257) | 7 | 完整字段表 |
-| [naturalfertilizer-server.json](/reference/configs/abbe74e9b14a) | 9 | 完整字段表 |
-| [offlinenospoil.json](/reference/configs/2111ccd2afc7) | 57 | 完整字段表 |
-| [pelagus_winds.json](/reference/configs/8f5c02d96182) | 22 | 完整字段表 |
-| [PinyinSearch.json](/reference/configs/f1efb6e65d3b) | 3 | 完整字段表 |
-| [playerlistrevived.json](/reference/configs/9c4d0a444cda) | 10 | 完整字段表 |
-| [playerstatusstrip-dev.json](/reference/configs/ee591fb353d5) | 3 | 完整字段表 |
-| [playerstatusstrip-hudlayout.json](/reference/configs/0c0537786582) | 50 | 完整字段表 |
-| [playerstatusstrip-onboarding.json](/reference/configs/136b3a8385d9) | 2 | 完整字段表 |
-| [PrecisePickedUp.json](/reference/configs/dc4ba9bc9a35) | 11 | 完整字段表 |
-| [primitivesurvival5.json](/reference/configs/e6b5cfe415a2) | 67 | 完整字段表 |
-| [progressivebleeding.json](/reference/configs/d73f0954ca22) | 58 | 完整字段表 |
-| [pyrogenesis.json](/reference/configs/5cbad0f4b835) | 21 | 完整字段表 |
-| [qpchiseltoolserversettings.json](/reference/configs/4f98974e406d) | 10 | 完整字段表 |
-| [RealisticWater-Server.json](/reference/configs/0c1359277855) | 2 | 完整字段表 |
-| [RealSmoke.json](/reference/configs/1fd21dc30972) | 10 | 完整字段表 |
-| [RealSmokeClient.json](/reference/configs/916071f4e52d) | 1 | 完整字段表 |
-| [rkncrafting.json](/reference/configs/eabb573128de) | 30 | 完整字段表 |
-| [ropearrow.json](/reference/configs/f889403ad986) | 6 | 完整字段表 |
-| [rusticcookery.json](/reference/configs/c7ad7b9cb8b1) | 154 | 完整字段表 |
-| [scaffolding.json](/reference/configs/b8bbbbeefa53) | 5 | 完整字段表 |
-| [seasonalflowers.json](/reference/configs/aa8575b94eb1) | 107 | 完整字段表 |
-| [SeraphCivilizationLoreRestrictions.json](/reference/configs/724d35c5eb79) | 25 | 完整字段表 |
-| [SeraphCivilizationSimulation.json](/reference/configs/d2628d9448f0) | 129 | 完整字段表 |
-| [SeraphLeveling.json](/reference/configs/3c1e1a2f48c4) | 185 | 完整字段表 |
-| [serverauth.json](/reference/configs/21f6ea25708a) | 1 | 完整字段表 |
-| [SimpleVoiceChat.Audit.json](/reference/configs/9793c4c46c24) | 1 | 完整字段表 |
-| [SimpleVoiceChat.Client.json](/reference/configs/27035b1260f1) | 66 | 完整字段表 |
-| [SimpleVoiceChat.Server.json](/reference/configs/d8efc7aaf5eb) | 60 | 完整字段表 |
-| [SlowTox.json](/reference/configs/8061fc23ee20) | 23 | 完整字段表 |
-| [slowtoxvisualized-hudlayout.json](/reference/configs/8ac1fcc6d49b) | 46 | 完整字段表 |
-| [SmithingPlus.json](/reference/configs/b114078850cb) | 36 | 完整字段表 |
-| [SmokeScentConfig.json](/reference/configs/f3b462dcb9ff) | 74 | 完整字段表 |
-| [spinningwheel.json](/reference/configs/bef91eca6b80) | 39 | 完整字段表 |
-| [spyglassfork.json](/reference/configs/c34f820164bc) | 16 | 完整字段表 |
-| [stonequarry.json](/reference/configs/57798956a0c2) | 45 | 完整字段表 |
-| [storagetweaks-server.json](/reference/configs/0c0c6aafc551) | 3 | 完整字段表 |
-| [TerraPrety.json](/reference/configs/b7fbc8a6262f) | 94 | 完整字段表 |
-| [Toolsmith.json](/reference/configs/1f3e91ff9462) | 25 | 完整字段表 |
-| [ToolsmithClient.json](/reference/configs/8127b665e0e9) | 4 | 完整字段表 |
-| [ToolsmithPartsStats.json](/reference/configs/54191480cc3a) | 1416 | 完整字段表 |
-| [vinconomy.json](/reference/configs/b8ed02e4fbf3) | 2 | 完整字段表 |
-| [VintageCanvasConfig.json](/reference/configs/a580ea3c23ef) | 4 | 完整字段表 |
-| [vscn-quarry-carry.json](/reference/configs/091377ab206f) | 7 | 完整字段表 |
-| [VscnCivilizationLoreRestrictions.json](/reference/configs/5d6984f9a7b1) | 25 | 完整字段表 |
-| [VscnCivilizationSimulation.json](/reference/configs/db3e24e1c6fc) | 136 | 完整字段表 |
-| [vscnfirearrows.json](/reference/configs/7eacc0c9dc91) | 19 | 完整字段表 |
-| [vscnservermodfix-bodyphys-layout-v2.json](/reference/configs/64d1b2cbbce0) | 8 | 完整字段表 |
-| [vscnservermodfix-privacy.json](/reference/configs/39302e0d12f4) | 8 | 完整字段表 |
-| [VSDirector.json](/reference/configs/93be944b69fa) | 85 | 完整字段表 |
-| [VSDirectorServer.json](/reference/configs/e5b0b4ec8897) | 6 | 完整字段表 |
-| [VSInstrumentsRedux_Server.json](/reference/configs/1c9f2d43f3ee) | 96 | 完整字段表 |
-| [vsmechanicallocks.json](/reference/configs/6b2bf04474c1) | 9 | 完整字段表 |
-| [VSRoofingConfig.json](/reference/configs/ba2fc0bba2c2) | 3 | 完整字段表 |
-| [vsscpmod-privacy.json](/reference/configs/316dfa50d60d) | 7 | 完整字段表 |
-| [vsscpmod-quarry-carry.json](/reference/configs/66ce5124cc2e) | 7 | 完整字段表 |
-| [vsslssmod.Server.json](/reference/configs/9ed44761146e) | 119 | 完整字段表 |
-| [WalkableEntitiesConfig.json](/reference/configs/18b33f1d46e7) | 34 | 完整字段表 |
-| [Watersheds/Braided/BraidedConfig.json](/reference/configs/b7d47ccae57f) | 62 | 完整字段表 |
-| [Watersheds/Braided/StreamDimensionsConfig.json](/reference/configs/3df3f4ee29a3) | 17 | 完整字段表 |
-| [Watersheds/Braided/StreamWaterConfig.json](/reference/configs/af65d25a2dd0) | 30 | 完整字段表 |
-| [Watersheds/CoastalErosionSlopeLandformBlacklistConfig.json](/reference/configs/cec9624dfa55) | 80 | 完整字段表 |
-| [Watersheds/ErodableLandformsConfig.json](/reference/configs/aa54028af04f) | 166 | 完整字段表 |
-| [Watersheds/ExtraFeaturesConfig.json](/reference/configs/6b515b48d5e1) | 44 | 完整字段表 |
-| [Watersheds/FlowSimulationConfig.json](/reference/configs/085fad119802) | 17 | 完整字段表 |
-| [Watersheds/Meandering/MeanderingConfig.json](/reference/configs/1974e62eb651) | 43 | 完整字段表 |
-| [Watersheds/Meandering/StreamDimensionsConfig.json](/reference/configs/4a241c42c306) | 17 | 完整字段表 |
-| [Watersheds/Meandering/StreamWaterConfig.json](/reference/configs/3ca6f224b7fd) | 30 | 完整字段表 |
-| [Watersheds/README.json](/reference/configs/1e98752ec32b) | 16 | 完整字段表 |
-| [Watersheds/RidgeGullyErosionFilterConfig.json](/reference/configs/0b1bc7f00c31) | 47 | 完整字段表 |
-| [Watersheds/RiversCompatibilityConfig.json](/reference/configs/cf2716fb3958) | 9 | 完整字段表 |
-| [Watersheds/Straight/StreamDimensionsConfig.json](/reference/configs/758be9bd8592) | 17 | 完整字段表 |
-| [Watersheds/Straight/StreamWaterConfig.json](/reference/configs/9530a6bb7947) | 30 | 完整字段表 |
-| [Watersheds/StreamBankDecorationConfig.json](/reference/configs/049187979b08) | 63 | 完整字段表 |
-| [Watersheds/StreambedDecorationConfig.json](/reference/configs/2adf06eb05c0) | 106 | 完整字段表 |
-| [Watersheds/StreamGenerationConfig.json](/reference/configs/8b210a7d1287) | 29 | 完整字段表 |
-| [Watersheds/StreamNoiseAndCarvingConfig.json](/reference/configs/4006e365f5b6) | 79 | 完整字段表 |
-| [Watersheds/StreamPathingConfig.json](/reference/configs/64f5772f516a) | 9 | 完整字段表 |
-| [Watersheds/StreamSoundConfig.json](/reference/configs/2f85196d698f) | 5 | 完整字段表 |
-| [Watersheds/TerrainAnalysisConfig.json](/reference/configs/080cb4df207d) | 9 | 完整字段表 |
-| [WildFarmingConfig119.json](/reference/configs/880ba4fffa97) | 31 | 完整字段表 |
-| [xinvtweaksfork.json](/reference/configs/bb742d6d6de4) | 78 | 完整字段表 |
-| [更好的汉化.json](/reference/configs/b42fde6c1c2d) | 1 | 完整字段表 |
+| 配置文件 | 所属模组 | 使用端 | 字段数 |
+| --- | --- | --- | ---: |
+| [betterhandbook.json](/reference/configs/a630a4a23bdd) | [Better Handbook](/mods/entries/betterhandbook) | 客户端 | 18 |
+| [BetterNails.json](/reference/configs/f91785ad132e) | [Better Nails](/mods/entries/betternails) | 服务端 | 21 |
+| [Billposting.json](/reference/configs/eced774ffc59) | [Billposting](/mods/entries/billposting) | 服务端 | 1 |
+| [BloodTrail-Client.json](/reference/configs/b0cf462804b5) | [BloodTrail](/mods/entries/bloodtrail) | 客户端 | 22 |
+| [BloodTrail-Server.json](/reference/configs/2b81f6212d3a) | [BloodTrail](/mods/entries/bloodtrail) | 服务端 | 7 |
+| [ButcheringConfigV3.json](/reference/configs/acdd86c50284) | [Butchering](/mods/entries/butchering) | 服务端 | 14 |
+| [candela.json](/reference/configs/22e5915655c9) | [Candela](/mods/entries/candela) | 服务端 | 9 |
+| [CarryOnConfig.json](/reference/configs/a6f19371500e) | [Carry On](/mods/entries/carryon) | 服务端 | 118 |
+| [ChineseCompass.json](/reference/configs/0fbd4d5e91b8) | [Chinese Compass — Sinan and Mariner's Compass](/mods/entries/chinesecompass) | 服务端 | 1 |
+| [ChineseLineBreak.json](/reference/configs/83c6cff788f1) | [中文换行修复](/mods/entries/chineselinebreak) | 客户端 | 8 |
+| [chiseledgroundplacement.json](/reference/configs/4a844114432c) | [Chiseled Ground Placement](/mods/entries/chiseledgroundplacement) | 共用 | 1 |
+| [coinage.json](/reference/configs/be06b59d487f) | [Coinage](/mods/entries/coinage) | 服务端 | 7 |
+| [commercially-core.json](/reference/configs/da72924b9a8b) | [Commercially](/mods/entries/commercially) | 共用 | 1 |
+| [cottageindustry.json](/reference/configs/9b103b93b2d1) | [Cottage Industry](/mods/entries/cottageindustry) | 两端分组 | 100 |
+| [CrawlAndDiveServer.json](/reference/configs/332f7e40e128) | [Crawl&amp;Dive](/mods/entries/crawlanddive) | 服务端 | 8 |
+| [dead.json](/reference/configs/a73888b38ecf) | [Dead](/mods/entries/dead) | 服务端 | 22 |
+| [DesirePaths.json](/reference/configs/f24b9e09e2bc) | [Desire Paths](/mods/entries/desirepaths) | 服务端 | 14 |
+| [downed.json](/reference/configs/03ccc3df745c) | [Downed](/mods/entries/downed) | 服务端 | 47 |
+| [dynamicseasonaltemperature.json](/reference/configs/cd4f3cfa8e4b) | [Dynamic Seasonal Temperature](/mods/entries/dynamicseasonaltemperature) | 服务端 | 11 |
+| [ExtraInfo.json](/reference/configs/8262be4997ff) | [Extra Info](/mods/entries/extrainfo) | 客户端 | 45 |
+| [extremeweather.json](/reference/configs/a438d1ee8b39) | [Extreme Weather](/mods/entries/extremeweather) | 服务端 | 96 |
+| [FoodShelvesClient.json](/reference/configs/54b797e026e2) | [FoodShelves](/mods/entries/foodshelves) | 客户端 | 1 |
+| [FoodShelvesServer.json](/reference/configs/7e23314a1f33) | [FoodShelves](/mods/entries/foodshelves) | 服务端 | 5 |
+| [Footprints-Client.json](/reference/configs/9a90e1833644) | [Footprints](/mods/entries/footprints) | 客户端 | 94 |
+| [Footprints-Server.json](/reference/configs/12cb780c2ffb) | [Footprints](/mods/entries/footprints) | 服务端 | 16 |
+| [ForagersGambleConfig.json](/reference/configs/42909f31a688) | [Foragers Gamble](/mods/entries/foragersgamble) | 服务端 | 70 |
+| [genelib.json](/reference/configs/0f709f467bfa) | [Genelib](/mods/entries/genelib) | 服务端 | 2 |
+| [groundworks.json](/reference/configs/890b38d85d74) | [Ground Works](/mods/entries/vscngroundworks) | 服务端 | 4 |
+| [horseplow.json](/reference/configs/7218dc22e2a7) | [Horse Plow](/mods/entries/horseplow) | 服务端 | 2 |
+| [hudclock/settings.json](/reference/configs/1ad40368be8a) | [HUD Clock](/mods/entries/hudclockpatch) | 客户端 | 38 |
+| [ImmersiveHideworking.json](/reference/configs/f6888907156a) | [Immersive Hideworking](/mods/entries/hideracks) | 服务端 | 2 |
+| [jaunt.json](/reference/configs/9268e0bdce60) | [Jaunt: Extended Riding System](/mods/entries/jaunt) | 两端分项 | 25 |
+| [komet-hud.json](/reference/configs/28ebd6b74982) | [Komet](/mods/entries/komet) | 客户端 | 58 |
+| [libgui.json](/reference/configs/4a187826c71d) | [Gui](/mods/entries/gui) | 客户端 | 3 |
+| [LoggingMod.json](/reference/configs/69cba74758a0) | [Logging Expanded](/mods/entries/loggingmod) | 服务端 | 54 |
+| [naturalfertilizer-client.json](/reference/configs/2c108c4e5257) | [Natural Fertilizer](/mods/entries/naturalfertilizer) | 客户端 | 7 |
+| [naturalfertilizer-server.json](/reference/configs/abbe74e9b14a) | [Natural Fertilizer](/mods/entries/naturalfertilizer) | 服务端 | 9 |
+| [offlinenospoil.json](/reference/configs/2111ccd2afc7) | [Offline No Spoil](/mods/entries/offlinenospoil) | 服务端 | 58 |
+| [PinyinSearch.json](/reference/configs/f1efb6e65d3b) | [拼音搜索](/mods/entries/pinyinsearch) | 客户端 | 3 |
+| [PrecisePickedUp.json](/reference/configs/dc4ba9bc9a35) | [精确拾取](/mods/entries/precisepickedup) | 共用 | 11 |
+| [primitivesurvival5.json](/reference/configs/e6b5cfe415a2) | [Primitive Survival](/mods/entries/primitivesurvival) | 服务端 | 67 |
+| [progressivebleeding.json](/reference/configs/d73f0954ca22) | [Progressive Bleeding](/mods/entries/progressivebleeding) | 服务端 | 58 |
+| [pyrogenesis.json](/reference/configs/5cbad0f4b835) | [Pyrogenesis Continued](/mods/entries/pyrogenesiscontinued) | 服务端 | 21 |
+| [qpchiseltoolserversettings.json](/reference/configs/4f98974e406d) | [chiseltools](/mods/entries/chiseltools) | 服务端 | 10 |
+| [RealSmoke.json](/reference/configs/1fd21dc30972) | [Real Smoke](/mods/entries/realsmoke) | 服务端 | 10 |
+| [RealSmokeClient.json](/reference/configs/916071f4e52d) | [Real Smoke](/mods/entries/realsmoke) | 客户端 | 2 |
+| [rkncrafting.json](/reference/configs/eabb573128de) | [RKN Generic Crafting](/mods/entries/rkncrafting) | 服务端 | 30 |
+| [rusticcookery.json](/reference/configs/c7ad7b9cb8b1) | [Rustic Cookery](/mods/entries/rusticcookery) | 服务端 | 154 |
+| [scaffolding.json](/reference/configs/b8bbbbeefa53) | [Scaffolding](/mods/entries/scaffolding) | 服务端 | 5 |
+| [seasonalflowers.json](/reference/configs/aa8575b94eb1) | [Seasonal Flowers](/mods/entries/seasonalflowers) | 两端分项 | 107 |
+| [SeraphCivilizationLoreRestrictions.json](/reference/configs/724d35c5eb79) | [Seraph Civilization Simulation](/mods/entries/vsscsmod) | 服务端 | 25 |
+| [SeraphCivilizationSimulation.json](/reference/configs/d2628d9448f0) | [Seraph Civilization Simulation](/mods/entries/vsscsmod) | 服务端 | 93 |
+| [SeraphLeveling.json](/reference/configs/3c1e1a2f48c4) | [Seraph Leveling](/mods/entries/seraphleveling) | 服务端 | 185 |
+| [serverauth.json](/reference/configs/21f6ea25708a) | [ServerAuth](/mods/entries/launchergoauth) | 服务端 | 22 |
+| [SimpleVoiceChat.Client.json](/reference/configs/27035b1260f1) | [Simple Voice Chat](/mods/entries/simplevoicechat) | 客户端 | 39 |
+| [SimpleVoiceChat.Server.json](/reference/configs/d8efc7aaf5eb) | [Simple Voice Chat](/mods/entries/simplevoicechat) | 服务端 | 67 |
+| [SlowTox.json](/reference/configs/8061fc23ee20) | [SlowTox](/mods/entries/slowtox) | 服务端 | 23 |
+| [SmithingPlus.json](/reference/configs/b114078850cb) | [SmithingPlus](/mods/entries/smithingplusplus) | 服务端 | 36 |
+| [SmokeScentClientConfig.json](/reference/configs/96fa367b7b10) | [Smoke and Scent](/mods/entries/smokescent) | 客户端 | 3 |
+| [SmokeScentConfig.json](/reference/configs/f3b462dcb9ff) | [Smoke and Scent](/mods/entries/smokescent) | 服务端 | 74 |
+| [spinningwheel.json](/reference/configs/bef91eca6b80) | [Immersive Fibercraft](/mods/entries/spinningwheel) | 服务端 | 39 |
+| [spyglassfork.json](/reference/configs/c34f820164bc) | [Spyglass Fork](/mods/entries/spyglassfork) | 两端分项 | 22 |
+| [stonequarry.json](/reference/configs/57798956a0c2) | [Stone Quarry](/mods/entries/stonequarryrepckfipil) | 服务端 | 45 |
+| [storagetweaks-server.json](/reference/configs/0c0c6aafc551) | [Storage Tweaks](/mods/entries/storagetweaks) | 服务端 | 3 |
+| [storagetweaks.json](/reference/configs/9ac15e6226cf) | [Storage Tweaks](/mods/entries/storagetweaks) | 客户端 | 8 |
+| [TerraPrety.json](/reference/configs/b7fbc8a6262f) | [Terra Prety](/mods/entries/terraprety) | 服务端 | 94 |
+| [Toolsmith.json](/reference/configs/1f3e91ff9462) | [Toolsmith](/mods/entries/toolsmith) | 服务端 | 25 |
+| [ToolsmithClient.json](/reference/configs/8127b665e0e9) | [Toolsmith](/mods/entries/toolsmith) | 客户端 | 4 |
+| [ToolsmithPartsStats.json](/reference/configs/54191480cc3a) | [Toolsmith](/mods/entries/toolsmith) | 服务端 | 1416 |
+| [vinconomy.json](/reference/configs/b8ed02e4fbf3) | [Vinconomy](/mods/entries/vinconomy) | 服务端 | 2 |
+| [VintageCanvasConfig.json](/reference/configs/a580ea3c23ef) | [VintageCanvas](/mods/entries/vintagecanvas) | 服务端 | 4 |
+| [vscnlangpackupdater.json](/reference/configs/7b695cecd9d1) | [中文社区汉化包更新器](/mods/entries/vscnlangpackupdater) | 客户端 | 9 |
+| [VSInstrumentsRedux_Client.json](/reference/configs/1cc82b0486ab) | [VSInstrumentsRedux](/mods/entries/vsinstrumentsredux) | 客户端 | 2 |
+| [VSInstrumentsRedux_Server.json](/reference/configs/1c9f2d43f3ee) | [VSInstrumentsRedux](/mods/entries/vsinstrumentsredux) | 服务端 | 96 |
+| [vsmechanicallocks.json](/reference/configs/6b2bf04474c1) | [Mechanical Locks &amp; Keys](/mods/entries/vsmechanicallocks) | 服务端 | 9 |
+| [VSRoofingConfig.json](/reference/configs/ba2fc0bba2c2) | [VS Roofing Mod](/mods/entries/vsroofing) | 服务端 | 3 |
+| [vsscpmod-privacy.json](/reference/configs/316dfa50d60d) | [Seraph Civilization Patches](/mods/entries/vsscpmod) | 服务端 | 7 |
+| [vsscpmod-quarry-carry.json](/reference/configs/66ce5124cc2e) | [Seraph Civilization Patches](/mods/entries/vsscpmod) | 服务端 | 7 |
+| [vsslssmod.Server.json](/reference/configs/9ed44761146e) | [Seraph A Living Survival Simulation](/mods/entries/vsslssmod) | 服务端 | 122 |
+| [WalkableEntitiesConfig.json](/reference/configs/18b33f1d46e7) | [Walkable Entities](/mods/entries/walkableentities) | 服务端 | 34 |
+| [Watersheds/Braided/BraidedConfig.json](/reference/configs/b7d47ccae57f) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 62 |
+| [Watersheds/Braided/StreamDimensionsConfig.json](/reference/configs/3df3f4ee29a3) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 17 |
+| [Watersheds/Braided/StreamWaterConfig.json](/reference/configs/af65d25a2dd0) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 30 |
+| [Watersheds/CoastalErosionSlopeLandformBlacklistConfig.json](/reference/configs/cec9624dfa55) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 80 |
+| [Watersheds/ErodableLandformsConfig.json](/reference/configs/aa54028af04f) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 166 |
+| [Watersheds/ExtraFeaturesConfig.json](/reference/configs/6b515b48d5e1) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 44 |
+| [Watersheds/FlowSimulationConfig.json](/reference/configs/085fad119802) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 17 |
+| [Watersheds/Meandering/MeanderingConfig.json](/reference/configs/1974e62eb651) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 43 |
+| [Watersheds/Meandering/StreamDimensionsConfig.json](/reference/configs/4a241c42c306) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 17 |
+| [Watersheds/Meandering/StreamWaterConfig.json](/reference/configs/3ca6f224b7fd) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 30 |
+| [Watersheds/README.json](/reference/configs/1e98752ec32b) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 16 |
+| [Watersheds/RidgeGullyErosionFilterConfig.json](/reference/configs/0b1bc7f00c31) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 47 |
+| [Watersheds/RiversCompatibilityConfig.json](/reference/configs/cf2716fb3958) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 9 |
+| [Watersheds/Straight/StreamDimensionsConfig.json](/reference/configs/758be9bd8592) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 17 |
+| [Watersheds/Straight/StreamWaterConfig.json](/reference/configs/9530a6bb7947) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 30 |
+| [Watersheds/StreamBankDecorationConfig.json](/reference/configs/049187979b08) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 63 |
+| [Watersheds/StreambedDecorationConfig.json](/reference/configs/2adf06eb05c0) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 106 |
+| [Watersheds/StreamGenerationConfig.json](/reference/configs/8b210a7d1287) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 29 |
+| [Watersheds/StreamNoiseAndCarvingConfig.json](/reference/configs/4006e365f5b6) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 79 |
+| [Watersheds/StreamPathingConfig.json](/reference/configs/64f5772f516a) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 9 |
+| [Watersheds/StreamSoundConfig.json](/reference/configs/2f85196d698f) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 5 |
+| [Watersheds/TerrainAnalysisConfig.json](/reference/configs/080cb4df207d) | [Algernons Watersheds](/mods/entries/watersheds) | 服务端 | 9 |
+| [WildFarmingConfig119.json](/reference/configs/880ba4fffa97) | [Wild Farming Fork](/mods/entries/wildfarmingfork) | 服务端 | 31 |
+| [更好的汉化.json](/reference/configs/b42fde6c1c2d) | [更好的汉化](/mods/entries/betterchinese) | 共用 | 1 |
 <!-- generated:end -->

@@ -8,7 +8,22 @@
 | 模组版本 | 1.5.1 |
 | 玩法分类 | 农业、饮食与卫生 |
 
-版本号用于核对整合包清单；实际启用情况请以游戏的模组管理界面和服务器要求为准。
+## 使用教程 {#guide}
+
+收集动物粪便，在桶里按配方处理浆料，加入草料制成粪肥混合料，成熟后再施到耕地。
+
+## 配置教程 {#settings}
+
+文件名相对于实例的 `ModConfig/`。
+
+| 文件 | 使用端 | 修改与验证 |
+| --- | --- | --- |
+| [naturalfertilizer-client.json](/reference/configs/2c108c4e5257) | 客户端 | FlySpawnMinTemperature 和 FlySpawnMaxTemperature 控制苍蝇效果的温度区间，在符合条件的肥料旁观察。 |
+| [naturalfertilizer-server.json](/reference/configs/abbe74e9b14a) | 服务端 | ForbiddenDefecationBlocks 指定排除方块。与 Genelib 同用时可调整排泄间隔，再观察相同动物。 |
+
+## 聊天指令 {#commands}
+
+此版本未注册独立聊天指令。
 
 [配方与游戏内手册](/reference/recipes/naturalfertilizer)
 

@@ -77,6 +77,28 @@ test('模组目录中文分类及代码搜索',async ({page})=>{
   await expect(page.locator('.mod-catalogue tbody tr')).toHaveCount(1)
 })
 
+test('从管理首页按模组查指令示例、别名与配置字段', async ({page}) => {
+  await page.setViewportSize({width:1440,height:900})
+  await page.goto('/')
+  await page.locator('.VPNavBarMenu').getByRole('link',{name:'管理员',exact:true}).click()
+  await page.locator('.VPSidebar').getByRole('link',{name:'全部模组指令',exact:true}).click()
+  const article = page.locator('.vp-doc')
+  await article.getByRole('link',{name:'文明模拟',exact:true}).click()
+  await expect(page).toHaveURL(/vsscsmod\.html#commands$/)
+  const reload = article.getByRole('row').filter({hasText:'/vscncs reload config'})
+  await expect(reload).toContainText('/vsscsmod reload config')
+  await expect(reload).toContainText('controlserver')
+  await expect(reload).toContainText('重载文明主配置')
+
+  await page.locator('.VPNavBarMenu').getByRole('link',{name:'管理员',exact:true}).click()
+  await article.getByRole('link',{name:'按模组查配置教程',exact:true}).click()
+  await article.getByRole('link',{name:'双马耕犁',exact:true}).click()
+  await expect(page).toHaveURL(/horseplow\.html#settings$/)
+  await article.getByRole('link',{name:'horseplow.json',exact:true}).click()
+  await expect(article.getByRole('row').filter({hasText:'/ForwardSpeedMultiplier'})).toContainText('前进速度')
+  await expect(article).toContainText('挂好两匹马后在同一块地上比较')
+})
+
 test('完整营养检索、多条件筛选、排序、份量、腐败与链接恢复',async ({page})=>{
   await page.goto('/guide/food-catalogue.html')
   await expect(page.getByText(`找到 ${nutrition.counts.records} 条记录`,{exact:false})).toBeVisible()

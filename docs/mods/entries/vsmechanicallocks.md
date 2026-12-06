@@ -8,7 +8,21 @@
 | 模组版本 | 1.0.2 |
 | 玩法分类 | 交易、社交与创作 |
 
-版本号用于核对整合包清单；实际启用情况请以游戏的模组管理界面和服务器要求为准。
+## 使用教程 {#guide}
+
+准备机械锁、钥匙坯和锉刀，按锁形修整钥匙并试开。把已配好的钥匙装进钥匙圈，再分别测试不同锁具。
+
+## 配置教程 {#settings}
+
+文件名相对于实例的 `ModConfig/`。
+
+| 文件 | 使用端 | 修改与验证 |
+| --- | --- | --- |
+| [vsmechanicallocks.json](/reference/configs/6b2bf04474c1) | 服务端 | DefaultKeyringSlots 和 KeyringSlotsByMaterial 决定钥匙圈容量。检查对应材质可装的钥匙数量。 |
+
+## 聊天指令 {#commands}
+
+此版本未注册独立聊天指令。管理钥匙权限可在配置中切换原版加固授权指令。
 
 [配方与游戏内手册](/reference/recipes/vsmechanicallocks)
 

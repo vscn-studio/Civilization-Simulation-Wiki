@@ -50,7 +50,7 @@
   },
   {
     "id": "bloodtrail",
-    "files": 71,
+    "files": 86,
     "dlls": 1,
     "parsed": 1,
     "failed": []
@@ -190,7 +190,7 @@
   },
   {
     "id": "cottageindustry",
-    "files": 118,
+    "files": 141,
     "dlls": 1,
     "parsed": 1,
     "failed": []
@@ -316,21 +316,14 @@
   },
   {
     "id": "footprints",
-    "files": 78,
+    "files": 91,
     "dlls": 1,
     "parsed": 1,
     "failed": []
   },
   {
     "id": "foragersgamble",
-    "files": 7,
-    "dlls": 1,
-    "parsed": 1,
-    "failed": []
-  },
-  {
-    "id": "fromgoldencombs",
-    "files": 55,
+    "files": 8,
     "dlls": 1,
     "parsed": 1,
     "failed": []
@@ -375,8 +368,15 @@
     ]
   },
   {
+    "id": "horseplow",
+    "files": 15,
+    "dlls": 1,
+    "parsed": 1,
+    "failed": []
+  },
+  {
     "id": "hudclockpatch",
-    "files": 14,
+    "files": 15,
     "dlls": 1,
     "parsed": 1,
     "failed": []
@@ -431,7 +431,14 @@
     "failed": []
   },
   {
-    "id": "launchergoserverbridge",
+    "id": "komet",
+    "files": 3,
+    "dlls": 1,
+    "parsed": 1,
+    "failed": []
+  },
+  {
+    "id": "launchergoauth",
     "files": 1,
     "dlls": 1,
     "parsed": 1,
@@ -439,7 +446,7 @@
   },
   {
     "id": "loggingmod",
-    "files": 27,
+    "files": 35,
     "dlls": 1,
     "parsed": 1,
     "failed": []
@@ -578,13 +585,6 @@
     "failed": []
   },
   {
-    "id": "scribe",
-    "files": 60,
-    "dlls": 2,
-    "parsed": 2,
-    "failed": []
-  },
-  {
     "id": "seasonalflowers",
     "files": 1,
     "dlls": 1,
@@ -592,8 +592,15 @@
     "failed": []
   },
   {
+    "id": "vsslssmod",
+    "files": 88,
+    "dlls": 3,
+    "parsed": 3,
+    "failed": []
+  },
+  {
     "id": "vsscpmod",
-    "files": 17,
+    "files": 24,
     "dlls": 1,
     "parsed": 1,
     "failed": []
@@ -613,7 +620,7 @@
     "failed": []
   },
   {
-    "id": "launchergoauth",
+    "id": "serverbridge",
     "files": 1,
     "dlls": 1,
     "parsed": 1,
@@ -729,7 +736,7 @@
   },
   {
     "id": "toolsmith",
-    "files": 210,
+    "files": 186,
     "dlls": 1,
     "parsed": 1,
     "failed": []
@@ -792,35 +799,7 @@
   },
   {
     "id": "vsroofing",
-    "files": 28,
-    "dlls": 1,
-    "parsed": 1,
-    "failed": []
-  },
-  {
-    "id": "vscnfirearrows",
-    "files": 5,
-    "dlls": 1,
-    "parsed": 1,
-    "failed": []
-  },
-  {
-    "id": "vscnroping",
-    "files": 8,
-    "dlls": 1,
-    "parsed": 1,
-    "failed": []
-  },
-  {
-    "id": "vscnlangpack",
-    "files": 163,
-    "dlls": 0,
-    "parsed": 0,
-    "failed": []
-  },
-  {
-    "id": "vscnlangpackupdater",
-    "files": 1,
+    "files": 39,
     "dlls": 1,
     "parsed": 1,
     "failed": []
@@ -830,20 +809,6 @@
     "files": 42,
     "dlls": 2,
     "parsed": 2,
-    "failed": []
-  },
-  {
-    "id": "vsslssmod",
-    "files": 75,
-    "dlls": 3,
-    "parsed": 3,
-    "failed": []
-  },
-  {
-    "id": "vsslssmoddebug",
-    "files": 3,
-    "dlls": 1,
-    "parsed": 1,
     "failed": []
   },
   {
@@ -870,6 +835,20 @@
   {
     "id": "chineselinebreak",
     "files": 3,
+    "dlls": 1,
+    "parsed": 1,
+    "failed": []
+  },
+  {
+    "id": "vscnlangpack",
+    "files": 177,
+    "dlls": 1,
+    "parsed": 1,
+    "failed": []
+  },
+  {
+    "id": "vscnlangpackupdater",
+    "files": 1,
     "dlls": 1,
     "parsed": 1,
     "failed": []

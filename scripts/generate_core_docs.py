@@ -87,33 +87,6 @@ lines=['# 开发者 API 与适配器契约','', '> 本页只记录源码中明�
 lines += ['', '## IntegrationContracts','', '| 类型 | 成员 | 用途 |','| --- | --- | --- |', '| `AdapterEvidence` | `AdapterId`, `ProviderVersion`, `UnitsVerified`, `Evidence` | 适配器必须证明单位和来源 |','| `RoomSample` | `Enclosed`, `WindAttenuation`, `RadiantDeltaC`, `Evidence` | 房间/热环境采样 |','| `ExposureSample` | `EventId`, `Pathogen`, `Route`, `HazardPerBioSecond`, `Evidence` | 服务器确认暴露 |','| `InjurySample` | `EventId`, `WoundKind`, `Region`, `Severity`, `BleedLps`, `Evidence` | 服务器命中部位与伤口 |','| `FoodPortion` | 代码、水 L/份、能量 kJ/份、质量 g/份、证据 | `Receipt` 只接受 UnitsVerified 且份数 0–1 |','| `IRoomEnvironmentAdapter` | `TrySample(playerUid, out RoomSample)` | 可选环境提供者 |','| `IExposureAdapter` | `Sample(playerUid, bioSeconds)` | 提供暴露事件 |','| `IInjuryAdapter` | `TryResolve(serverDamageEvent, out InjurySample)` | 解析伤害部位 |','| `IDownedDelegate` | `ProviderId`, `OwnsRevival`, `IsDowned`, `TryEnter`, `TryRescue` | 倒地/复苏所有权协商 |','', '## 兼容实现原则','', '所有生理写入都由服务端控制；客户端只显示快照。`AdapterEvidence.UnitsVerified=false` 的数据不得进入物理账本；不能把饱食度自动推断成食品能量。']
 write('develop/api.md', lines)
 
-# Commands page, based on registrations and handlers.
-lines=['# 管理员指令完整参考','', '> 以下命令从三个模组的命令注册代码提取。权限以源码 `.RequiresPrivilege` 和 handler 二次检查为准。','', '## Living Survival Simulation（`/vsslssmod`）','', '| 命令 | 权限/执行者 | 实际行为 |','| --- | --- | --- |', '| `/vsslssmod` | `chat` | 输出模式、在线会话数、边界状态和版本 |','| `/vsslssmod check` | `chat`、玩家 | 读取自身状态诊断 |','| `/vsslssmod drink` | `chat`、玩家 | 触发一次服务器验证饮水 |','| `/vsslssmod pressure` | `chat`、玩家 | 开始医疗压力动作 |','| `/vsslssmod clean` | `chat`、玩家 | 开始清洁护理动作 |','| `/vsslssmod cancel` | `chat`、玩家 | 取消护理动作 |','| `/vsslssmod mode <mode>` | `controlserver` | 运行时设置 `survival`/`shadow`/`observe`，经配置校验和版本递增 |','| `/vsslssmod compat` | `controlserver` | 列出 capability owner 与 provider |','| `/vsslssmod probe` | `controlserver`、玩家 | 强制快照并输出时钟、环境、质量行 |','| `/vsslssmod speed <倍率>` | `controlserver` | 当前 handler 返回 speed 配置提示；实际设置走设置协议，不把聊天参数直接写入 |','', '客户端调试命令：`.vsslssmodhud` 切换 HUD，`.slssdebug` 打开调试窗口，`.slsspollution` 切换污染高亮，`.slssperf start|stop|status` 管理性能采样。','', '## Civilization Simulation（`/vsscsmod` / `/vscncs`）','', '| 命令族 | 权限 | 子命令/用途 |','| --- | --- | --- |', '| `statuscopy` | 玩家可用 | 只导出自己的状态 |','| `name` | `controlserver` | 名称校验/重置 |','| `territory debug` | `controlserver`、游戏内管理员 | 领地调试 |','| `tribe` | `controlserver` | `list`、`delete <部落名>`、`solo on\|off\|toggle\|status` |','| `sleep` | `controlserver` | `on\|off\|toggle\|status` |','| `cluster` | `chat` 的 `info`；管理操作需 `controlserver` | `infoall`、`list`、`who`、`tp`、`assign`、`reset`、`resetall`、`reroll` |','| `content` | `controlserver` | 公告/教程 `list\|add\|edit\|delete\|clear` |','| `reset` | `controlserver` | `<玩家>`、`start <正整数>`、`stop` |','| `resetall` | `controlserver` | 重置所有玩家死亡计数 |','| `reload` | `controlserver` | `config` 或 `content [all\|announcements\|tutorials]` 热重载 |','', '## Civilization Patches（`/vsscpmod`）','', '| 命令 | 权限 | 行为 |','| --- | --- | --- |','| `/vsscpmod` | `chat` | `info status\|on\|off\|reload`、`fixstack`、`trunkrelease` |','| `.vsscpmod inventory start\|stop` | 客户端 | 切换 CarryOn 兼容库存诊断 |','', '命令行为可能被兼容模组是否加载、服务端/客户端侧和当前版本 API 改变；排障时保留服务器日志中的 capability/compatibility 输出。']
-write('admin/commands-full.md', lines)
-
 # Pack progression and configuration evidence.
 lines=['# 整合包真实资源与玩法路线','', '> 本页基于本机 `Mods` 目录的 129 个安装包/目录、资源索引、语言/手册 JSON、DLL 类型索引和 Seraph 源码。没有资源或程序集证据的玩法不会在此臆测。','', '## 从零到稳定生存','', '1. 先阅读[生存手册章节](/guide/handbook)，再用原版 H 搜索 `vsslssmod` 条目；手册由 `assets/vsslssmod/config/handbook` 逐条解析。\n2. 建立饮水闭环：记录水源 → 使用过滤/排水/浴缸相关方块 → 观察 C 键水量与污染 → 只饮用经过服务器验证的液体。\n3. 建立卫生闭环：处理排泄物、清洁双手、避免把污染水带入食物；疾病暴露按真实交互路径进入。\n4. 建立营养闭环：用本页[营养表](/guide/nutrition)选择有校准记录的食品；没有映射的食品不会被自动猜测。\n5. 建立休息/劳动节奏：监控耐力、疲劳、睡压、核心温度和出汗负担；坐下或睡眠会触发源码中的恢复路径。\n6. 受伤后先看血量、出血、疼痛、白细胞和疾病恢复面板，再进行匹配护理；治疗不要连续盲目重复。','', '## 手册没有覆盖的补齐规则','', '- C 键所有字段的实际源码数组和 tooltip 见[角色面板](/guide/character-panel)。\n- 疾病阶段、传播路径、免疫修正见[疾病清单](/guide/diseases)。\n- 治疗定义的剂量容量、重复剂量和毒性规则见[治疗规则](/guide/treatments)。\n- 管理员应先用 `/vsslssmod compat` 确认 capability owner，再改配置；配置失败时服务器保留上一次有效值。','', '## 资源覆盖与限制','', '每个整合包条目的“安装包实现证据”列出实际方块、物品、配方、patch、手册、配置和可反编译 DLL 类型。DLL 类型索引证明类型存在，不能单独证明某个世界条件下必然启用；无源码的第三方行为必须按反编译证据和运行日志复核。']
 write('pack/overview.md', lines)
-
-# Config full top-level table from source property declarations.
-cfg=(SRC/'Seraph.Application/SeraphServerConfig.cs').read_text(encoding='utf-8')
-rows=[]
-for m in re.finditer(r'^\s*public\s+([\w<>?,]+)\s+(\w+)\s*\{\s*get;\s*init;\s*\}\s*=\s*([^;]+);', cfg, re.M): rows.append(m.groups())
-lines=['# 生存配置字段（源码默认值）','', '> 从 `SeraphServerConfig.cs` 顶层属性声明提取；嵌套 `SurfaceWater`、`DiseaseExposure`、`Sanitation`、`Exertion`、`ThermalAdaptation`、`Pain`、`Circulation`、`Digestion` 仍需展开对应类型的 `Validate` 与默认值。','', '| 类型 | 字段 | 默认表达式 |','| --- | --- | --- |']
-for typ,name,val in rows: lines.append(f'| `{typ}` | `{name}` | `{esc(val)}` |')
-lines += ['', '## 校验边界','', '`Format` 必须为 `seraph.release.config`，`ConfigVersion=1`；`Mode` 只能 `survival`、`shadow`、`observe`；`PhysiologySpeed` 只能 0.1–20；检查点 10–300 秒；饮水份量 0.01–1 L；所有对象和映射都有数量/数值上限。修改后使用 `/vsscsmod reload config` 仅适用于文明配置；生存配置由 `vsslssmod.Server.json` 启动时读取，重启后验证。']
-lines += ['', '## 嵌套选项默认值与校验', '', '以下表格直接来自配置属性所引用的 record 类型；范围来自各类型的 `Validate()`。', '']
-option_files = {
-    'DiseaseExposure':'DiseaseSyndromes.cs', 'SurfaceWater':'SurfaceWater.cs', 'Sanitation':'Sanitation.cs',
-    'ThermalAdaptation':'ThermalAdaptation.cs', 'Pain':'WoundPain.cs', 'Circulation':'BloodCirculation.cs',
-    'Exertion':'Exertion.cs', 'Digestion':'DigestionOptions.cs'}
-for opt, fn in option_files.items():
-    src = (SRC/'Seraph.Core/Framework'/fn).read_text(encoding='utf-8')
-    mm = re.search(r'(?:record|class)\s+'+re.escape(opt)+r'Options\s*\{(.*?)\n\}', src, re.S)
-    if not mm: continue
-    lines += [f'### `{opt}`', '', '| 类型 | 字段 | 默认值 |', '| --- | --- | --- |']
-    for typ, name, val in re.findall(r'public\s+([\w<>?]+)\s+(\w+)\s*\{\s*get;\s*init;\s*\}\s*=\s*([^;]+);', mm.group(1)):
-        lines.append(f'| `{typ}` | `{name}` | `{esc(val)}` |')
-write('admin/survival-config-full.md', lines)
-
-print(f'generated foods={len(foods)} pathogens={len(pat)} metrics={sum(len(k) for _,k in groups)} config={len(rows)}')

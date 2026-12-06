@@ -1,5 +1,5 @@
 <!-- generated:start -->
-# 无脊椎动物养殖：配方与手册
+# 休耕与复耕：配方与手册
 
 [返回资料库](/reference/) · [食物检索](/guide/food-catalogue)
 

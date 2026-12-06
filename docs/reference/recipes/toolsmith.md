@@ -132,8 +132,7 @@
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>ancienttools:leather-normal-acacia</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 变体材料（按代码匹配）<br><code>ancienttools:leather-normal-{color}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -148,199 +147,6 @@ KC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>ancienttools:leather-normal-aged</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 3**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>ancienttools:leather-normal-baldcypress</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 4**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>ancienttools:leather-normal-birch</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 5**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>ancienttools:leather-normal-cypress</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 6**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>ancienttools:leather-normal-ebony</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 7**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>ancienttools:leather-normal-kapok</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 8**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>ancienttools:leather-normal-larch</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 9**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>ancienttools:leather-normal-maple</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 10**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>ancienttools:leather-normal-pine</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 11**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>ancienttools:leather-normal-purpleheart</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 12**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>ancienttools:leather-normal-redwood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 13**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>ancienttools:leather-normal-walnut</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 14**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 C | 名称未汉化（见物品代码）<br><code>ancienttools:buckskin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
 
@@ -362,16 +168,35 @@ KC
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "C": {
         "type": "item",
-        "code": "ancienttools:leather-normal-acacia"
+        "code": "ancienttools:leather-normal-{color}"
       }
     },
     "width": 2,
     "height": 1,
+    "allowedVariants": {
+      "color": [
+        "acacia",
+        "aged",
+        "baldcypress",
+        "birch",
+        "cypress",
+        "ebony",
+        "kapok",
+        "larch",
+        "maple",
+        "pine",
+        "purpleheart",
+        "redwood",
+        "walnut"
+      ]
+    },
     "output": {
       "type": "item",
       "code": "toolsmith:fabricstrips-atleather",
@@ -379,7 +204,7 @@ KC
       "attributes": {
         "modularPartRenderData": {
           "partTextures": {
-            "material": "ancienttools:item/resource/leather/acacia"
+            "material": "ancienttools:item/resource/leather/{color}"
           }
         }
       }
@@ -390,343 +215,9 @@ KC
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "ancienttools:leather-normal-aged"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-atleather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "ancienttools:item/resource/leather/aged"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "ancienttools:leather-normal-baldcypress"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-atleather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "ancienttools:item/resource/leather/baldcypress"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "ancienttools:leather-normal-birch"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-atleather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "ancienttools:item/resource/leather/birch"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "ancienttools:leather-normal-cypress"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-atleather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "ancienttools:item/resource/leather/cypress"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "ancienttools:leather-normal-ebony"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-atleather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "ancienttools:item/resource/leather/ebony"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "ancienttools:leather-normal-kapok"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-atleather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "ancienttools:item/resource/leather/kapok"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "ancienttools:leather-normal-larch"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-atleather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "ancienttools:item/resource/leather/larch"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "ancienttools:leather-normal-maple"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-atleather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "ancienttools:item/resource/leather/maple"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "ancienttools:leather-normal-pine"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-atleather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "ancienttools:item/resource/leather/pine"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "ancienttools:leather-normal-purpleheart"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-atleather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "ancienttools:item/resource/leather/purpleheart"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "ancienttools:leather-normal-redwood"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-atleather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "ancienttools:item/resource/leather/redwood"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "ancienttools:leather-normal-walnut"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-atleather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "ancienttools:item/resource/leather/walnut"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "C": {
@@ -1076,2079 +567,11 @@ P_
 
 </details>
 
-<details><summary>专业工具手柄 · cape-carpentedhandle</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 S | 砂纸<br><code>toolsmith:sandpaper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 W | 变体材料（按代码匹配）<br><code>floralzonescaperegion:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 专业工具手柄<br><code>toolsmith:carpentedhandle</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：2。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KS
-W_
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "KS,W_",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "S": {
-        "type": "item",
-        "code": "toolsmith:sandpaper"
-      },
-      "W": {
-        "type": "block",
-        "code": "floralzonescaperegion:supportbeam-*"
-      }
-    },
-    "width": 2,
-    "height": 2,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:carpentedhandle",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>花岗岩砂轮、砂岩砂轮、页岩砂轮、安山岩砂轮 · cape-grindstone</summary>
-
-**方案 1**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 花岗岩岩石<br><code>game:rock-granite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonescaperegion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonescaperegion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 花岗岩砂轮<br><code>toolsmith:grindstone-granite-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 2**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 砂岩岩石<br><code>game:rock-sandstone</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonescaperegion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonescaperegion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 砂岩砂轮<br><code>toolsmith:grindstone-sandstone-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 3**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 页岩岩石<br><code>game:rock-shale</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonescaperegion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonescaperegion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 页岩砂轮<br><code>toolsmith:grindstone-shale-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 4**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 安山岩岩石<br><code>game:rock-andesite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonescaperegion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonescaperegion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 安山岩砂轮<br><code>toolsmith:grindstone-andesite-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-granite"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonescaperegion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonescaperegion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-granite-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-sandstone"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonescaperegion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonescaperegion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-sandstone-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-shale"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonescaperegion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonescaperegion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-shale-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-andesite"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonescaperegion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonescaperegion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-andesite-north",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>雕刻工具手柄 · cape-handle</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 W | 变体材料（按代码匹配）<br><code>floralzonescaperegion:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 雕刻工具手柄<br><code>toolsmith:handle</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：1；网格高度：2。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-K
-W
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "K,W",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "W": {
-        "type": "block",
-        "code": "floralzonescaperegion:supportbeam-*"
-      }
-    },
-    "width": 1,
-    "height": 2,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:handle",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>工作台 · cape-workbench</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonescaperegion:plank-*</code> | 3 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonescaperegion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 工作台<br><code>toolsmith:workbench-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PPP
-QSQ
-Q_Q
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "PPP,QSQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "item",
-        "code": "game:saw-*",
-        "isTool": true
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonescaperegion:plank-*",
-        "quantity": 3
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonescaperegion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:workbench-north",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>专业工具手柄 · caribbean-carpentedhandle</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 S | 砂纸<br><code>toolsmith:sandpaper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 W | 变体材料（按代码匹配）<br><code>floralzonescaribbeanregion:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 专业工具手柄<br><code>toolsmith:carpentedhandle</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：2。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KS
-W_
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "KS,W_",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "S": {
-        "type": "item",
-        "code": "toolsmith:sandpaper"
-      },
-      "W": {
-        "type": "block",
-        "code": "floralzonescaribbeanregion:supportbeam-*"
-      }
-    },
-    "width": 2,
-    "height": 2,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:carpentedhandle",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>花岗岩砂轮、砂岩砂轮、页岩砂轮、安山岩砂轮 · caribbean-grindstone</summary>
-
-**方案 1**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 花岗岩岩石<br><code>game:rock-granite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonescaribbeanregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonescaribbeanregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 花岗岩砂轮<br><code>toolsmith:grindstone-granite-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 2**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 砂岩岩石<br><code>game:rock-sandstone</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonescaribbeanregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonescaribbeanregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 砂岩砂轮<br><code>toolsmith:grindstone-sandstone-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 3**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 页岩岩石<br><code>game:rock-shale</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonescaribbeanregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonescaribbeanregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 页岩砂轮<br><code>toolsmith:grindstone-shale-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 4**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 安山岩岩石<br><code>game:rock-andesite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonescaribbeanregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonescaribbeanregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 安山岩砂轮<br><code>toolsmith:grindstone-andesite-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-granite"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonescaribbeanregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonescaribbeanregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-granite-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-sandstone"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonescaribbeanregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonescaribbeanregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-sandstone-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-shale"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonescaribbeanregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonescaribbeanregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-shale-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-andesite"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonescaribbeanregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonescaribbeanregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-andesite-north",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>雕刻工具手柄 · caribbean-handle</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 W | 变体材料（按代码匹配）<br><code>floralzonescaribbeanregion:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 雕刻工具手柄<br><code>toolsmith:handle</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：1；网格高度：2。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-K
-W
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "K,W",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "W": {
-        "type": "block",
-        "code": "floralzonescaribbeanregion:supportbeam-*"
-      }
-    },
-    "width": 1,
-    "height": 2,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:handle",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>工作台 · caribbean-workbench</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonescaribbeanregion:plank-*</code> | 3 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonescaribbeanregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 工作台<br><code>toolsmith:workbench-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PPP
-QSQ
-Q_Q
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "PPP,QSQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "item",
-        "code": "game:saw-*",
-        "isTool": true
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonescaribbeanregion:plank-*",
-        "quantity": 3
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonescaribbeanregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:workbench-north",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>专业工具手柄 · centralaustralian-carpentedhandle</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 S | 砂纸<br><code>toolsmith:sandpaper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 W | 变体材料（按代码匹配）<br><code>floralzonescentralaustralianregion:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 专业工具手柄<br><code>toolsmith:carpentedhandle</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：2。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KS
-W_
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "KS,W_",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "S": {
-        "type": "item",
-        "code": "toolsmith:sandpaper"
-      },
-      "W": {
-        "type": "block",
-        "code": "floralzonescentralaustralianregion:supportbeam-*"
-      }
-    },
-    "width": 2,
-    "height": 2,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:carpentedhandle",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>花岗岩砂轮、砂岩砂轮、页岩砂轮、安山岩砂轮 · centralaustralian-grindstone</summary>
-
-**方案 1**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 花岗岩岩石<br><code>game:rock-granite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonescentralaustralianregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonescentralaustralianregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 花岗岩砂轮<br><code>toolsmith:grindstone-granite-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 2**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 砂岩岩石<br><code>game:rock-sandstone</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonescentralaustralianregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonescentralaustralianregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 砂岩砂轮<br><code>toolsmith:grindstone-sandstone-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 3**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 页岩岩石<br><code>game:rock-shale</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonescentralaustralianregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonescentralaustralianregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 页岩砂轮<br><code>toolsmith:grindstone-shale-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 4**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 安山岩岩石<br><code>game:rock-andesite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonescentralaustralianregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonescentralaustralianregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 安山岩砂轮<br><code>toolsmith:grindstone-andesite-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-granite"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonescentralaustralianregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonescentralaustralianregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-granite-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-sandstone"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonescentralaustralianregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonescentralaustralianregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-sandstone-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-shale"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonescentralaustralianregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonescentralaustralianregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-shale-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-andesite"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonescentralaustralianregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonescentralaustralianregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-andesite-north",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>雕刻工具手柄 · centralaustralian-handle</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 W | 变体材料（按代码匹配）<br><code>floralzonescentralaustralianregion:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 雕刻工具手柄<br><code>toolsmith:handle</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：1；网格高度：2。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-K
-W
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "K,W",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "W": {
-        "type": "block",
-        "code": "floralzonescentralaustralianregion:supportbeam-*"
-      }
-    },
-    "width": 1,
-    "height": 2,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:handle",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>工作台 · centralaustralian-workbench</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonescentralaustralianregion:plank-*</code> | 3 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonescentralaustralianregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 工作台<br><code>toolsmith:workbench-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PPP
-QSQ
-Q_Q
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "PPP,QSQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "item",
-        "code": "game:saw-*",
-        "isTool": true
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonescentralaustralianregion:plank-*",
-        "quantity": 3
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonescentralaustralianregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:workbench-north",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>专业工具手柄 · mediterranean-carpentedhandle</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 S | 砂纸<br><code>toolsmith:sandpaper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 W | 变体材料（按代码匹配）<br><code>floralzonesmediterraneanregion:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 专业工具手柄<br><code>toolsmith:carpentedhandle</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：2。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KS
-W_
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "KS,W_",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "S": {
-        "type": "item",
-        "code": "toolsmith:sandpaper"
-      },
-      "W": {
-        "type": "block",
-        "code": "floralzonesmediterraneanregion:supportbeam-*"
-      }
-    },
-    "width": 2,
-    "height": 2,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:carpentedhandle",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>花岗岩砂轮、砂岩砂轮、页岩砂轮、安山岩砂轮 · mediterranean-grindstone</summary>
-
-**方案 1**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 花岗岩岩石<br><code>game:rock-granite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonesmediterraneanregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonesmediterraneanregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 花岗岩砂轮<br><code>toolsmith:grindstone-granite-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 2**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 砂岩岩石<br><code>game:rock-sandstone</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonesmediterraneanregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonesmediterraneanregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 砂岩砂轮<br><code>toolsmith:grindstone-sandstone-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 3**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 页岩岩石<br><code>game:rock-shale</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonesmediterraneanregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonesmediterraneanregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 页岩砂轮<br><code>toolsmith:grindstone-shale-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 4**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 安山岩岩石<br><code>game:rock-andesite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonesmediterraneanregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonesmediterraneanregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 安山岩砂轮<br><code>toolsmith:grindstone-andesite-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-granite"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonesmediterraneanregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonesmediterraneanregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-granite-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-sandstone"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonesmediterraneanregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonesmediterraneanregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-sandstone-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-shale"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonesmediterraneanregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonesmediterraneanregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-shale-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-andesite"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonesmediterraneanregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonesmediterraneanregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-andesite-north",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>雕刻工具手柄 · mediterranean-handle</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 W | 变体材料（按代码匹配）<br><code>floralzonesmediterraneanregion:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 雕刻工具手柄<br><code>toolsmith:handle</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：1；网格高度：2。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-K
-W
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "K,W",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "W": {
-        "type": "block",
-        "code": "floralzonesmediterraneanregion:supportbeam-*"
-      }
-    },
-    "width": 1,
-    "height": 2,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:handle",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>工作台 · mediterranean-workbench</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonesmediterraneanregion:plank-*</code> | 3 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonesmediterraneanregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 工作台<br><code>toolsmith:workbench-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PPP
-QSQ
-Q_Q
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "PPP,QSQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "item",
-        "code": "game:saw-*",
-        "isTool": true
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonesmediterraneanregion:plank-*",
-        "quantity": 3
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonesmediterraneanregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:workbench-north",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>专业工具手柄 · neozeylandicregion-carpentedhandle</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 S | 砂纸<br><code>toolsmith:sandpaper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 W | 变体材料（按代码匹配）<br><code>floralzonesneozeylandicregion:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 专业工具手柄<br><code>toolsmith:carpentedhandle</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：2。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KS
-W_
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "KS,W_",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "S": {
-        "type": "item",
-        "code": "toolsmith:sandpaper"
-      },
-      "W": {
-        "type": "block",
-        "code": "floralzonesneozeylandicregion:supportbeam-*"
-      }
-    },
-    "width": 2,
-    "height": 2,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:carpentedhandle",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>花岗岩砂轮、砂岩砂轮、页岩砂轮、安山岩砂轮 · neozeylandicregion-grindstone</summary>
-
-**方案 1**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 花岗岩岩石<br><code>game:rock-granite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonesneozeylandicregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonesneozeylandicregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 花岗岩砂轮<br><code>toolsmith:grindstone-granite-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 2**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 砂岩岩石<br><code>game:rock-sandstone</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonesneozeylandicregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonesneozeylandicregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 砂岩砂轮<br><code>toolsmith:grindstone-sandstone-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 3**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 页岩岩石<br><code>game:rock-shale</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonesneozeylandicregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonesneozeylandicregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 页岩砂轮<br><code>toolsmith:grindstone-shale-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 4**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 安山岩岩石<br><code>game:rock-andesite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonesneozeylandicregion:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonesneozeylandicregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 安山岩砂轮<br><code>toolsmith:grindstone-andesite-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-granite"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonesneozeylandicregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonesneozeylandicregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-granite-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-sandstone"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonesneozeylandicregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonesneozeylandicregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-sandstone-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-shale"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonesneozeylandicregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonesneozeylandicregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-shale-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-andesite"
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonesneozeylandicregion:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonesneozeylandicregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-andesite-north",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>雕刻工具手柄 · neozeylandicregion-handle</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 W | 变体材料（按代码匹配）<br><code>floralzonesneozeylandicregion:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 雕刻工具手柄<br><code>toolsmith:handle</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：1；网格高度：2。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-K
-W
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "K,W",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "W": {
-        "type": "block",
-        "code": "floralzonesneozeylandicregion:supportbeam-*"
-      }
-    },
-    "width": 1,
-    "height": 2,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:handle",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>工作台 · neozeylandicregion-workbench</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 P | 变体材料（按代码匹配）<br><code>floralzonesneozeylandicregion:plank-*</code> | 3 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>floralzonesneozeylandicregion:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 工作台<br><code>toolsmith:workbench-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PPP
-QSQ
-Q_Q
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "PPP,QSQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "item",
-        "code": "game:saw-*",
-        "isTool": true
-      },
-      "P": {
-        "type": "item",
-        "code": "floralzonesneozeylandicregion:plank-*",
-        "quantity": 3
-      },
-      "Q": {
-        "type": "item",
-        "code": "floralzonesneozeylandicregion:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:workbench-north",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>闪长岩砂轮、辉长岩砂轮、石英岩砂轮 · grindstone</summary>
-
-**方案 1**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 名称未汉化（见物品代码）<br><code>game:rock-diorite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 闪长岩砂轮<br><code>toolsmith:grindstone-diorite-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 2**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 名称未汉化（见物品代码）<br><code>game:rock-gabbro</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 辉长岩砂轮<br><code>toolsmith:grindstone-gabbro-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 3**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 名称未汉化（见物品代码）<br><code>game:rock-quartzite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 石英岩砂轮<br><code>toolsmith:grindstone-quartzite-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-diorite"
-      },
-      "P": {
-        "type": "item",
-        "code": "game:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "game:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-diorite-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-gabbro"
-      },
-      "P": {
-        "type": "item",
-        "code": "game:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "game:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-gabbro-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-quartzite"
-      },
-      "P": {
-        "type": "item",
-        "code": "game:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "game:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-quartzite-north",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>变体材料（按代码匹配） · whetstone</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 产物 | 变体材料（按代码匹配）<br><code>toolsmith:whetstone-{rock}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-
-**操作顺序：** 准备上表投入，核对所属加工设备及条件，再检查产物。此文件未提供通用工作台摆放图；锻造、陶塑或特殊加工的形状见原始定义。
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredient": {
-      "type": "item",
-      "code": "game:stone-*",
-      "name": "rock",
-      "allowedVariants": [
-        "diorite",
-        "gabbro",
-        "quartzite",
-        "jade",
-        "jasper"
-      ]
-    },
-    "pattern": [
-      [
-        "__________",
-        "___####___",
-        "___####___",
-        "___####___",
-        "___####___",
-        "___####___",
-        "___####___",
-        "___####___",
-        "___####___",
-        "__________"
-      ]
-    ],
-    "name": "Stone whetstone",
-    "output": {
-      "type": "item",
-      "code": "toolsmith:whetstone-{rock}"
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>变体材料（按代码匹配） · whetstone</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 产物 | 变体材料（按代码匹配）<br><code>toolsmith:whetstone-{rock}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-
-**操作顺序：** 准备上表投入，核对所属加工设备及条件，再检查产物。此文件未提供通用工作台摆放图；锻造、陶塑或特殊加工的形状见原始定义。
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredient": {
-      "type": "item",
-      "code": "game:stone-*",
-      "name": "rock",
-      "allowedVariants": [
-        "komatiite",
-        "monzonite",
-        "pyroxenite",
-        "serpentinite",
-        "syenite"
-      ]
-    },
-    "pattern": [
-      [
-        "__________",
-        "___####___",
-        "___####___",
-        "___####___",
-        "___####___",
-        "___####___",
-        "___####___",
-        "___####___",
-        "___####___",
-        "__________"
-      ]
-    ],
-    "name": "Stone whetstone",
-    "output": {
-      "type": "item",
-      "code": "toolsmith:whetstone-{rock}"
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
 <details><summary>布条 · fabricstrips-tailorsdelight-cloth</summary>
 
-**方案 1**
-
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 深蓝布料<br><code>tailorsdelight:cloth-darkblue</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 2**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 深棕布料<br><code>tailorsdelight:cloth-darkbrown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 3**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 深绿布料<br><code>tailorsdelight:cloth-darkgreen</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 4**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 深红布料<br><code>tailorsdelight:cloth-darkred</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 变体材料（按代码匹配）<br><code>tailorsdelight:cloth-{color}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -3169,16 +592,26 @@ KC
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "C": {
         "type": "item",
-        "code": "tailorsdelight:cloth-darkblue"
+        "code": "tailorsdelight:cloth-{color}"
       }
     },
     "width": 2,
     "height": 1,
+    "allowedVariants": {
+      "color": [
+        "darkblue",
+        "darkbrown",
+        "darkgreen",
+        "darkred"
+      ]
+    },
     "output": {
       "type": "item",
       "code": "toolsmith:fabricstrips-cloth",
@@ -3186,91 +619,7 @@ KC
       "attributes": {
         "modularPartRenderData": {
           "partTextures": {
-            "material": "tailorsdelight:block/cloth/dark/darkblue"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "tailorsdelight:cloth-darkbrown"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "tailorsdelight:block/cloth/dark/darkbrown"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "tailorsdelight:cloth-darkgreen"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "tailorsdelight:block/cloth/dark/darkgreen"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "tailorsdelight:cloth-darkred"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "tailorsdelight:block/cloth/dark/darkred"
+            "material": "tailorsdelight:block/cloth/dark/{color}"
           }
         }
       }
@@ -3289,7 +638,6 @@ KC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 L | 深蓝皮革<br><code>tailorsdelight:leather-darkblue</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
@@ -3305,7 +653,6 @@ KL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 L | 深棕皮革<br><code>tailorsdelight:leather-darkbrown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
@@ -3321,7 +668,6 @@ KL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 L | 深绿皮革<br><code>tailorsdelight:leather-darkgreen</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
@@ -3337,7 +683,6 @@ KL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 L | 深红皮革<br><code>tailorsdelight:leather-darkred</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
@@ -3353,7 +698,6 @@ KL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 L | 纳迪安皮革<br><code>tailorsdelight:leather-nadiyan</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
@@ -3375,7 +719,9 @@ KL
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "L": {
@@ -3404,7 +750,9 @@ KL
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "L": {
@@ -3433,7 +781,9 @@ KL
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "L": {
@@ -3462,7 +812,9 @@ KL
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "L": {
@@ -3491,7 +843,9 @@ KL
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "L": {
@@ -3522,623 +876,11 @@ KL
 
 </details>
 
-<details><summary>专业工具手柄 · tree-carpentedhandle</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 S | 砂纸<br><code>toolsmith:sandpaper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 W | 变体材料（按代码匹配）<br><code>wildcrafttree:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 专业工具手柄<br><code>toolsmith:carpentedhandle</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：2。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KS
-W_
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "KS,W_",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "S": {
-        "type": "item",
-        "code": "toolsmith:sandpaper"
-      },
-      "W": {
-        "type": "block",
-        "code": "wildcrafttree:supportbeam-*"
-      }
-    },
-    "width": 2,
-    "height": 2,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:carpentedhandle",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>雕刻工具手柄 · tree-handle</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 W | 变体材料（按代码匹配）<br><code>wildcrafttree:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 雕刻工具手柄<br><code>toolsmith:handle</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：1；网格高度：2。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-K
-W
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "K,W",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "W": {
-        "type": "block",
-        "code": "wildcrafttree:supportbeam-*"
-      }
-    },
-    "width": 1,
-    "height": 2,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:handle",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>花岗岩砂轮、砂岩砂轮、页岩砂轮、安山岩砂轮 · trees-grindstone</summary>
-
-**方案 1**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 花岗岩岩石<br><code>game:rock-granite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>wildcrafttree:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>wildcrafttree:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 花岗岩砂轮<br><code>toolsmith:grindstone-granite-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 2**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 砂岩岩石<br><code>game:rock-sandstone</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>wildcrafttree:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>wildcrafttree:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 砂岩砂轮<br><code>toolsmith:grindstone-sandstone-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 3**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 页岩岩石<br><code>game:rock-shale</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>wildcrafttree:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>wildcrafttree:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 页岩砂轮<br><code>toolsmith:grindstone-shale-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 4**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 安山岩岩石<br><code>game:rock-andesite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>wildcrafttree:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>wildcrafttree:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 安山岩砂轮<br><code>toolsmith:grindstone-andesite-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-granite"
-      },
-      "P": {
-        "type": "item",
-        "code": "wildcrafttree:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "wildcrafttree:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-granite-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-sandstone"
-      },
-      "P": {
-        "type": "item",
-        "code": "wildcrafttree:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "wildcrafttree:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-sandstone-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-shale"
-      },
-      "P": {
-        "type": "item",
-        "code": "wildcrafttree:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "wildcrafttree:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-shale-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-andesite"
-      },
-      "P": {
-        "type": "item",
-        "code": "wildcrafttree:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "wildcrafttree:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-andesite-north",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
-<details><summary>工作台 · trees-workbench</summary>
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 P | 变体材料（按代码匹配）<br><code>wildcrafttree:plank-*</code> | 3 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>wildcrafttree:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 工作台<br><code>toolsmith:workbench-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PPP
-QSQ
-Q_Q
-```
-
-<details><summary>技术说明：完整配方</summary>
-
-
-```json
-[
-  {
-    "ingredientPattern": "PPP,QSQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "item",
-        "code": "game:saw-*",
-        "isTool": true
-      },
-      "P": {
-        "type": "item",
-        "code": "wildcrafttree:plank-*",
-        "quantity": 3
-      },
-      "Q": {
-        "type": "item",
-        "code": "wildcrafttree:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:workbench-north",
-      "quantity": 1
-    }
-  }
-]
-```
-
-</details>
-
-</details>
-
 <details><summary>羊毛布条 · fabricstrips-wool-cloth</summary>
 
-**方案 1**
-
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 素色羊毛布<br><code>wool:cloth-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 2**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 媒染羊毛布<br><code>wool:cloth-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 3**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 蓝色羊毛布<br><code>wool:cloth-wool-blue</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 4**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 红色羊毛布<br><code>wool:cloth-wool-red</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 5**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 黄色羊毛布<br><code>wool:cloth-wool-yellow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 6**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 绿色羊毛布<br><code>wool:cloth-wool-green</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 7**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 紫色羊毛布<br><code>wool:cloth-wool-purple</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 8**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 粉色羊毛布<br><code>wool:cloth-wool-pink</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 9**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 橙色羊毛布<br><code>wool:cloth-wool-orange</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 10**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 棕色羊毛布<br><code>wool:cloth-wool-brown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 11**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 灰色羊毛布<br><code>wool:cloth-wool-gray</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 12**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 黑色羊毛布<br><code>wool:cloth-wool-black</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 13**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 白色羊毛布<br><code>wool:cloth-wool-white</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 14**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 深蓝色羊毛布<br><code>wool:cloth-wool-darkblue</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 15**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 深棕色羊毛布<br><code>wool:cloth-wool-darkbrown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 16**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 深绿色羊毛布<br><code>wool:cloth-wool-darkgreen</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 17**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 深红色羊毛布<br><code>wool:cloth-wool-darkred</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 变体材料（按代码匹配）<br><code>wool:cloth-wool-{color}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -4159,16 +901,39 @@ KC
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "C": {
         "type": "item",
-        "code": "wool:cloth-wool-plain"
+        "code": "wool:cloth-wool-{color}"
       }
     },
     "width": 2,
     "height": 1,
+    "allowedVariants": {
+      "color": [
+        "plain",
+        "mordant",
+        "blue",
+        "red",
+        "yellow",
+        "green",
+        "purple",
+        "pink",
+        "orange",
+        "brown",
+        "gray",
+        "black",
+        "white",
+        "darkblue",
+        "darkbrown",
+        "darkgreen",
+        "darkred"
+      ]
+    },
     "output": {
       "type": "item",
       "code": "toolsmith:fabricstrips-wool",
@@ -4176,455 +941,7 @@ KC
       "attributes": {
         "modularPartRenderData": {
           "partTextures": {
-            "material": "wool:block/cloth/wool/plain"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-mordant"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/mordant"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-blue"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "wool:block/cloth/wool/blue"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-red"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "wool:block/cloth/wool/red"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-yellow"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "wool:block/cloth/wool/yellow"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-green"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "wool:block/cloth/wool/green"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-purple"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "wool:block/cloth/wool/purple"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-pink"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "wool:block/cloth/wool/pink"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-orange"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "wool:block/cloth/wool/orange"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-brown"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "wool:block/cloth/wool/brown"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-gray"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "wool:block/cloth/wool/gray"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-black"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "wool:block/cloth/wool/black"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-white"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "wool:block/cloth/wool/white"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-darkblue"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "wool:block/cloth/wool/darkblue"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-darkbrown"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "wool:block/cloth/wool/darkbrown"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-darkgreen"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "wool:block/cloth/wool/darkgreen"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "wool:cloth-wool-darkred"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-wool",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "wool:block/cloth/wool/darkred"
+            "material": "wool:block/cloth/wool/{color}"
           }
         }
       }
@@ -4641,9 +958,8 @@ KC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 S | 砂纸<br><code>toolsmith:sandpaper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 W | 变体材料（按代码匹配）<br><code>game:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 变体材料（按代码匹配）<br><code>*:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 专业工具手柄<br><code>toolsmith:carpentedhandle</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。
@@ -4665,7 +981,9 @@ W_
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "S": {
@@ -4674,7 +992,7 @@ W_
       },
       "W": {
         "type": "block",
-        "code": "game:supportbeam-*"
+        "code": "*:supportbeam-*"
       }
     },
     "width": 2,
@@ -4696,7 +1014,6 @@ W_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 W | 木柴<br><code>game:firewood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 粗糙的工具手柄<br><code>toolsmith:crudehandle</code> | 1 | 未声明附加限制 |
 
@@ -4719,7 +1036,9 @@ W
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "W": {
@@ -4748,8 +1067,7 @@ W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 布料<br><code>game:cloth-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 变体材料（按代码匹配）<br><code>game:cloth-{color}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -4764,248 +1082,7 @@ KC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 媒染布料<br><code>game:cloth-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 3**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 蓝色布料<br><code>game:cloth-blue</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 4**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 红色布料<br><code>game:cloth-red</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 5**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 黄色布料<br><code>game:cloth-yellow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 6**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 绿色布料<br><code>game:cloth-green</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 7**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 紫色布料<br><code>game:cloth-purple</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 8**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 粉色布料<br><code>game:cloth-pink</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 9**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 橙色布料<br><code>game:cloth-orange</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 10**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 棕色布料<br><code>game:cloth-brown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 11**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 灰色布料<br><code>game:cloth-gray</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 12**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 黑色布料<br><code>game:cloth-black</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 13**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 白色布料<br><code>game:cloth-white</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 14**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>game:linen-diamond-down</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 15**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>game:linen-normal-down</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 16**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>game:linen-offset-down</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KC
-```
-
-**方案 17**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>game:linen-square-down</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 变体材料（按代码匹配）<br><code>game:linen-*-down</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -5026,16 +1103,35 @@ KC
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "C": {
         "type": "item",
-        "code": "game:cloth-plain"
+        "code": "game:cloth-{color}"
       }
     },
     "width": 2,
     "height": 1,
+    "allowedVariants": {
+      "color": [
+        "plain",
+        "mordant",
+        "blue",
+        "red",
+        "yellow",
+        "green",
+        "purple",
+        "pink",
+        "orange",
+        "brown",
+        "gray",
+        "black",
+        "white"
+      ]
+    },
     "output": {
       "type": "item",
       "code": "toolsmith:fabricstrips-cloth",
@@ -5043,7 +1139,7 @@ KC
       "attributes": {
         "modularPartRenderData": {
           "partTextures": {
-            "material": "game:block/cloth/linen/plain"
+            "material": "game:block/cloth/linen/{color}"
           }
         }
       }
@@ -5054,432 +1150,14 @@ KC
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "game:cloth-mordant"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/mordant"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "game:cloth-blue"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/blue"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "game:cloth-red"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/red"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "game:cloth-yellow"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/yellow"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "game:cloth-green"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/green"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "game:cloth-purple"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/purple"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "game:cloth-pink"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/pink"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "game:cloth-orange"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/orange"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "game:cloth-brown"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/brown"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "game:cloth-gray"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/gray"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "game:cloth-black"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/black"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "item",
-        "code": "game:cloth-white"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/white"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "C": {
         "type": "block",
-        "code": "game:linen-diamond-down"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/plain"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "block",
-        "code": "game:linen-normal-down"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/plain"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "block",
-        "code": "game:linen-offset-down"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-cloth",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/cloth/linen/plain"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KC",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "C": {
-        "type": "block",
-        "code": "game:linen-square-down"
+        "code": "game:linen-*-down"
       }
     },
     "width": 2,
@@ -5506,172 +1184,9 @@ KC
 
 <details><summary>皮革条 · fabricstrips-leather</summary>
 
-**方案 1**
-
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 L | 皮革<br><code>game:leather-normal-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KL
-```
-
-**方案 2**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 L | 橙色皮革<br><code>game:leather-normal-orange</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KL
-```
-
-**方案 3**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 L | 黑色皮革<br><code>game:leather-normal-black</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KL
-```
-
-**方案 4**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 L | 红色皮革<br><code>game:leather-normal-red</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KL
-```
-
-**方案 5**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 L | 蓝色皮革<br><code>game:leather-normal-blue</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KL
-```
-
-**方案 6**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 L | 紫色皮革<br><code>game:leather-normal-purple</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KL
-```
-
-**方案 7**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 L | 粉色皮革<br><code>game:leather-normal-pink</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KL
-```
-
-**方案 8**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 L | 白色皮革<br><code>game:leather-normal-white</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KL
-```
-
-**方案 9**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 L | 黄色皮革<br><code>game:leather-normal-yellow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KL
-```
-
-**方案 10**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 L | 灰色皮革<br><code>game:leather-normal-gray</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：2；网格高度：1。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-KL
-```
-
-**方案 11**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 L | 绿色皮革<br><code>game:leather-normal-green</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 L | 变体材料（按代码匹配）<br><code>game:leather-normal-{color}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -5692,16 +1207,33 @@ KL
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "L": {
         "type": "item",
-        "code": "game:leather-normal-plain"
+        "code": "game:leather-normal-{color}"
       }
     },
     "width": 2,
     "height": 1,
+    "allowedVariants": {
+      "color": [
+        "normal",
+        "orange",
+        "black",
+        "red",
+        "blue",
+        "purple",
+        "pink",
+        "white",
+        "yellow",
+        "gray",
+        "green"
+      ]
+    },
     "output": {
       "type": "item",
       "code": "toolsmith:fabricstrips-leather",
@@ -5709,287 +1241,7 @@ KL
       "attributes": {
         "modularPartRenderData": {
           "partTextures": {
-            "material": "game:block/leather/plain"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KL",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "L": {
-        "type": "item",
-        "code": "game:leather-normal-orange"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-leather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/leather/orange"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KL",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "L": {
-        "type": "item",
-        "code": "game:leather-normal-black"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-leather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/leather/black"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KL",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "L": {
-        "type": "item",
-        "code": "game:leather-normal-red"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-leather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/leather/red"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KL",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "L": {
-        "type": "item",
-        "code": "game:leather-normal-blue"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-leather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/leather/blue"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KL",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "L": {
-        "type": "item",
-        "code": "game:leather-normal-purple"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-leather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/leather/purple"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KL",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "L": {
-        "type": "item",
-        "code": "game:leather-normal-pink"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-leather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/leather/pink"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KL",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "L": {
-        "type": "item",
-        "code": "game:leather-normal-white"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-leather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/leather/white"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KL",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "L": {
-        "type": "item",
-        "code": "game:leather-normal-yellow"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-leather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/leather/yellow"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KL",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "L": {
-        "type": "item",
-        "code": "game:leather-normal-gray"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-leather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/leather/gray"
-          }
-        }
-      }
-    }
-  },
-  {
-    "ingredientPattern": "KL",
-    "ingredients": {
-      "K": {
-        "type": "item",
-        "code": "game:knife-*",
-        "isTool": true
-      },
-      "L": {
-        "type": "item",
-        "code": "game:leather-normal-green"
-      }
-    },
-    "width": 2,
-    "height": 1,
-    "output": {
-      "type": "item",
-      "code": "toolsmith:fabricstrips-leather",
-      "quantity": 2,
-      "attributes": {
-        "modularPartRenderData": {
-          "partTextures": {
-            "material": "game:block/leather/green"
+            "material": "game:block/leather/{color}"
           }
         }
       }
@@ -6008,7 +1260,6 @@ KL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 R | 小型生皮<br><code>game:hide-raw-small</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生皮条<br><code>toolsmith:fabricstrips-rawhide</code> | 2 | 未声明附加限制 |
 
@@ -6024,7 +1275,6 @@ KR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 R | 中型生皮<br><code>game:hide-raw-medium</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生皮条<br><code>toolsmith:fabricstrips-rawhide</code> | 4 | 未声明附加限制 |
 
@@ -6040,7 +1290,6 @@ KR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 R | 大型生皮<br><code>game:hide-raw-large</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生皮条<br><code>toolsmith:fabricstrips-rawhide</code> | 6 | 未声明附加限制 |
 
@@ -6056,7 +1305,6 @@ KR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 R | 巨型生皮<br><code>game:hide-raw-huge</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生皮条<br><code>toolsmith:fabricstrips-rawhide</code> | 10 | 未声明附加限制 |
 
@@ -6078,7 +1326,9 @@ KR
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "R": {
@@ -6099,7 +1349,9 @@ KR
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "R": {
@@ -6120,7 +1372,9 @@ KR
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "R": {
@@ -6141,7 +1395,9 @@ KR
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "R": {
@@ -6168,7 +1424,6 @@ KR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 S | 坚固皮革<br><code>game:leather-sturdy-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 坚固皮革条<br><code>toolsmith:fabricstrips-sturdy</code> | 2 | 未声明附加限制 |
 
@@ -6190,7 +1445,9 @@ KS
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "S": {
@@ -6213,73 +1470,14 @@ KS
 
 </details>
 
-<details><summary>花岗岩砂轮、砂岩砂轮、页岩砂轮、安山岩砂轮 · grindstone</summary>
-
-**方案 1**
+<details><summary>变体材料（按代码匹配） · grindstone</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 花岗岩岩石<br><code>game:rock-granite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 花岗岩砂轮<br><code>toolsmith:grindstone-granite-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 2**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 砂岩岩石<br><code>game:rock-sandstone</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 砂岩砂轮<br><code>toolsmith:grindstone-sandstone-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 3**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 页岩岩石<br><code>game:rock-shale</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 页岩砂轮<br><code>toolsmith:grindstone-shale-north</code> | 1 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PSP
-QQQ
-Q_Q
-```
-
-**方案 4**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 S | 安山岩岩石<br><code>game:rock-andesite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 2 | 未声明附加限制 |
-| 产物 | 安山岩砂轮<br><code>toolsmith:grindstone-andesite-north</code> | 1 | 未声明附加限制 |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:rock-{rock}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 P | 变体材料（按代码匹配）<br><code>*:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 Q | 变体材料（按代码匹配）<br><code>*:plank-*</code> | 2 | 未声明附加限制 |
+| 产物 | 变体材料（按代码匹配）<br><code>toolsmith:grindstone-{rock}-north</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -6301,98 +1499,31 @@ Q_Q
     "ingredients": {
       "S": {
         "type": "block",
-        "code": "game:rock-granite"
+        "code": "game:rock-{rock}"
       },
       "P": {
         "type": "item",
-        "code": "game:plank-*"
+        "code": "*:plank-*"
       },
       "Q": {
         "type": "item",
-        "code": "game:plank-*",
+        "code": "*:plank-*",
         "quantity": 2
       }
+    },
+    "allowedVariants": {
+      "rock": [
+        "granite",
+        "sandstone",
+        "shale",
+        "andesite"
+      ]
     },
     "width": 3,
     "height": 3,
     "output": {
       "type": "block",
-      "code": "toolsmith:grindstone-granite-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-sandstone"
-      },
-      "P": {
-        "type": "item",
-        "code": "game:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "game:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-sandstone-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-shale"
-      },
-      "P": {
-        "type": "item",
-        "code": "game:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "game:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-shale-north",
-      "quantity": 1
-    }
-  },
-  {
-    "ingredientPattern": "PSP,QQQ,Q_Q",
-    "ingredients": {
-      "S": {
-        "type": "block",
-        "code": "game:rock-andesite"
-      },
-      "P": {
-        "type": "item",
-        "code": "game:plank-*"
-      },
-      "Q": {
-        "type": "item",
-        "code": "game:plank-*",
-        "quantity": 2
-      }
-    },
-    "width": 3,
-    "height": 3,
-    "output": {
-      "type": "block",
-      "code": "toolsmith:grindstone-andesite-north",
+      "code": "toolsmith:grindstone-{rock}-north",
       "quantity": 1
     }
   }
@@ -6407,8 +1538,7 @@ Q_Q
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 W | 变体材料（按代码匹配）<br><code>game:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 变体材料（按代码匹配）<br><code>*:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 雕刻工具手柄<br><code>toolsmith:handle</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
@@ -6430,12 +1560,14 @@ W
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "W": {
         "type": "block",
-        "code": "game:supportbeam-*"
+        "code": "*:supportbeam-*"
       }
     },
     "width": 1,
@@ -6459,7 +1591,6 @@ W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 H | 粗糙的工具手柄<br><code>toolsmith:crudehandle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 木棍<br><code>game:stick</code> | 1 | 未声明附加限制 |
 
@@ -6475,7 +1606,6 @@ KH
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 H | 雕刻工具手柄<br><code>toolsmith:handle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 木柴<br><code>game:firewood</code> | 1 | 未声明附加限制 |
 
@@ -6491,7 +1621,6 @@ KH
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 H | 专业工具手柄<br><code>toolsmith:carpentedhandle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 木柴<br><code>game:firewood</code> | 1 | 未声明附加限制 |
 
@@ -6513,7 +1642,9 @@ KH
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "H": {
@@ -6534,7 +1665,9 @@ KH
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "H": {
@@ -6555,7 +1688,9 @@ KH
     "ingredients": {
       "K": {
         "type": "item",
-        "code": "game:knife-*",
+        "tags": [
+          "tool-knife"
+        ],
         "isTool": true
       },
       "H": {
@@ -6749,9 +1884,8 @@ P_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 3 | 未声明附加限制 |
-| 投入 Q | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 2 | 未声明附加限制 |
+| 投入 P | 变体材料（按代码匹配）<br><code>*:plank-*</code> | 3 | 未声明附加限制 |
+| 投入 Q | 变体材料（按代码匹配）<br><code>*:plank-*</code> | 2 | 未声明附加限制 |
 | 产物 | 工作台<br><code>toolsmith:workbench-north</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -6774,17 +1908,19 @@ Q_Q
     "ingredients": {
       "S": {
         "type": "item",
-        "code": "game:saw-*",
+        "tags": [
+          "tool-saw"
+        ],
         "isTool": true
       },
       "P": {
         "type": "item",
-        "code": "game:plank-*",
+        "code": "*:plank-*",
         "quantity": 3
       },
       "Q": {
         "type": "item",
-        "code": "game:plank-*",
+        "code": "*:plank-*",
         "quantity": 2
       }
     },

@@ -1,165 +1,168 @@
 <!-- generated:start -->
 # rusticcookery.json
 
+[Rustic Cookery](/mods/entries/rusticcookery) · 服务端 · `ModConfig/rusticcookery.json`
+
+按文件中原料或烹饪分组调整设置。用同样的肉块、炖液和配菜完成一盘，再查看成品。
+
+路径用 / 分隔，数组下标从 0 开始。
+
+| 字段路径 | 类型 | 当前值 | 作用 |
+| --- | --- | --- | --- |
+| <code>/ConfigVersionNote</code> | string | <code>"ConfigVersion is managed by the mod: after a mod update it brings only the changed defaults into this file and keeps everything else you set. Changing it has no useful effect."</code> | 说明配置版本的说明文字。 |
+| <code>/ConfigVersion</code> | number | <code>5</code> | 文件结构的版本号，供模组识别或迁移旧设置。 |
+| <code>/SlabSize</code> | number | <code>6</code> | 每块肉板由多少原料组成。 |
+| <code>/MixRedMeatSlabs</code> | boolean | <code>true</code> | 允许不同红肉一起组成肉板。 |
+| <code>/AutoSlabs</code> | boolean | <code>true</code> | 自动把符合条件的肉转换为肉板。 |
+| <code>/ExtraSlabs</code> | boolean | <code>true</code> | 启用额外种类的肉板。 |
+| <code>/SmokingSeconds</code> | number | <code>2880</code> | 完成熏制所需的秒数。 |
+| <code>/FullSmokeAmount</code> | number | <code>64</code> | 达到完全熏制所需的烟量。 |
+| <code>/KnifeSliceSeconds</code> | number | <code>1.5</code> | 用刀完成一次切片的秒数。 |
+| <code>/BraiseFatSeconds</code> | number | <code>20</code> | 焖煮时处理油脂的秒数。 |
+| <code>/BraiseBrownSeconds</code> | number | <code>30</code> | 焖煮时煎褐肉类的秒数。 |
+| <code>/BraiseSoftenSeconds</code> | number | <code>30</code> | 焖煮时将配料煮软的秒数。 |
+| <code>/BraiseReduceSeconds</code> | number | <code>120</code> | 焖煮时收汁的秒数。 |
+| <code>/BraiseRouxSeconds</code> | number | <code>30</code> | 焖煮时制作面糊的秒数。 |
+| <code>/RouxSatiety</code> | number | <code>150</code> | 面糊提供的饱食度。 |
+| <code>/SmokedFreshDays</code> | number | <code>40</code> | 熏制后基础保鲜天数。 |
+| <code>/DishSatietyBonusPercent</code> | number | <code>0</code> | 成盘料理的饱食度加成百分比。 |
+| <code>/PotRoastBonusPercent</code> | number | <code>20</code> | 锅烤菜肴的饱食度加成百分比。 |
+| <code>/BraiseBonusPercent</code> | number | <code>10</code> | 焖煮菜肴的饱食度加成百分比。 |
+| <code>/EggDishBonusPercent</code> | number | <code>10</code> | 蛋料理的饱食度加成百分比。 |
+| <code>/SeasoningBonusPercent</code> | number | <code>10</code> | 使用调味料的饱食度加成百分比。 |
+| <code>/ExtrasSatietyPercent</code> | number | <code>100</code> | 附加配料折入饱食度的百分比。 |
+| <code>/SplitPortionsEvenly</code> | boolean | <code>true</code> | 分餐时平均分配份量。 |
+| <code>/PotRoastBakeSeconds</code> | number | <code>240</code> | 锅烤的烘烤秒数。 |
+| <code>/UncoveredDishPerishMul</code> | number | <code>1.5</code> | 未盖餐盘的变质速度倍率。 |
+| <code>/SmokeScanRadius</code> | number | <code>1.5</code> | 搜索烟源的半径。 |
+| <code>/FallbackRangeBelow</code> | number | <code>4</code> | 备用烟源检查向下搜索的距离。 |
+| <code>/FallbackHorizontalRange</code> | number | <code>2</code> | 备用烟源检查的水平范围。 |
+| <code>/FallbackRequireEnclosedRoom</code> | boolean | <code>true</code> | 备用烟源判定是否要求密闭房间。 |
+| <code>/SlabRules/0/Code</code> | string | <code>"game:bear-*-adult-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/0/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/0/RedMeatShare</code> | number | <code>0.34</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/0/ExtraSlabs</code> | number | <code>1</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/0/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/1/Code</code> | string | <code>"game:deer-*-adult-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/1/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/1/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/1/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/1/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/2/Code</code> | string | <code>"game:tameddeer-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/2/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/2/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/2/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/2/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/3/Code</code> | string | <code>"game:pig-*-adult-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/3/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/3/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/3/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/3/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/4/Code</code> | string | <code>"game:pig-*-elder-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/4/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/4/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/4/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/4/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/5/Code</code> | string | <code>"game:goat-*-adult-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/5/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/5/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/5/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/5/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/6/Code</code> | string | <code>"game:sheep-*-adult-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/6/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/6/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/6/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/6/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/7/Code</code> | string | <code>"game:gazelle-*-adult-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/7/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/7/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/7/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/7/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/8/Code</code> | string | <code>"butchering:deadbear-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/8/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/8/RedMeatShare</code> | number | <code>0.34</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/8/ExtraSlabs</code> | number | <code>1</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/8/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/9/Code</code> | string | <code>"butchering:deaddeer-*-adult-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/9/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/9/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/9/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/9/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/10/Code</code> | string | <code>"butchering:deaddeer-*-adultlarge-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/10/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/10/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/10/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/10/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/11/Code</code> | string | <code>"butchering:deadmoose-male-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/11/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/11/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/11/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/11/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/12/Code</code> | string | <code>"butchering:deadpig-male-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/12/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/12/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/12/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/12/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/13/Code</code> | string | <code>"butchering:deadpig-female-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/13/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/13/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/13/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/13/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/14/Code</code> | string | <code>"butchering:deadgoat-*-adult-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/14/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/14/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/14/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/14/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/15/Code</code> | string | <code>"butchering:deadgoat-*-adultlarge-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/15/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/15/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/15/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/15/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/16/Code</code> | string | <code>"butchering:deadsheep-male-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/16/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/16/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/16/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/16/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/17/Code</code> | string | <code>"butchering:deadsheep-female-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/17/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/17/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/17/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/17/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/18/Code</code> | string | <code>"butchering:deadgazelle-male-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/18/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/18/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/18/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/18/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/19/Code</code> | string | <code>"butchering:deadgazelle-female-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/19/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/19/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/19/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/19/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/20/Code</code> | string | <code>"teapotsgiantboar:giantboar-giant-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/20/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/20/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/20/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/20/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/21/Code</code> | string | <code>"teapotsgiantboar:tame-giantboar-giant-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/21/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/21/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/21/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/21/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/22/Code</code> | string | <code>"teapotsgiantboar:deadgiantboar-*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/22/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/22/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/22/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/22/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/23/Code</code> | string | <code>"teapotsgreatbighorn:greathorn-0*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/23/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/23/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/23/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/23/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+| <code>/SlabRules/24/Code</code> | string | <code>"teapotsgreatbighorn:tame-greathorn-0*"</code> | 该食材条目使用的物品代码。 |
+| <code>/SlabRules/24/Enabled</code> | boolean | <code>true</code> | 是否启用这项食材规则。 |
+| <code>/SlabRules/24/RedMeatShare</code> | number | <code>0</code> | 该成分计入红肉混合份额的比例。 |
+| <code>/SlabRules/24/ExtraSlabs</code> | number | <code>0</code> | 启用额外种类的肉板。 |
+| <code>/SlabRules/24/ExtraSlabMeat</code> | string | <code>"redmeat"</code> | 将该材料当作额外肉板原料。 |
+
 [返回全部配置表](/admin/config-tables)
-
-
-| 字段路径 | 类型 | 当前值 |
-| --- | --- | --- |
-| <code>/ConfigVersionNote</code> | string | <code>"ConfigVersion is managed by the mod: after a mod update it brings only the changed defaults into this file and keeps everything else you set. Changing it has no useful effect."</code> |
-| <code>/ConfigVersion</code> | number | <code>5</code> |
-| <code>/SlabSize</code> | number | <code>6</code> |
-| <code>/MixRedMeatSlabs</code> | boolean | <code>true</code> |
-| <code>/AutoSlabs</code> | boolean | <code>true</code> |
-| <code>/ExtraSlabs</code> | boolean | <code>true</code> |
-| <code>/SmokingSeconds</code> | number | <code>2880</code> |
-| <code>/FullSmokeAmount</code> | number | <code>64</code> |
-| <code>/KnifeSliceSeconds</code> | number | <code>1.5</code> |
-| <code>/BraiseFatSeconds</code> | number | <code>20</code> |
-| <code>/BraiseBrownSeconds</code> | number | <code>30</code> |
-| <code>/BraiseSoftenSeconds</code> | number | <code>30</code> |
-| <code>/BraiseReduceSeconds</code> | number | <code>120</code> |
-| <code>/BraiseRouxSeconds</code> | number | <code>30</code> |
-| <code>/RouxSatiety</code> | number | <code>150</code> |
-| <code>/SmokedFreshDays</code> | number | <code>40</code> |
-| <code>/DishSatietyBonusPercent</code> | number | <code>0</code> |
-| <code>/PotRoastBonusPercent</code> | number | <code>20</code> |
-| <code>/BraiseBonusPercent</code> | number | <code>10</code> |
-| <code>/EggDishBonusPercent</code> | number | <code>10</code> |
-| <code>/SeasoningBonusPercent</code> | number | <code>10</code> |
-| <code>/ExtrasSatietyPercent</code> | number | <code>100</code> |
-| <code>/SplitPortionsEvenly</code> | boolean | <code>true</code> |
-| <code>/PotRoastBakeSeconds</code> | number | <code>240</code> |
-| <code>/UncoveredDishPerishMul</code> | number | <code>1.5</code> |
-| <code>/SmokeScanRadius</code> | number | <code>1.5</code> |
-| <code>/FallbackRangeBelow</code> | number | <code>4</code> |
-| <code>/FallbackHorizontalRange</code> | number | <code>2</code> |
-| <code>/FallbackRequireEnclosedRoom</code> | boolean | <code>true</code> |
-| <code>/SlabRules/0/Code</code> | string | <code>"game:bear-*-adult-*"</code> |
-| <code>/SlabRules/0/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/0/RedMeatShare</code> | number | <code>0.34</code> |
-| <code>/SlabRules/0/ExtraSlabs</code> | number | <code>1</code> |
-| <code>/SlabRules/0/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/1/Code</code> | string | <code>"game:deer-*-adult-*"</code> |
-| <code>/SlabRules/1/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/1/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/1/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/1/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/2/Code</code> | string | <code>"game:tameddeer-*"</code> |
-| <code>/SlabRules/2/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/2/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/2/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/2/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/3/Code</code> | string | <code>"game:pig-*-adult-*"</code> |
-| <code>/SlabRules/3/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/3/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/3/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/3/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/4/Code</code> | string | <code>"game:pig-*-elder-*"</code> |
-| <code>/SlabRules/4/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/4/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/4/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/4/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/5/Code</code> | string | <code>"game:goat-*-adult-*"</code> |
-| <code>/SlabRules/5/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/5/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/5/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/5/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/6/Code</code> | string | <code>"game:sheep-*-adult-*"</code> |
-| <code>/SlabRules/6/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/6/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/6/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/6/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/7/Code</code> | string | <code>"game:gazelle-*-adult-*"</code> |
-| <code>/SlabRules/7/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/7/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/7/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/7/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/8/Code</code> | string | <code>"butchering:deadbear-*"</code> |
-| <code>/SlabRules/8/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/8/RedMeatShare</code> | number | <code>0.34</code> |
-| <code>/SlabRules/8/ExtraSlabs</code> | number | <code>1</code> |
-| <code>/SlabRules/8/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/9/Code</code> | string | <code>"butchering:deaddeer-*-adult-*"</code> |
-| <code>/SlabRules/9/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/9/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/9/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/9/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/10/Code</code> | string | <code>"butchering:deaddeer-*-adultlarge-*"</code> |
-| <code>/SlabRules/10/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/10/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/10/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/10/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/11/Code</code> | string | <code>"butchering:deadmoose-male-*"</code> |
-| <code>/SlabRules/11/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/11/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/11/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/11/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/12/Code</code> | string | <code>"butchering:deadpig-male-*"</code> |
-| <code>/SlabRules/12/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/12/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/12/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/12/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/13/Code</code> | string | <code>"butchering:deadpig-female-*"</code> |
-| <code>/SlabRules/13/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/13/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/13/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/13/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/14/Code</code> | string | <code>"butchering:deadgoat-*-adult-*"</code> |
-| <code>/SlabRules/14/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/14/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/14/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/14/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/15/Code</code> | string | <code>"butchering:deadgoat-*-adultlarge-*"</code> |
-| <code>/SlabRules/15/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/15/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/15/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/15/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/16/Code</code> | string | <code>"butchering:deadsheep-male-*"</code> |
-| <code>/SlabRules/16/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/16/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/16/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/16/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/17/Code</code> | string | <code>"butchering:deadsheep-female-*"</code> |
-| <code>/SlabRules/17/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/17/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/17/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/17/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/18/Code</code> | string | <code>"butchering:deadgazelle-male-*"</code> |
-| <code>/SlabRules/18/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/18/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/18/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/18/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/19/Code</code> | string | <code>"butchering:deadgazelle-female-*"</code> |
-| <code>/SlabRules/19/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/19/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/19/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/19/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/20/Code</code> | string | <code>"teapotsgiantboar:giantboar-giant-*"</code> |
-| <code>/SlabRules/20/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/20/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/20/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/20/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/21/Code</code> | string | <code>"teapotsgiantboar:tame-giantboar-giant-*"</code> |
-| <code>/SlabRules/21/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/21/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/21/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/21/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/22/Code</code> | string | <code>"teapotsgiantboar:deadgiantboar-*"</code> |
-| <code>/SlabRules/22/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/22/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/22/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/22/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/23/Code</code> | string | <code>"teapotsgreatbighorn:greathorn-0*"</code> |
-| <code>/SlabRules/23/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/23/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/23/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/23/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-| <code>/SlabRules/24/Code</code> | string | <code>"teapotsgreatbighorn:tame-greathorn-0*"</code> |
-| <code>/SlabRules/24/Enabled</code> | boolean | <code>true</code> |
-| <code>/SlabRules/24/RedMeatShare</code> | number | <code>0</code> |
-| <code>/SlabRules/24/ExtraSlabs</code> | number | <code>0</code> |
-| <code>/SlabRules/24/ExtraSlabMeat</code> | string | <code>"redmeat"</code> |
-
-配置表没有列为默认值的内容均来自当前实例；不应直接照搬到另一个服务器。Seraph 的已核验含义、范围和生效方式见[管理员入口](/admin/)。
 <!-- generated:end -->

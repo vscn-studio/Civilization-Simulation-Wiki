@@ -1,10 +1,9 @@
-from local_inputs import required_dir, source_dir
+from local_inputs import required_dir
 import json, os, re, zipfile, hashlib, html
 from pathlib import Path
 from html.parser import HTMLParser
 ROOT = Path(__file__).resolve().parent.parent
 PACK = required_dir('SERAPH_MODS_DIR')
-SURVIVAL = source_dir('SERAPH_SURVIVAL_SOURCE', 'Seraph Living Survival Simulation')
 OUT = ROOT / 'docs' / 'mods' / 'entries'
 OUT.mkdir(parents=True, exist_ok=True)
 
@@ -75,22 +74,31 @@ from site_catalogue import main as refresh_catalogue
 refresh_catalogue()
 
 class TextHTML(HTMLParser):
-    def __init__(self): super().__init__(); self.parts=[]; self.skip_link=False
+    def __init__(self): super().__init__(); self.parts=[]
     def handle_starttag(self,tag,attrs):
         if tag=='br': self.parts.append('\n')
         elif tag in ('p','div'): self.parts.append('\n\n')
         elif tag=='strong': self.parts.append('**')
-        elif tag=='a' and any(k=='href' and v and v.startswith('handbook://') for k,v in attrs): self.skip_link=True
     def handle_endtag(self,tag):
         if tag=='strong': self.parts.append('**')
-        elif tag=='a': self.skip_link=False
         elif tag in ('p','div'): self.parts.append('\n\n')
     def handle_data(self,data):
-        if not self.skip_link: self.parts.append(data)
-langs=json.loads((SURVIVAL/'assets/vsslssmod/lang/zh-cn.json').read_text(encoding='utf-8-sig'))
-chapters=['# 生存模拟游戏内手册','', '生存模拟 1.0.3 中文游戏内手册。游戏内可按 H 搜索并查看相关物品；数值会受配置影响。','']
-for f in sorted((SURVIVAL/'assets/vsslssmod/config/handbook').glob('*.json')):
-    d=json.loads(f.read_text(encoding='utf-8-sig')); title=langs.get(d['title'].split(':',1)[-1],d['title']); text=langs.get(d['text'].split(':',1)[-1],d['text']); parser=TextHTML(); parser.feed(text)
+        self.parts.append(data)
+survival=next(e for e in entries if e['id']=='vsslssmod')
+package=PACK/survival['file']
+prefix='assets/vsslssmod/config/handbook/'
+langfile='assets/vsslssmod/lang/zh-cn.json'
+if package.is_dir():
+    langs=json.loads((package/langfile).read_text(encoding='utf-8-sig'))
+    handbook=[json.loads(p.read_text(encoding='utf-8-sig')) for p in sorted((package/prefix).glob('*.json'))]
+else:
+    with zipfile.ZipFile(package) as archive:
+        langs=json.loads(archive.read(langfile).decode('utf-8-sig'))
+        handbook=[json.loads(archive.read(n).decode('utf-8-sig')) for n in sorted(archive.namelist()) if n.startswith(prefix) and n.endswith('.json')]
+survival_version=survival['version']
+chapters=['# 生存模拟游戏内手册','', f'生存模拟 {survival_version} 中文游戏内手册。按 H 搜索章节标题或物品名称即可查看配方。','']
+for d in handbook:
+    title=langs.get(d['title'].split(':',1)[-1],d['title']); text=langs.get(d['text'].split(':',1)[-1],d['text']); parser=TextHTML(); parser.feed(text)
     body=re.sub(r'\n{3,}','\n\n',''.join(parser.parts)).strip().replace('<','&lt;')
     chapters += ['## '+title, '', body, '']
 from wiki_content import write_generated

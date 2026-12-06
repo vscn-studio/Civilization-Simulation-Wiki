@@ -1,47 +1,104 @@
-# -*- coding: utf-8 -*-
-from local_inputs import required_dir, source_dir
-"""All installed configuration leaf values, with credentials and identity data redacted."""
-import hashlib, html, json, os, re
-from pathlib import Path
-from asset_catalogue import parse_many, esc, write
-ROOT=Path(__file__).resolve().parent.parent
-CFG = required_dir('SERAPH_MODCONFIG_DIR')
-# Never copy server authentication material or lists of real player identities into public pages.
-SECRET=re.compile(r'password|passwd|secret|token|credential|authorization|privatekey|apikey|authkey|connectionstring|webhook|endpoint|serveraddress|ipaddress|\bhost\b|playeruid|playername|allowedplayers|adminuid|owneruid|whitelistedplayers',re.I)
-PRIVATE_FILE=re.compile(r'auth|player.?history|audit|clientlog|identity|account',re.I)
+"""Publish editable configuration for installed mods, keeping private instance data local."""
+import hashlib
+import html
+import json
+import re
 
-def leaves(v,p='',hidden=False):
-    hidden=hidden or bool(SECRET.search(p))
-    if hidden: yield p,'已隐藏','敏感字段'; return
-    if isinstance(v,dict) and v:
-        for k,x in v.items(): yield from leaves(x,p+'/'+str(k))
-    elif isinstance(v,list) and v:
-        for i,x in enumerate(v): yield from leaves(x,p+'/'+str(i))
+from local_inputs import ROOT, required_dir
+from field_help import meaning
+from mod_settings import owner_of
+from pack_configuration import collect, parse_json5
+from wiki_content import prune_generated, write_generated
+
+
+PRIVATE = re.compile(
+    r'password|passwd|secret|token|credential|privatekey|apikey|authkey|connectionstring|webhook|'
+    r'endpoint|url|listenprefix|serveraddress|ipaddress|\bhost\b|playeruid|playername|adminuid|'
+    r'owneruid|whitelistedplayers|allowedplayers|device(name|id)|directory|modelpath|serverinstanceid|'
+    r'serverprofiles|playervolumeoverrides|persistentchannels|channelid|clientid|blockedplayer|mutedplayer|'
+    r'^pinned$|^panels$|^custom$|^chosen$|^profiled$', re.I)
+DOC_TYPES = {'str': 'string', 'dict': 'object', 'list': 'array', 'bool': 'boolean',
+             'int': 'number', 'float': 'number', 'NoneType': 'null'}
+
+
+def esc(s):
+    return html.escape(str(s), quote=False).replace('|', '&#124;').replace('`', '&#96;').replace('{{', '&#123;&#123;').replace('\n', '<br>')
+
+
+def slug(name):
+    return hashlib.sha256(name.encode()).hexdigest()[:12]
+
+
+def config_link(name):
+    return f'[{esc(name)}](/reference/configs/{slug(name)})'
+
+
+def leaves(value, path='', private=False):
+    typ = DOC_TYPES[type(value).__name__]
+    if private:
+        yield path, typ, '已隐藏'
+    elif isinstance(value, dict) and value:
+        for key, child in value.items():
+            part = key.replace('~', '~0').replace('/', '~1')
+            yield from leaves(child, path+'/'+part, bool(PRIVATE.search(key)))
+    elif isinstance(value, list) and value:
+        for i, child in enumerate(value):
+            yield from leaves(child, f'{path}/{i}')
+    elif isinstance(value, str) and re.search(r'(?:https?|wss?)://|[A-Za-z]:[\\/]|^\\\\|^\d{1,3}(?:\.\d{1,3}){3}(?::\d+)?$', value, re.I):
+        yield path, typ, '已隐藏地址或路径'
     else:
-        typ='null' if v is None else 'boolean' if isinstance(v,bool) else 'number' if isinstance(v,(int,float)) else 'string' if isinstance(v,str) else 'array' if isinstance(v,list) else 'object'
-        if isinstance(v,str) and (re.search(r'https?://|wss?://',v) or re.fullmatch(r'\d{1,3}(?:\.\d{1,3}){3}(?::\d+)?',v)):
-            yield p,'已隐藏地址',typ
-        else: yield p,json.dumps(v,ensure_ascii=False),typ
+        yield path, typ, json.dumps(value, ensure_ascii=False)
+
+
+def write_page(path, lines):
+    write_generated(ROOT/'docs'/path, '\n'.join(lines))
+
 
 def main():
-    files=sorted(p for p in CFG.rglob('*') if p.is_file())
-    parsed=parse_many([p.read_text(encoding='utf-8-sig') for p in files])
-    lines=['# 全部整合包配置表','','逐文件展开当前服务器配置快照的全部叶子字段，数组使用从 0 开始的索引。这里是文件中的实际值，不是作者默认值；没有读取到源码的字段不凭名称编造作用或取值范围。','',
-           '认证字段、玩家身份列表和连接地址保留字段位置并隐藏值。配置改变后是否需要重启，应按模组加载流程判断；文明主配置的热重载不能用于其他模组。','',
-           '| 配置文件 | 字段数 | 状态 |','| --- | ---: | --- |']
-    total=0
-    for p,result in zip(files,parsed):
-        rel=p.relative_to(CFG).as_posix(); slug=hashlib.sha256(rel.encode()).hexdigest()[:12]
-        rows=[] if 'error' in result else list(leaves(result['value'],hidden=bool(PRIVATE_FILE.search(rel))))
-        total+=len(rows)
-        lines.append(f'| [{esc(rel)}](/reference/configs/{slug}) | {len(rows)} | '+('解析失败' if 'error' in result else '完整字段表')+' |')
-        body=[f'# {esc(rel)}','','[返回全部配置表](/admin/config-tables)','',f'来源：指定服务器 `ModConfig/{esc(rel)}`；路径以 `/` 分隔，数字是数组索引。','']
-        if 'error' in result: body += ['解析失败：'+esc(result['error'])]
-        else:
-            body+=['| 字段路径 | 类型 | 当前值 |','| --- | --- | --- |']
-            for key,value,typ in rows: body.append(f'| <code>{esc(key or "/")}</code> | {typ} | <code>{esc(value)}</code> |')
-        body+=['','配置表没有列为默认值的内容均来自当前实例；不应直接照搬到另一个服务器。Seraph 的已核验含义、范围和生效方式见[管理员入口](/admin/)。']
-        write(f'docs/reference/configs/{slug}.md','\n'.join(body)+'\n')
-    write('docs/admin/config-tables.md','\n'.join(lines)+'\n')
-    print(f'configuration files={len(files)}, leaf rows={total}')
-if __name__=='__main__': main()
+    cfg = required_dir('SERAPH_MODCONFIG_DIR')
+    entries = json.loads((ROOT/'scripts/inventory-manifest.json').read_text(encoding='utf-8'))
+    installed = {e['slug']: e for e in entries}
+    snapshot = collect(required_dir('SERAPH_MODS_DIR'), entries)
+    instance_files = {}
+    for path in sorted(cfg.rglob('*.json')):
+        relative = path.relative_to(cfg).as_posix()
+        owner = owner_of(relative)
+        if owner and owner[0] in installed:
+            instance_files[relative] = (path, owner)
+    parsed = parse_json5([p.read_text(encoding='utf-8-sig') for p, _ in instance_files.values()])
+    table = ['# 整合包配置字段表', '', '当前值来自这个整合包实例的 `ModConfig`。点击文件名可查每项设置的作用、类型、实例值及验证步骤。玩家标识、认证信息、设备名称和连接地址已隐藏。', '',
+             '| 配置文件 | 所属模组 | 使用端 | 字段数 |', '| --- | --- | --- | ---: |']
+    core = ['# 已安装 Seraph 配置实值', '', '以下文件来自当前实例。各项发布默认值见[文明配置](/admin/civilization-config)、[生存配置](/admin/survival-config-full)和[文明补丁](/guide/patches)。', '']
+    total = 0
+    for (name, (_, (mod, side, tutorial))), result in zip(instance_files.items(), parsed):
+        if 'error' in result:
+            raise ValueError(f"{name}: {result['error']}")
+        rows = list(leaves(result['value']))
+        total += len(rows)
+        snapshot[mod].setdefault('files', []).append(name)
+        table.append(f"| {config_link(name)} | [{esc(installed[mod]['name'])}](/mods/entries/{mod}) | {side} | {len(rows)} |")
+        body = [f'# {esc(name)}', '', f'[{esc(installed[mod]["name"])}](/mods/entries/{mod}) · {side} · `ModConfig/{name}`', '',
+                tutorial, '', '路径用 / 分隔，数组下标从 0 开始。', '',
+                '| 字段路径 | 类型 | 当前值 | 作用 |', '| --- | --- | --- | --- |']
+        schema = {f[0]: f[4] for d in snapshot[mod]['definitions'] for f in d['fields']}
+        fields = []
+        for key, typ, value in rows:
+            help_text = meaning(name, key, schema, result['value'])
+            if not help_text:
+                raise ValueError(f'Missing field explanation: {name} {key}')
+            fields.append(f'| <code>{esc(key or "/")}</code> | {typ} | <code>{esc(value)}</code> | {esc(help_text)} |')
+        write_page(f'reference/configs/{slug(name)}.md', body+fields+['', '[返回全部配置表](/admin/config-tables)'])
+        if mod in ('vsscsmod', 'vsscpmod', 'vsslssmod'):
+            core.extend([f'## {name}', '', tutorial, '', config_link(name), '', *body[-2:], *fields, ''])
+    table[2:2] = [f'已收录 **{len(instance_files)}** 份实例文件，共 **{total}** 行。按模组查可选文件、世界设置与包内参数，见[配置教程总表](/admin/modconfig-inventory)。', '']
+    write_page('admin/config-tables.md', table)
+    write_page('admin/installed-configs.md', core)
+    prune_generated(ROOT/'docs/reference/configs', {slug(n) for n in instance_files})
+    (ROOT/'scripts/pack-settings.json').write_text(json.dumps(snapshot, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+    from site_catalogue import main as publish
+    publish()
+    print(f'{len(instance_files)} instance configuration files, {total} field rows')
+
+
+if __name__ == '__main__':
+    main()

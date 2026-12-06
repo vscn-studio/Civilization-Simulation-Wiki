@@ -13,7 +13,7 @@
 | `DrinkServingL` / `DrinkCooldownRealSeconds` | `0.25` / `3` | 单次饮水升数、现实秒冷却 |
 | `DigestionGPerGameHour` | `1667` | 每游戏小时食物消化量，克 |
 | `Digestion.WaterMlPerHour` / `WaterHalfLifeHours` | `2000` / `0.3333333333333333` | 每游戏小时吸水上限和胃水半衰期 |
-| `SolarPowerWAtFullExposure` | `500` | 完全暴露时的日光热量，瓦 |
+| `SolarPowerWAtFullExposure` | `120` | 完全暴露时人体吸收的最大太阳热量，瓦 |
 | `ClothingCloByCode` / `HeadgearShadeByCode` | `{}` | 按物品代码覆盖保暖和遮阳比例 |
 | `TelemetryEnabled` / `CheckpointSeconds` | `false` / `30` | 遥测开关与存档检查点间隔，现实秒 |
 | `SurfaceWater` / `DiseaseExposure` / `Sanitation` | 配置对象 | 水、疾病暴露与卫生污染 |

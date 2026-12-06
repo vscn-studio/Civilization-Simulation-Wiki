@@ -1,374 +1,304 @@
 <!-- generated:start -->
 # 已安装 Seraph 配置实值
 
+以下文件来自当前实例。各项发布默认值见[文明配置](/admin/civilization-config)、[生存配置](/admin/survival-config-full)和[文明补丁](/guide/patches)。
 
-修改前请停服、备份并在启动日志中确认校验通过。
+## SeraphCivilizationLoreRestrictions.json
 
-## `vsslssmod.Server.json`
+检查 Enabled 与 OnlyWhenLoreDisabled，再调整实体、掉落与配方限制。重启后在符合条件的世界核对。
 
-| 路径 | 当前值 |
-| --- | --- |
-| `EnableDrowsyMovement` | `true` |
-| `EnableClinicalEffects` | `true` |
-| `EnableSymptomVisuals` | `true` |
-| `WoundInfectionHazardPerSecond` | `5e-05` |
-| `RespiratoryTransmissionUnitsPerSecond` | `0.005` |
-| `BathWaterCoolingHalfLifeSeconds` | `5400.0` |
-| `BathWaterThermalKillPerDegreeSecond` | `2e-05` |
-| `HandToFoodTransferFraction` | `0.2` |
-| `CleanWaterHandRetention` | `0.1` |
-| `DirtyWaterHandRetention` | `0.5` |
-| `DiseaseExposure.IndirectHazardPerGameHour` | `0.1` |
-| `DiseaseExposure.VectorLandingHazardPerGameHour` | `0.05` |
-| `DiseaseExposure.VectorMaturationGameHours` | `2.0` |
-| `DiseaseExposure.VectorInfectiousChance` | `0.1` |
-| `DiseaseExposure.VectorBiteHazard` | `0.2` |
-| `DiseaseExposure.BiteHazard` | `0.8` |
-| `DiseaseExposure.SepsisHpPerTenGameMinutes` | `5.0` |
-| `DiseaseExposure.SepsisOnsetHours` | `2.0` |
-| `DiseaseExposure.SepsisRecoveryHours` | `2.0` |
-| `SurfaceWater.PondTurbidity` | `0.4` |
-| `SurfaceWater.LakeTurbidity` | `0.15` |
-| `SurfaceWater.RiverTurbidity` | `0.1` |
-| `SurfaceWater.PondShigellaPerL` | `50.0` |
-| `SurfaceWater.LakeShigellaPerL` | `35.0` |
-| `SurfaceWater.RiverShigellaPerL` | `20.0` |
-| `SurfaceWater.Valid` | `true` |
-| `Sanitation.DirtyGroundPerGameHour` | `0.01` |
-| `Sanitation.PollutionPerPointPerGameHour` | `0.001` |
-| `Sanitation.DirtyWaterRisePerGameHour` | `0.02` |
-| `Sanitation.CleanWaterFallPerGameHour` | `0.5` |
-| `Sanitation.RainWashPerGameHour` | `0.1` |
-| `Sanitation.CleanGameHours` | `24.0` |
-| `Sanitation.BathedGameHours` | `72.0` |
-| `ThermalAdaptation.TrainingHours` | `168.0` |
-| `ThermalAdaptation.DecayHalfLifeHours` | `72.0` |
-| `Pain.AcuteHalfLifeHours` | `2.0` |
-| `Pain.SlowAcuteHalfLifeHours` | `6.0` |
-| `Circulation.RegenerationMlPerGameHour` | `180.0` |
-| `Circulation.FiltrationMlPerGameHour` | `72.0` |
-| `Circulation.LactateClearanceGPerGameHour` | `400.0` |
-| `Circulation.LactateStandingHalfLifeSeconds` | `180.0` |
-| `Circulation.LactateWalkingHalfLifeSeconds` | `300.0` |
-| `Circulation.LactateSeatedHalfLifeSeconds` | `150.0` |
-| `Circulation.RenalToxicityThreshold` | `0.5` |
-| `Circulation.RenalBasalMultiplier` | `1.55` |
-| `Circulation.RenalClearanceMultiplier` | `2.0` |
-| `Circulation.RenalElectrolytesMgPerExtraMl` | `50.0` |
-| `Exertion.BurstSeconds` | `3.0` |
-| `Exertion.BurstTransitionSeconds` | `1.0` |
-| `Exertion.BurstRearmSeconds` | `2.0` |
-| `Exertion.RunningSpeedGain` | `0.8` |
-| `Exertion.RunningStaminaPerSecond` | `0.009` |
-| `Exertion.JoggingSpeedGain` | `0.25` |
-| `Exertion.RunningSlowdownStamina` | `0.2` |
-| `Exertion.RestDelaySeconds` | `2.0` |
-| `Exertion.SeatedRecoverySeconds` | `25.0` |
-| `Exertion.StandingRecoverySeconds` | `50.0` |
-| `Exertion.WalkingRecoverySeconds` | `100.0` |
-| `Exertion.UnlockStamina` | `0.2` |
-| `Exertion.ExhaustedJumpCooldownSeconds` | `3.0` |
-| `Exertion.UnlockLactateRatio` | `0.6` |
-| `DigestionGPerGameHour` | `1000.0` |
-| `Digestion.WaterHalfLifeHours` | `0.5` |
-| `Digestion.CarbohydrateHalfLifeHours` | `1.5` |
-| `Digestion.ProteinHalfLifeHours` | `2.0` |
-| `Digestion.FatHalfLifeHours` | `3.0` |
-| `Digestion.ResidueHalfLifeHours` | `3.0` |
-| `Digestion.WaterMlPerHour` | `1000.0` |
-| `BasalWaterLossGPerGameHour` | `75.0` |
-| `EntericWaterLossLPerHour` | `0.5` |
-| `ClinicalDamageMultiplier` | `1.0` |
-| `EnableInjuryActionEffects` | `true` |
-| `Format` | `"seraph.release.config"` |
-| `ConfigVersion` | `1` |
-| `SleepPressureRiseGameHours` | `null` |
-| `SleepPressureRecoveryGameHours` | `null` |
-| `FatigueRiseGameHours` | `null` |
-| `FatigueSleepRecoveryGameHours` | `null` |
-| `FatigueSeatedRecoveryGameHours` | `null` |
-| `Mode` | `"survival"` |
-| `PhysiologySpeed` | `1.0` |
-| `FatigueRiseSeconds` | `172800.0` |
-| `FatigueSleepRecoverySeconds` | `28800.0` |
-| `FatigueSeatedRecoverySeconds` | `74805.1948051948` |
-| `SleepPressureRiseSeconds` | `90000.0` |
-| `SleepPressureRecoverySeconds` | `28800.0` |
-| `BedSleepPressureRecoveryMultiplier` | `2.0` |
-| `TelemetryEnabled` | `false` |
-| `CheckpointSeconds` | `30` |
-| `EnableMovementEffects` | `true` |
-| `EnableWoundTracking` | `true` |
-| `EnableGroundWaterDrinking` | `true` |
-| `EnableMedicalActions` | `true` |
-| `EnableEstimatedFoodEnergy` | `false` |
-| `EstimatedKJPerSaturation` | `8.0` |
-| `DrinkServingL` | `0.25` |
-| `DrinkCooldownRealSeconds` | `3.0` |
-| `EnableDefecation` | `true` |
-| `BowelUnitsPerSaturation` | `0.2` |
-| `FreshWaterHazardPerL` | `0.02` |
-| `RainWaterHazardPerL` | `0.005` |
-| `FecalWaterHazardPerL` | `0.5` |
-| `AnimalWastePathogens.ecoli` | `0.6` |
-| `AnimalWastePathogens.salmonella` | `0.4` |
-| `CarrionPathogens.salmonella` | `0.7` |
-| `CarrionPathogens.wound-staph` | `0.3` |
-| `DefaultRelativeHumidity` | `0.5` |
-| `DefaultClothingClo` | `0.6` |
-| `WindGameUnitToMps` | `1.0` |
-| `HeatCacheToRadiantC` | `4.0` |
-| `RoomHeatMaxBonusC` | `18.0` |
-| `RoomHeatCelsiusPerStrength` | `1.8` |
-| `RoomHeatHalfLifeHours` | `4.0` |
-| `RainGameUnitToFilmKgPerSecond` | `0.0001` |
-| `CsvMaximumMiB` | `16` |
+[SeraphCivilizationLoreRestrictions.json](/reference/configs/724d35c5eb79)
 
-## `SeraphCivilizationSimulation.json`
+| 字段路径 | 类型 | 当前值 | 作用 |
+| --- | --- | --- | --- |
+| <code>/Enabled</code> | boolean | <code>true</code> | 启用本文件选中的传说内容限制。 |
+| <code>/OnlyWhenLoreDisabled</code> | boolean | <code>true</code> | 世界关闭传说内容时才应用本节限制。 |
+| <code>/RemoveExistingRestrictedEntities</code> | boolean | <code>true</code> | 实体加载时移除已经存在的受限生物。 |
+| <code>/LivingDeadSpawns</code> | boolean | <code>true</code> | 阻止 Primitive Survival 活死人生成。 |
+| <code>/GreenWillowispSpawns</code> | boolean | <code>true</code> | 阻止绿色鬼火生成。 |
+| <code>/WhiteWillowispSpawns</code> | boolean | <code>true</code> | 阻止白色鬼火生成。 |
+| <code>/YellowWillowispSpawns</code> | boolean | <code>true</code> | 阻止黄色鬼火生成。 |
+| <code>/LivingDeadTemporalGearDrops</code> | boolean | <code>true</code> | 移除活死人的时空齿轮掉落。 |
+| <code>/SkullOfTheDead</code> | boolean | <code>true</code> | 禁用 Primitive Survival 亡者头骨相关实体及物品。 |
+| <code>/HandOfTheDead</code> | boolean | <code>true</code> | 禁用 Primitive Survival 亡者之手物品。 |
+| <code>/BoneSoilTemporalGearDrops</code> | boolean | <code>true</code> | 移除骨土中的时空齿轮掉落。 |
+| <code>/BoneSoilLoreBookDrops</code> | boolean | <code>true</code> | 移除骨土中的传说书籍掉落。 |
+| <code>/BoneSoilLoreCylinderDrops</code> | boolean | <code>true</code> | 移除骨土中的传说圆筒掉落。 |
+| <code>/TemporalAmuletTeleport</code> | boolean | <code>true</code> | 限制时空齿轮护符的传送功能。 |
+| <code>/TemporalWinterSkip</code> | boolean | <code>true</code> | 限制通过时空功能跳过冬季。 |
+| <code>/EquusRevival</code> | boolean | <code>true</code> | 限制 Equus 的复活功能。 |
+| <code>/ImmersiveTemporalMaps</code> | boolean | <code>true</code> | 限制 Immersive Maps 的时空地图。 |
+| <code>/TemporalTemperatureForecaster</code> | boolean | <code>true</code> | 限制时空温度预测仪。 |
+| <code>/ScribeClockmakerNotebookRecipe</code> | boolean | <code>true</code> | 移除 Scribe 钟表匠笔记的合成配方。 当前包未安装 Scribe。 |
+| <code>/VinconomyCatalogRecipe</code> | boolean | <code>true</code> | 移除 Vinconomy 目录的合成配方。 |
+| <code>/CaravanTemporalGearSign</code> | boolean | <code>true</code> | 限制商队时空齿轮标志。 |
+| <code>/ExpandedMatterTemporalMaterials</code> | boolean | <code>true</code> | 限制 Expanded Matter 的时空材料。 |
+| <code>/ShipwrightLoreFigureheads</code> | boolean | <code>true</code> | 限制 Shipwright 的传说主题船首像。 |
+| <code>/HeraldryDrifterPattern</code> | boolean | <code>true</code> | 限制 Heraldry 漂流者图案。 当前包未安装 Heraldry。 |
+| <code>/HeraldryEidolonPattern</code> | boolean | <code>true</code> | 限制 Heraldry 幻灵图案。 当前包未安装 Heraldry。 |
 
-| 路径 | 当前值 |
-| --- | --- |
-| `DisableVintageCanvasArtistClass` | `true` |
-| `ModPolicy.Enabled` | `true` |
-| `ModPolicy.Mode` | `"Whitelist"` |
-| `ModPolicy.IncludeServerMods` | `true` |
-| `ModPolicy.ReportTimeoutSeconds` | `30` |
-| `ModPolicy.Mods` | `[{"ModId":"hudclockpatch","Version":"*"},{"ModId":"ghostchunks","Version":"*"},{"ModId":"vscnlangpack","Version":"*"},{"ModId":"vscnlangpackupdater","Version":"*"},{"ModId":"betterchinese","Version":"*"},{"ModId":"visibleoresandminerals","Version":"*"},{"ModId":"hudclockpatch","Version":"*"},{"ModId":"extrainfo","Version":"*"},{"ModId":"unbindkey","Version":"*"},{"ModId":"buildwright","Version":"*"},{"ModId":"vsimgui","Version":"*"},{"ModId":"imblocker","Version":"*"},{"ModId":"displayfps","Version":"*"},{"ModId":"immersivefoliage","Version":"*"},{"ModId":"gridforbeams","Version":"*"},{"ModId":"drtagx","Version":"*"},{"ModId":"vssmaa","Version":"*"},{"ModId":"betterchinese","Version":"*"},{"ModId":"sheydermod","Version":"*"},{"ModId":"opineuponpine","Version":"*"}]` |
-| `Respawn.Enabled` | `true` |
-| `Respawn.ProtectionSeconds` | `10` |
-| `Respawn.InitialLives` | `3` |
-| `Respawn.NewbornMinimumLivingMembers` | `4` |
-| `Respawn.ReincarnationChance` | `1.0` |
-| `Respawn.HomecomingMinimumChance` | `0.5` |
-| `Respawn.HomecomingChancePerExtraLivingMember` | `0.1` |
-| `Respawn.ReincarnationLives` | `3` |
-| `Respawn.ReincarnationOutsideRange` | `10` |
-| `Sleep.Enabled` | `true` |
-| `Clusters.Enabled` | `true` |
-| `Clusters.TotalClusters` | `10` |
-| `Clusters.GlobalRadius` | `2000` |
-| `Clusters.ClusterRadius` | `100` |
-| `Clusters.MinDistanceBetween` | `500` |
-| `Clusters.MaxPlayersPerCluster` | `15` |
-| `Clusters.LandValidationRadius` | `150` |
-| `Clusters.MinLandRatio` | `0.6` |
-| `Clusters.AvoidOceans` | `true` |
-| `Clusters.AvoidExtremeClimate` | `true` |
-| `Clusters.MinTemperature` | `-5.0` |
-| `Clusters.MaxTemperature` | `35.0` |
-| `Clusters.AssignmentMode` | `"Balanced"` |
-| `Clusters.ManualClusters` | `[]` |
-| `Territory.Buildings.BaseArea` | `256` |
-| `Territory.Buildings.AreaPerMember` | `128` |
-| `Territory.Buildings.MaxCourtyardArea` | `1024` |
-| `Territory.Buildings.MaxRegions` | `256` |
-| `Territory.Buildings.MaxTerritoryCells` | `500000` |
-| `Territory.Buildings.DetectionBatchSize` | `128` |
-| `Territory.Buildings.MaxQueuedDetections` | `128` |
-| `Territory.Rectangles.BaseArea` | `1024` |
-| `Territory.Rectangles.AreaPerMember` | `256` |
-| `Territory.Rectangles.InitialPadding` | `8` |
-| `Territory.Rectangles.ExpansionPadding` | `4` |
-| `Territory.Rectangles.MinimumRoomArea` | `16` |
-| `Territory.Rectangles.MinimumRoomSide` | `3` |
-| `Territory.Rectangles.MinimumFloorCoverage` | `0.6` |
-| `Territory.Rectangles.StableMinutes` | `10` |
-| `Territory.Rectangles.ExpansionCooldownMinutes` | `30` |
-| `Territory.Rectangles.MaximumGap` | `8` |
-| `Territory.Rectangles.MaximumSide` | `128` |
-| `Territory.Rectangles.MaximumAspectRatio` | `3` |
-| `Territory.Rectangles.AreaPerRoomFloor` | `16` |
-| `Territory.Rectangles.BelowSurface` | `16` |
-| `Territory.Rectangles.AboveSurface` | `32` |
-| `Territory.BoundaryDisplayEnabled` | `true` |
-| `Territory.ReinforcementPerLivingMember` | `1` |
-| `Territory.ReinforcementMaximum` | `20` |
-| `Territory.ReinforcementRecoveryPerMemberPerMinute` | `0.1` |
-| `Territory.ReinforcementRecoveryMaximumPerMinute` | `0.2` |
-| `Territory.ReinforcementRecoveryDelaySeconds` | `600.0` |
-| `Territory.CenterCooldownMinutes` | `36000` |
-| `Territory.HomeRestBonus` | `0.0` |
-| `Territory.HomeRestRateBonus` | `3.0` |
-| `Territory.AwayRestPenalty` | `0.0` |
-| `Territory.DynamicEffectsRefreshMinutes` | `10` |
-| `Territory.DynamicRestRatePerAdditionalMember` | `0.1` |
-| `Territory.DynamicRestRatePerAdditionalHomeMember` | `0.8` |
-| `Territory.DynamicEffectsComfortTemperatureC` | `18.0` |
-| `Territory.DynamicEffectsComfortRangeC` | `8.0` |
-| `Territory.DynamicRestRatePenaltyPerDegree` | `0.08` |
-| `Territory.DynamicRestRateMaximumBonus` | `6.0` |
-| `Territory.DynamicRestRateMaximumPenalty` | `6.0` |
-| `Territory.HealthBonus` | `0.0` |
-| `Territory.ExertionRateBonus` | `0.0` |
-| `BuildingProtection.Enabled` | `true` |
-| `BuildingProtection.FireProtectionDamagePerSecond` | `0.2` |
-| `BuildingProtection.ArrowContactSeconds` | `12.0` |
-| `BuildingProtection.CoolingPerSecond` | `0.5` |
-| `BuildingProtection.ManualFireDelayMaximumSeconds` | `120.0` |
-| `BuildingProtection.ManualFireStrengthForMaximum` | `200.0` |
-| `BuildingProtection.GrassIgnitionSeconds` | `2.0` |
-| `BuildingProtection.GrassFailureSeconds` | `15.0` |
-| `BuildingProtection.ClothIgnitionSeconds` | `4.0` |
-| `BuildingProtection.ClothFailureSeconds` | `25.0` |
-| `BuildingProtection.WoodIgnitionSeconds` | `45.0` |
-| `BuildingProtection.WoodFailureSeconds` | `120.0` |
-| `BuildingProtection.TimberIgnitionSeconds` | `90.0` |
-| `BuildingProtection.TimberFailureSeconds` | `240.0` |
-| `Tribes.AllowSoloCreation` | `false` |
-| `TribeAuthorization.Enabled` | `true` |
-| `TribeAuthorization.ConstructionEnabled` | `true` |
-| `TribeAuthorization.BenefitsEnabled` | `true` |
-| `TribeAuthorization.ParchmentContractsEnabled` | `true` |
-| `TribeAuthorization.BlockUnauthorizedReinforcement` | `true` |
-| `TribeAuthorization.BlockUnauthorizedLocks` | `true` |
-| `TribeAuthorization.ReinforcementExclusionsEnabled` | `true` |
-| `TribeAuthorization.ReinforcementExcludedBlocks` | `["*:ladder*","*:crudeladder*","*:ropeladder*","*:rope-ladder*","*:scaffold*","*:torch*","*:lantern*","*:paperlantern*","*:candle*","*:oillamp*","*:carpet*","*:rug-*","*:snowlayer*","*:loosestones*","*:loosestick*","*:leaflitter*","*:tallgrass*","*:flower-*","*:fern-*","*:mushroom-*","*:crop-*","*:sapling-*","*:vine-*","*:ivy-*","*:reeds-*","*:cattail-*"]` |
-| `TribeAuthorization.OutsiderPlacementCooldownEnabled` | `false` |
-| `TribeAuthorization.OutsiderPlacementCooldownSeconds` | `2.0` |
-| `TribeAuthorization.OutsiderBlockQuotaEnabled` | `false` |
-| `TribeAuthorization.OutsiderBlockQuota` | `64` |
-| `TribeAuthorization.ProtectCriticalAreas` | `false` |
-| `TribeAuthorization.CriticalAreaRadius` | `5` |
-| `Roster.HeaderSvg` | `"<svg viewBox=\"0 0 700 120\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\">\r\n  <rect x=\"32\" y=\"24\" width=\"36\" height=\"36\" rx=\"4\" fill=\"#6b8e23\"/>\r\n  <rect x=\"104\" y=\"24\" width=\"36\" height=\"36\" rx=\"4\" fill=\"#8b5a2b\"/>\r\n  <rect x=\"68\" y=\"60\" width=\"36\" height=\"36\" rx=\"4\" fill=\"#555\"/>\r\n  <text x=\"164\" y=\"78\" font-size=\"50\" font-family=\"Inter, Arial, Helvetica, sans-serif\" font-weight=\"600\" textLength=\"504\" lengthAdjust=\"spacingAndGlyphs\" fill=\"#fff\">复古物语中文社区</text>\r\n</svg>"` |
-| `PaperMaps.MaxSheets` | `49` |
+## SeraphCivilizationSimulation.json
 
-## `VscnCivilizationSimulation.json`
+在管理员界面修改或编辑主文件，执行 /vsscsmod reload config。用 /vsscsmod tribe solo status 核对单人建部落开关。
 
-| 路径 | 当前值 |
-| --- | --- |
-| `DisableVintageCanvasArtistClass` | `true` |
-| `ModPolicy.Enabled` | `true` |
-| `ModPolicy.Mode` | `"Whitelist"` |
-| `ModPolicy.IncludeServerMods` | `true` |
-| `ModPolicy.ReportTimeoutSeconds` | `30` |
-| `ModPolicy.Mods` | `[{"ModId":"hudclockpatch","Version":"*"},{"ModId":"ghostchunks","Version":"*"},{"ModId":"vscnlangpack","Version":"*"},{"ModId":"vscnlangpackupdater","Version":"*"},{"ModId":"betterchinese","Version":"*"},{"ModId":"visibleoresandminerals","Version":"*"},{"ModId":"hudclockpatch","Version":"*"},{"ModId":"extrainfo","Version":"*"},{"ModId":"unbindkey","Version":"*"},{"ModId":"buildwright","Version":"*"},{"ModId":"vsdirector","Version":"*"},{"ModId":"vsimgui","Version":"*"},{"ModId":"imblocker","Version":"*"},{"ModId":"displayfps","Version":"*"},{"ModId":"immersivefoliage","Version":"*"},{"ModId":"gridforbeams","Version":"*"},{"ModId":"drtagx","Version":"*"},{"ModId":"vssmaa","Version":"*"},{"ModId":"betterchinese","Version":"*"},{"ModId":"sheydermod","Version":"*"},{"ModId":"opineuponpine","Version":"*"}]` |
-| `Respawn.Enabled` | `true` |
-| `Respawn.ProtectionSeconds` | `10` |
-| `Respawn.InitialLives` | `3` |
-| `Respawn.NewbornMinimumLivingMembers` | `4` |
-| `Respawn.ReincarnationChance` | `1.0` |
-| `Respawn.HomecomingMinimumChance` | `0.5` |
-| `Respawn.HomecomingChancePerExtraLivingMember` | `0.1` |
-| `Respawn.ReincarnationLives` | `3` |
-| `Respawn.ReincarnationOutsideRange` | `10` |
-| `Sleep.Enabled` | `true` |
-| `Clusters.Enabled` | `true` |
-| `Clusters.TotalClusters` | `10` |
-| `Clusters.GlobalRadius` | `2000` |
-| `Clusters.ClusterRadius` | `100` |
-| `Clusters.MinDistanceBetween` | `500` |
-| `Clusters.MaxPlayersPerCluster` | `15` |
-| `Clusters.LandValidationRadius` | `150` |
-| `Clusters.MinLandRatio` | `0.6` |
-| `Clusters.AvoidOceans` | `true` |
-| `Clusters.AvoidExtremeClimate` | `true` |
-| `Clusters.MinTemperature` | `-5.0` |
-| `Clusters.MaxTemperature` | `35.0` |
-| `Clusters.AssignmentMode` | `"Balanced"` |
-| `Clusters.ManualClusters` | `[]` |
-| `Territory.BoundaryDisplayEnabled` | `true` |
-| `Territory.ReinforcementPerLivingMember` | `1` |
-| `Territory.ReinforcementMaximum` | `20` |
-| `Territory.ReinforcementRecoveryPerMemberPerMinute` | `0.1` |
-| `Territory.ReinforcementRecoveryMaximumPerMinute` | `0.2` |
-| `Territory.ReinforcementRecoveryDelaySeconds` | `600.0` |
-| `Territory.Radius` | `100` |
-| `Territory.CenterCooldownMinutes` | `36000` |
-| `Territory.FirstOutpostMembers` | `4` |
-| `Territory.SecondOutpostMembers` | `6` |
-| `Territory.MaxOutposts` | `2` |
-| `Territory.HomeRestBonus` | `0.0` |
-| `Territory.HomeRestRateBonus` | `3.0` |
-| `Territory.AwayRestPenalty` | `0.0` |
-| `Territory.SpeedBonus` | `0.05` |
-| `Territory.DynamicEffectsRefreshMinutes` | `10` |
-| `Territory.DynamicSpeedPerAdditionalMember` | `0.0025` |
-| `Territory.DynamicSpeedPerAdditionalHomeMember` | `0.01` |
-| `Territory.DynamicSpeedPenaltyPerTemperatureDegree` | `0.00075` |
-| `Territory.DynamicSpeedMaximumBonus` | `0.06` |
-| `Territory.DynamicSpeedMaximumPenalty` | `0.04` |
-| `Territory.DynamicRestRatePerAdditionalMember` | `0.1` |
-| `Territory.DynamicRestRatePerAdditionalHomeMember` | `0.8` |
-| `Territory.DynamicEffectsComfortTemperatureC` | `18.0` |
-| `Territory.DynamicEffectsComfortRangeC` | `8.0` |
-| `Territory.DynamicRestRatePenaltyPerDegree` | `0.08` |
-| `Territory.DynamicRestRateMaximumBonus` | `6.0` |
-| `Territory.DynamicRestRateMaximumPenalty` | `6.0` |
-| `Territory.AttackDamageBonus` | `0.0` |
-| `Territory.RopingChanceBonus` | `0.0` |
-| `Territory.HealthBonus` | `0.0` |
-| `Territory.ExertionRateBonus` | `0.0` |
-| `BuildingProtection.Enabled` | `true` |
-| `BuildingProtection.FireProtectionDamagePerSecond` | `0.2` |
-| `BuildingProtection.ArrowContactSeconds` | `12.0` |
-| `BuildingProtection.CoolingPerSecond` | `0.5` |
-| `BuildingProtection.ManualFireDelayMaximumSeconds` | `120.0` |
-| `BuildingProtection.ManualFireStrengthForMaximum` | `200.0` |
-| `BuildingProtection.GrassIgnitionSeconds` | `2.0` |
-| `BuildingProtection.GrassFailureSeconds` | `15.0` |
-| `BuildingProtection.ClothIgnitionSeconds` | `4.0` |
-| `BuildingProtection.ClothFailureSeconds` | `25.0` |
-| `BuildingProtection.WoodIgnitionSeconds` | `45.0` |
-| `BuildingProtection.WoodFailureSeconds` | `120.0` |
-| `BuildingProtection.TimberIgnitionSeconds` | `90.0` |
-| `BuildingProtection.TimberFailureSeconds` | `240.0` |
-| `Tribes.AllowSoloCreation` | `false` |
-| `TribeAuthorization.Enabled` | `true` |
-| `TribeAuthorization.ConstructionEnabled` | `true` |
-| `TribeAuthorization.BenefitsEnabled` | `true` |
-| `TribeAuthorization.ParchmentContractsEnabled` | `true` |
-| `TribeAuthorization.TrackBuildingOwnership` | `true` |
-| `TribeAuthorization.BlockUnauthorizedReinforcement` | `true` |
-| `TribeAuthorization.BlockUnauthorizedLocks` | `true` |
-| `TribeAuthorization.OutsiderReinforcementDelayEnabled` | `true` |
-| `TribeAuthorization.OutsiderReinforcementDelayMinutes` | `10.0` |
-| `TribeAuthorization.ReinforcementExclusionsEnabled` | `true` |
-| `TribeAuthorization.ReinforcementExcludedBlocks` | `["*:ladder*","*:crudeladder*","*:ropeladder*","*:rope-ladder*","*:scaffold*","*:torch*","*:lantern*","*:paperlantern*","*:candle*","*:oillamp*","*:carpet*","*:rug-*","*:snowlayer*","*:loosestones*","*:loosestick*","*:leaflitter*","*:tallgrass*","*:flower-*","*:fern-*","*:mushroom-*","*:crop-*","*:sapling-*","*:vine-*","*:ivy-*","*:reeds-*","*:cattail-*"]` |
-| `TribeAuthorization.OutsiderPlacementCooldownEnabled` | `false` |
-| `TribeAuthorization.OutsiderPlacementCooldownSeconds` | `2.0` |
-| `TribeAuthorization.OutsiderBlockQuotaEnabled` | `false` |
-| `TribeAuthorization.OutsiderBlockQuota` | `64` |
-| `TribeAuthorization.ProtectCriticalAreas` | `false` |
-| `TribeAuthorization.CriticalAreaRadius` | `5` |
-| `Guidance.RulesHtml` | `"<h2>服务器规则</h2><span style=\"color:#ffd56a\">测试仅支持接受准则的玩家，并且对于破坏规则的玩家给予一定的限制，包括不限于封禁社区账号等</span><ol start=\"1\" type=\"1\"><li>不得恶意刷取资源，或利用游戏漏洞获取异常资源、数据及其他不正当优势。</li><li>不得恶意挂机、无意义地长时间跑图，或以其他方式恶意占用、浪费服务器资源。</li><li>应积极参与社区内的测试讨论与反馈，发现问题、提出建议或报告漏洞时，请优先在社区内发布，避免仅在第三方平台反馈，以便统一收集、跟进和处理。</li><li>遵守社区公布的测试时间安排。提出玩法调整、规则修改等建议时，应通过社区规定的投票方式进行讨论与表决，并尊重最终投票结果。</li></ol>"` |
-| `PaperMaps.MaxSheets` | `49` |
-| `Updates.ServerHtml` | `"<ul><li><strong>新增 Ground Works 1.0.1：</strong>可铺设石子小径、压实泥土和夯土；锄头可分层松土、修整石子小径台阶，相关动作时长可配置。</li><li><strong>VSCN Civilization Simulation 1.0.119 → 1.2.6：</strong><ul><li>新增模组更新与服务器更新页面，支持搜索和 AI 翻译。</li><li>公告、教程和服务器更新改由 ModData JSON 文件保存，并支持管理和热重载。</li><li>部落移速与休息恢复效果改为每 10 分钟动态计算，受成员数、领地内在线人数和中心气候影响。</li><li>地图旋转调整为 5 度。</li></ul></li><li><strong>VSCN 服务器模组修复 1.2.78 → 1.2.81：</strong>修复 Logging Expanded 分解树干后进度条残留的问题，完成、松手、换工具或树干消失时都会清理。</li><li><strong>Real Smoke 2.0.0-pre.10 → 2.0.0-pre.11：</strong>调整烟雾的颜色、蒸汽显示、滞留与消散效果；受困烟雾会继续缓慢飘动，开阔处消散更快。</li><li><strong>Shipwright 1.5.0 → 1.5.1：</strong>修复 Faering 的制作物品，补充手册中的建造材料信息，并打磨界面和手持物品放置表现。</li><li><strong>Simple Voice Chat 1.3.4 → 1.3.6：</strong>新增管理员语音连接诊断命令，可记录连接和网络帧状态，不录制语音。</li><li><strong>Smoke &amp; Scent 2.3.1 → 2.3.2：</strong>减少区域扫描和尸体附近掠食者检查的后台工作，降低繁忙世界的卡顿。</li></ul>"` |
-| `Updates.FetchModDb` | `true` |
-| `Updates.CacheHours` | `24` |
-| `Updates.Translation.Enabled` | `true` |
-| `Updates.Translation.Provider` | `"Volcengine"` |
-| `Updates.Translation.Endpoint` | `"https://api.openai.com/v1/chat/completions"` |
-| `Updates.Translation.VolcengineEndpoint` | `"https://openspeech.bytedance.com/api/v3/machine_translation/matx_translate"` |
-| `Updates.Translation.ApiKey` | `"6c2fc7a6-73fc-43af-bde7-e0e91e950283"` |
-| `Updates.Translation.Model` | `""` |
-| `Updates.Translation.TargetLanguage` | `"简体中文"` |
-| `Updates.Translation.SourceLanguageCode` | `"auto"` |
-| `Updates.Translation.TargetLanguageCode` | `"zh"` |
-| `Updates.Translation.VolcengineResourceId` | `"volc.speech.mt"` |
-| `Updates.Translation.TimeoutSeconds` | `60` |
-| `Updates.Translation.MaxConcurrency` | `4` |
+[SeraphCivilizationSimulation.json](/reference/configs/d2628d9448f0)
 
-## `vsscpmod-privacy.json`
+| 字段路径 | 类型 | 当前值 | 作用 |
+| --- | --- | --- | --- |
+| <code>/DisableVintageCanvasArtistClass</code> | boolean | <code>true</code> | 隐藏 Vintage Canvas 画家职业。需重启游戏和服务器。 |
+| <code>/ModPolicy/Enabled</code> | boolean | <code>true</code> | 登录时校验客户端上报的模组列表。 |
+| <code>/ModPolicy/Mode</code> | string | <code>"Whitelist"</code> | Whitelist 为白名单，Blacklist 为黑名单。 |
+| <code>/ModPolicy/IncludeServerMods</code> | boolean | <code>true</code> | 自动将服务器安装的模组加入校验规则。 |
+| <code>/ModPolicy/ReportTimeoutSeconds</code> | number | <code>30</code> | 等待客户端提交模组报告的时间，范围 5–300 秒。 |
+| <code>/ModPolicy/Mods</code> | array | <code>[]</code> | JSON 数组，每项填写 ModId 与 Version。Version 可填 * 表示任意版本。 |
+| <code>/Respawn/Enabled</code> | boolean | <code>true</code> | 启用生命数、转世与回归的重生规则。 |
+| <code>/Respawn/ProtectionSeconds</code> | number | <code>10</code> | 玩家重生后的保护时长，0 表示无保护。 |
+| <code>/Respawn/InitialLives</code> | number | <code>-1</code> | 新玩家的初始生命次数。-1 表示无限。 |
+| <code>/Respawn/NewbornMinimumLivingMembers</code> | number | <code>5</code> | 允许接收转生玩家的部落最低存活成员人数。 |
+| <code>/Respawn/ReincarnationChance</code> | number | <code>1</code> | 符合条件时转生成功的概率，0–1。 |
+| <code>/Respawn/HomecomingMinimumChance</code> | number | <code>0.5</code> | 达到最低部落人数时的回归概率，0–1。 |
+| <code>/Respawn/HomecomingChancePerExtraLivingMember</code> | number | <code>0.1</code> | 每超过最低人数一名存活成员增加的概率，0–1。 |
+| <code>/Respawn/ReincarnationLives</code> | number | <code>3</code> | 新角色转生后获得的生命次数。 |
+| <code>/Respawn/ReincarnationOutsideRange</code> | number | <code>10</code> | 转生出生点离领地边界的额外距离，单位格。 |
+| <code>/Sleep/Enabled</code> | boolean | <code>true</code> | 启用睡眠交互限制。 |
+| <code>/Clusters/Enabled</code> | boolean | <code>true</code> | 使用聚落分配出生地点。 |
+| <code>/Clusters/TotalClusters</code> | number | <code>10</code> | 自动生成的出生聚落数量。已有出生聚落保持原位置。 |
+| <code>/Clusters/GlobalRadius</code> | number | <code>10000</code> | 围绕世界出生点搜索出生聚落的最大范围。 |
+| <code>/Clusters/ClusterRadius</code> | number | <code>250</code> | 单个出生聚落的分配范围。 |
+| <code>/Clusters/MinDistanceBetween</code> | number | <code>1000</code> | 新生成出生聚落之间必须保持的最短距离。 |
+| <code>/Clusters/MaxPlayersPerCluster</code> | number | <code>15</code> | 按顺序分配时单个出生聚落可容纳的玩家数。 |
+| <code>/Clusters/LandValidationRadius</code> | number | <code>150</code> | 选择出生聚落中心时评估周围陆地的范围。 |
+| <code>/Clusters/MinLandRatio</code> | number | <code>0.6</code> | 候选出生聚落中心周围所需的陆地比例，0–1。 |
+| <code>/Clusters/AvoidOceans</code> | boolean | <code>true</code> | 出生聚落选址时避开海洋区域。 |
+| <code>/Clusters/AvoidExtremeClimate</code> | boolean | <code>true</code> | 仅选取温度在指定上下限之间的出生聚落位置。 |
+| <code>/Clusters/MinTemperature</code> | number | <code>-5</code> | 新出生聚落选址允许的最低温度。 |
+| <code>/Clusters/MaxTemperature</code> | number | <code>35</code> | 新出生聚落选址允许的最高温度。 |
+| <code>/Clusters/AssignmentMode</code> | string | <code>"Sequential"</code> | Sequential 顺序填满。Balanced 优先人数较少出生聚落。Random 随机。 |
+| <code>/Clusters/ManualClusters</code> | array | <code>[]</code> | JSON 数组，每项包含整数 X、Y、Z。已有出生聚落坐标不因热重载而重新生成。 |
+| <code>/Territory/BoundaryDisplayEnabled</code> | boolean | <code>true</code> | 允许客户端显示部落领地边界。 |
+| <code>/Territory/ReinforcementPerLivingMember</code> | number | <code>10</code> | 每名存活成员提供的建筑加固强度。 |
+| <code>/Territory/ReinforcementMaximum</code> | number | <code>200</code> | 部落建筑加固可达到的最高强度。 |
+| <code>/Territory/ReinforcementRecoveryPerMemberPerMinute</code> | number | <code>0.2</code> | 每名存活成员每分钟恢复的加固强度。 |
+| <code>/Territory/ReinforcementRecoveryMaximumPerMinute</code> | number | <code>4</code> | 所有成员合计每分钟最多恢复的加固强度。 |
+| <code>/Territory/ReinforcementRecoveryDelaySeconds</code> | number | <code>600</code> | 建筑最后一次受击后，等待多久开始恢复加固。 |
+| <code>/Territory/CenterCooldownMinutes</code> | number | <code>60</code> | 两次迁移部落中心之间的最短时间。 |
+| <code>/Territory/HealthBonus</code> | number | <code>0</code> | 在自家或获授权领地内增加的最大生命值。 |
+| <code>/BuildingProtection/Enabled</code> | boolean | <code>true</code> | 启用建筑保护及其耐火、损坏结算。 |
+| <code>/BuildingProtection/FireProtectionDamagePerSecond</code> | number | <code>0.2</code> | 建筑燃烧时每秒消耗的部落加固强度。 |
+| <code>/BuildingProtection/ArrowContactSeconds</code> | number | <code>12</code> | 燃烧箭接触建筑时产生的累计受热时间。 |
+| <code>/BuildingProtection/CoolingPerSecond</code> | number | <code>0.5</code> | 失去热源后每秒减少的热量。 |
+| <code>/BuildingProtection/ManualFireDelayMaximumSeconds</code> | number | <code>120</code> | 加固建筑被手动点火时可获得的最大额外延迟。 |
+| <code>/BuildingProtection/ManualFireStrengthForMaximum</code> | number | <code>200</code> | 达到手动点火最大延迟所需的加固强度。 |
+| <code>/BuildingProtection/GrassIgnitionSeconds</code> | number | <code>2</code> | 草类建筑持续受热到起火所需时间。 |
+| <code>/BuildingProtection/GrassFailureSeconds</code> | number | <code>15</code> | 草类建筑燃烧到损坏所需时间。 |
+| <code>/BuildingProtection/ClothIgnitionSeconds</code> | number | <code>4</code> | 布类建筑持续受热到起火所需时间。 |
+| <code>/BuildingProtection/ClothFailureSeconds</code> | number | <code>25</code> | 布类建筑燃烧到损坏所需时间。 |
+| <code>/BuildingProtection/WoodIgnitionSeconds</code> | number | <code>45</code> | 普通木材建筑持续受热到起火所需时间。 |
+| <code>/BuildingProtection/WoodFailureSeconds</code> | number | <code>120</code> | 普通木材建筑燃烧到损坏所需时间。 |
+| <code>/BuildingProtection/TimberIgnitionSeconds</code> | number | <code>90</code> | 大木梁持续受热到起火所需时间。 |
+| <code>/BuildingProtection/TimberFailureSeconds</code> | number | <code>240</code> | 大木梁燃烧到损坏所需时间。 |
+| <code>/Tribes/AllowSoloCreation</code> | boolean | <code>false</code> | 允许玩家独自成立部落，已获单人资格的部落保持该资格。 |
+| <code>/TribeAuthorization/Enabled</code> | boolean | <code>true</code> | 对建造和部落权益应用部落授权检查。 |
+| <code>/TribeAuthorization/ConstructionEnabled</code> | boolean | <code>true</code> | 允许首领向指定玩家授予领地建造权限。 |
+| <code>/TribeAuthorization/BenefitsEnabled</code> | boolean | <code>true</code> | 允许首领向指定玩家授予领地增益。 |
+| <code>/TribeAuthorization/BlockUnauthorizedReinforcement</code> | boolean | <code>true</code> | 阻止未获授权的玩家加固部落领地内建筑。 |
+| <code>/TribeAuthorization/BlockUnauthorizedLocks</code> | boolean | <code>true</code> | 阻止未获授权的玩家给部落领地内建筑上锁。 |
+| <code>/TribeAuthorization/ReinforcementExclusionsEnabled</code> | boolean | <code>true</code> | 不对排除列表中的装饰或临时方块应用部落加固。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/0</code> | string | <code>"*:ladder*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/1</code> | string | <code>"*:crudeladder*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/2</code> | string | <code>"*:ropeladder*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/3</code> | string | <code>"*:rope-ladder*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/4</code> | string | <code>"*:scaffold*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/5</code> | string | <code>"*:torch*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/6</code> | string | <code>"*:lantern*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/7</code> | string | <code>"*:paperlantern*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/8</code> | string | <code>"*:candle*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/9</code> | string | <code>"*:oillamp*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/10</code> | string | <code>"*:carpet*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/11</code> | string | <code>"*:rug-*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/12</code> | string | <code>"*:snowlayer*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/13</code> | string | <code>"*:loosestones*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/14</code> | string | <code>"*:loosestick*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/15</code> | string | <code>"*:leaflitter*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/16</code> | string | <code>"*:tallgrass*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/17</code> | string | <code>"*:flower-*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/18</code> | string | <code>"*:fern-*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/19</code> | string | <code>"*:mushroom-*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/20</code> | string | <code>"*:crop-*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/21</code> | string | <code>"*:sapling-*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/22</code> | string | <code>"*:vine-*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/23</code> | string | <code>"*:ivy-*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/24</code> | string | <code>"*:reeds-*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/ReinforcementExcludedBlocks/25</code> | string | <code>"*:cattail-*"</code> | JSON 字符串数组，填写 domain:code，支持 * 通配符。 |
+| <code>/TribeAuthorization/OutsiderPlacementCooldownEnabled</code> | boolean | <code>false</code> | 限制未获授权玩家连续放置方块的频率。 |
+| <code>/TribeAuthorization/OutsiderPlacementCooldownSeconds</code> | number | <code>2</code> | 未获授权玩家两次放置建筑之间的最短间隔。 |
+| <code>/TribeAuthorization/OutsiderBlockQuotaEnabled</code> | boolean | <code>false</code> | 限制每名未获授权访客在同一领地放置的建筑总量。 |
+| <code>/TribeAuthorization/OutsiderBlockQuota</code> | number | <code>64</code> | 每名未获授权访客可在同一领地保留的建筑上限。 |
+| <code>/TribeAuthorization/ProtectCriticalAreas</code> | boolean | <code>false</code> | 禁止未获授权的玩家在部落中心附近放置建筑。 |
+| <code>/TribeAuthorization/CriticalAreaRadius</code> | number | <code>5</code> | 部落中心附近禁止访客建造的半径。 |
+| <code>/Roster/HeaderSvg</code> | string | <code>已隐藏地址或路径</code> | Tab 成员 HUD 顶部的 SVG 图案，最多 65536 字符。必须是有效且无外部实体的 SVG。 |
+| <code>/PaperMaps/MaxSheets</code> | number | <code>49</code> | 一张纸质地图允许使用的纸张数量，范围 2–256。 |
 
-| 路径 | 当前值 |
-| --- | --- |
-| `InformationRestrictionsEnabled` | `true` |
-| `HideTime` | `true` |
-| `HideCoordinates` | `true` |
-| `HideDebugInfo` | `true` |
-| `BlockInformationCommands` | `true` |
-| `HideImmersiveMapsCoordinateUi` | `true` |
-| `RedactCoordinateNotifications` | `true` |
+## vsscpmod-privacy.json
 
-## `vsscpmod-quarry-carry.json`
+编辑 HideTime、HideCoordinates 等开关后由管理员在游戏中执行 /vsscpmod info reload，再用 info status 核对。
 
-| 路径 | 当前值 |
-| --- | --- |
-| `Enabled` | `true` |
-| `SlowdownStartsAtBlocks` | `32` |
-| `ImmobileAtBlocks` | `224` |
-| `BackpackSlotAtBlocks` | `32` |
-| `MaximumCarryBlocks` | `64` |
-| `MaximumCarriedSlabs` | `1` |
-| `RestrictedActionsAtBlocks` | `16` |
+[vsscpmod-privacy.json](/reference/configs/316dfa50d60d)
+
+| 字段路径 | 类型 | 当前值 | 作用 |
+| --- | --- | --- | --- |
+| <code>/InformationRestrictionsEnabled</code> | boolean | <code>true</code> | 总开关，启用服务端对玩家可读取信息的限制。 |
+| <code>/HideTime</code> | boolean | <code>true</code> | 隐藏游戏时间。 |
+| <code>/HideCoordinates</code> | boolean | <code>true</code> | 隐藏坐标显示。 |
+| <code>/HideDebugInfo</code> | boolean | <code>true</code> | 隐藏受限的调试信息。 |
+| <code>/BlockInformationCommands</code> | boolean | <code>true</code> | 阻止可能泄露受限信息的查询指令。 |
+| <code>/HideImmersiveMapsCoordinateUi</code> | boolean | <code>true</code> | 隐藏沉浸地图显示坐标的界面。 |
+| <code>/RedactCoordinateNotifications</code> | boolean | <code>true</code> | 在通知里遮盖可能泄露位置的坐标。 |
+
+## vsscpmod-quarry-carry.json
+
+按岩石块数设减速及停止门槛，重启服务端，再背负一块已知容量的石板测试移动。
+
+[vsscpmod-quarry-carry.json](/reference/configs/66ce5124cc2e)
+
+| 字段路径 | 类型 | 当前值 | 作用 |
+| --- | --- | --- | --- |
+| <code>/Enabled</code> | boolean | <code>true</code> | 启用采石石板搬运限制。 |
+| <code>/SlowdownStartsAtBlocks</code> | number | <code>32</code> | 从多少岩石块开始降低搬运速度。 |
+| <code>/ImmobileAtBlocks</code> | number | <code>224</code> | 达到多少块后搬运者无法移动。 |
+| <code>/BackpackSlotAtBlocks</code> | number | <code>32</code> | 达到多少块后要求使用背部栏位。 |
+| <code>/MaximumCarryBlocks</code> | number | <code>64</code> | 允许搬运的岩石总块数上限。 |
+| <code>/MaximumCarriedSlabs</code> | number | <code>1</code> | 同时允许携带的石板数量上限。 |
+| <code>/RestrictedActionsAtBlocks</code> | number | <code>16</code> | 达到多少块后限制部分操作。 |
+
+## vsslssmod.Server.json
+
+停止服务端，保留 Format 与 ConfigVersion，编辑所需分组后重启。先 /vsslssmod check 查看自身，再由管理员 /vsslssmod probe 检查快照。
+
+[vsslssmod.Server.json](/reference/configs/9ed44761146e)
+
+| 字段路径 | 类型 | 当前值 | 作用 |
+| --- | --- | --- | --- |
+| <code>/EnableDrowsyMovement</code> | boolean | <code>true</code> | 控制角色因困倦合眼时是否出现一次视角偏转。 |
+| <code>/EnableClinicalEffects</code> | boolean | <code>true</code> | 控制生存模式下症状、护理和临床伤害等效果是否作用于角色。 |
+| <code>/EnableSymptomVisuals</code> | boolean | <code>true</code> | 开启后，在生存模式且临床效果启用时向客户端发送症状视觉反馈。 |
+| <code>/WoundInfectionHazardPerSecond</code> | number | <code>5e-05</code> | 伤口感染危险率／秒 |
+| <code>/RespiratoryTransmissionUnitsPerSecond</code> | number | <code>0.005</code> | 呼吸道传播单位／秒 |
+| <code>/RespiratoryProtectionByCode</code> | object | <code>{}</code> | 物品呼吸防护比例表 |
+| <code>/RespiratorySourcesByBlockCode</code> | object | <code>{}</code> | 方块呼吸道病原来源表 |
+| <code>/BathWaterCoolingHalfLifeSeconds</code> | number | <code>5400</code> | 浴水降温半衰期（秒） |
+| <code>/BathWaterThermalKillPerDegreeSecond</code> | number | <code>2e-05</code> | 浴水热灭活系数／度秒 |
+| <code>/DiseaseExposure/IndirectHazardPerGameHour</code> | number | <code>0.1</code> | 间接暴露危险率／游戏小时 |
+| <code>/DiseaseExposure/VectorLandingHazardPerGameHour</code> | number | <code>0.05</code> | 虫媒附着危险率／游戏小时 |
+| <code>/DiseaseExposure/VectorMaturationGameHours</code> | number | <code>2</code> | 虫媒成熟时间（游戏小时） |
+| <code>/DiseaseExposure/VectorInfectiousChance</code> | number | <code>0.1</code> | 虫媒带病概率参数 |
+| <code>/DiseaseExposure/VectorBiteHazard</code> | number | <code>0.2</code> | 虫媒叮咬危险参数 |
+| <code>/DiseaseExposure/BiteHazard</code> | number | <code>0.8</code> | 咬伤危险参数 |
+| <code>/DiseaseExposure/SepsisHpPerTenGameMinutes</code> | number | <code>5</code> | 败血症每 10 游戏分钟伤害 |
+| <code>/DiseaseExposure/SepsisOnsetHours</code> | number | <code>2</code> | 败血症危险条件持续时间（小时） |
+| <code>/DiseaseExposure/SepsisRecoveryHours</code> | number | <code>2</code> | 败血症恢复条件持续时间（小时） |
+| <code>/SurfaceWater/PondTurbidity</code> | number | <code>0.3</code> | 池塘水的基础浑浊度 |
+| <code>/SurfaceWater/LakeTurbidity</code> | number | <code>0.16</code> | 湖水的基础浑浊度 |
+| <code>/SurfaceWater/RiverTurbidity</code> | number | <code>0.1</code> | 河水的基础浑浊度 |
+| <code>/SurfaceWater/PondShigellaPerL</code> | number | <code>50</code> | 池塘天然水基础微生物负荷的历史字段，保留并校验。具体病原来自实际污染源。 |
+| <code>/SurfaceWater/LakeShigellaPerL</code> | number | <code>35</code> | 湖泊天然水基础微生物负荷的历史字段，保留并校验。具体病原来自实际污染源。 |
+| <code>/SurfaceWater/RiverShigellaPerL</code> | number | <code>20</code> | 河流天然水基础微生物负荷的历史字段，保留并校验。具体病原来自实际污染源。 |
+| <code>/SurfaceWater/Valid</code> | boolean | <code>true</code> | 水质参数是否通过校验，由模组计算 |
+| <code>/Sanitation/DirtyGroundPerGameHour</code> | number | <code>0.0025</code> | 脏污地面引起的脏污增量／游戏小时 |
+| <code>/Sanitation/PollutionPerPointPerGameHour</code> | number | <code>0.00025</code> | 每污染点的脏污增量／游戏小时 |
+| <code>/Sanitation/DirtyWaterRisePerGameHour</code> | number | <code>0.006</code> | 脏水造成的脏污增量／游戏小时 |
+| <code>/Sanitation/CleanWaterFallPerGameHour</code> | number | <code>0.5</code> | 洁净水清洁速率／游戏小时 |
+| <code>/Sanitation/RainWashPerGameHour</code> | number | <code>0.1</code> | 雨水清洗速率／游戏小时 |
+| <code>/Sanitation/CleanGameHours</code> | number | <code>24</code> | 清洁状态时长（游戏小时） |
+| <code>/Sanitation/BathedGameHours</code> | number | <code>72</code> | 洗浴状态时长（游戏小时） |
+| <code>/ThermalAdaptation/TrainingHours</code> | number | <code>168</code> | 冷热适应训练时间（小时） |
+| <code>/ThermalAdaptation/DecayHalfLifeHours</code> | number | <code>72</code> | 适应衰减半衰期（小时） |
+| <code>/Pain/AcuteHalfLifeHours</code> | number | <code>2</code> | 急性疼痛半衰期（小时） |
+| <code>/Pain/SlowAcuteHalfLifeHours</code> | number | <code>6</code> | 慢速急性疼痛半衰期（小时） |
+| <code>/Circulation/RegenerationMlPerGameHour</code> | number | <code>180</code> | 基础造血速率（毫升／游戏小时） |
+| <code>/Circulation/FiltrationMlPerGameHour</code> | number | <code>72</code> | 基础过滤速率（毫升／游戏小时） |
+| <code>/Circulation/LactateClearanceGPerGameHour</code> | number | <code>400</code> | 按游戏日历单独推进休息时的乳酸清除量（克／游戏小时）。角色的站立、步行与坐姿恢复使用下列现实秒半衰期。 |
+| <code>/Circulation/LactateStandingHalfLifeSeconds</code> | number | <code>180</code> | 站立乳酸半衰期（现实秒） |
+| <code>/Circulation/LactateWalkingHalfLifeSeconds</code> | number | <code>300</code> | 步行乳酸半衰期（现实秒） |
+| <code>/Circulation/LactateSeatedHalfLifeSeconds</code> | number | <code>150</code> | 坐姿乳酸半衰期（现实秒） |
+| <code>/Circulation/RenalToxicityThreshold</code> | number | <code>0.5</code> | 肾脏反应毒性阈值 |
+| <code>/Circulation/RenalBasalMultiplier</code> | number | <code>1.55</code> | 肾脏反应基础倍率 |
+| <code>/Circulation/RenalClearanceMultiplier</code> | number | <code>2</code> | 肾脏反应清除倍率 |
+| <code>/Circulation/RenalElectrolytesMgPerExtraMl</code> | number | <code>0</code> | 兼容旧版的电解质扣除系数。当前版本的额外肾脏过滤不消耗电解质。 |
+| <code>/Exertion/BurstSeconds</code> | number | <code>3</code> | 疾跑爆发时长（现实秒） |
+| <code>/Exertion/BurstTransitionSeconds</code> | number | <code>1</code> | 疾跑转为快跑的过渡时间（现实秒） |
+| <code>/Exertion/BurstRearmSeconds</code> | number | <code>2</code> | 疾跑爆发再次就绪的间隔（现实秒） |
+| <code>/Exertion/RunningSpeedGain</code> | number | <code>0.8</code> | 快跑速度增益参数 |
+| <code>/Exertion/RunningStaminaPerSecond</code> | number | <code>0.009</code> | 快跑每现实秒耐力消耗 |
+| <code>/Exertion/JoggingSpeedGain</code> | number | <code>0.25</code> | 慢跑速度增益参数 |
+| <code>/Exertion/RunningSlowdownStamina</code> | number | <code>0.2</code> | 快跑降速的耐力阈值 |
+| <code>/Exertion/RestDelaySeconds</code> | number | <code>2</code> | 停止强动作后的体力恢复等待时间（现实秒） |
+| <code>/Exertion/SeatedRecoverySeconds</code> | number | <code>25</code> | 坐姿恢复时间（现实秒） |
+| <code>/Exertion/StandingRecoverySeconds</code> | number | <code>50</code> | 站立恢复时间（现实秒） |
+| <code>/Exertion/WalkingRecoverySeconds</code> | number | <code>100</code> | 步行恢复时间（现实秒） |
+| <code>/Exertion/UnlockStamina</code> | number | <code>0.2</code> | 解除体力锁定的耐力阈值 |
+| <code>/Exertion/ExhaustedJumpCooldownSeconds</code> | number | <code>3</code> | 力竭跳跃冷却（现实秒） |
+| <code>/Exertion/UnlockLactateRatio</code> | number | <code>0.6</code> | 解除锁定的乳酸比例阈值 |
+| <code>/DigestionGPerGameHour</code> | number | <code>1667</code> | 消化吞吐量（克／游戏小时） |
+| <code>/Digestion/WaterHalfLifeHours</code> | number | <code>0.3333333333333333</code> | 胃水排空半衰期（小时） |
+| <code>/Digestion/CarbohydrateHalfLifeHours</code> | number | <code>1.5</code> | 碳水排空半衰期（小时） |
+| <code>/Digestion/ProteinHalfLifeHours</code> | number | <code>2</code> | 蛋白质排空半衰期（小时） |
+| <code>/Digestion/FatHalfLifeHours</code> | number | <code>3</code> | 脂肪排空半衰期（小时） |
+| <code>/Digestion/ResidueHalfLifeHours</code> | number | <code>3</code> | 残渣排空半衰期（小时） |
+| <code>/Digestion/MicronutrientHalfLifeHours</code> | number | <code>2</code> | 胃内微量营养素排空一半所需的游戏小时 |
+| <code>/Digestion/ProteinDigestSlowMul</code> | number | <code>2.25</code> | 蛋白质消化相对基础吞吐量的减慢倍率 |
+| <code>/Digestion/WaterMlPerHour</code> | number | <code>2000</code> | 水吸收速率上限（毫升／小时） |
+| <code>/BasalWaterLossGPerGameHour</code> | number | <code>75</code> | 基础失水量（克／游戏小时） |
+| <code>/UrineProductionMlPerGameHour</code> | number | <code>60</code> | 旧版每游戏小时的尿量（毫升）。当前生存模拟将尿量维持在 0，修改此值不会改变失水。 |
+| <code>/EntericWaterLossLPerHour</code> | number | <code>0.5</code> | 肠道疾病失水参数（升／小时） |
+| <code>/ClinicalDamageMultiplier</code> | number | <code>1</code> | 临床伤害倍率 |
+| <code>/EnableInjuryActionEffects</code> | boolean | <code>true</code> | 伤势行动效果开关 |
+| <code>/Format</code> | string | <code>"seraph.release.config"</code> | 配置格式标识 |
+| <code>/ConfigVersion</code> | number | <code>1</code> | 配置格式版本 |
+| <code>/SleepPressureRiseGameHours</code> | null | <code>null</code> | 睡压上升时间（显式游戏小时，非空时覆盖秒值） |
+| <code>/SleepPressureRecoveryGameHours</code> | null | <code>null</code> | 睡压恢复时间（显式游戏小时，非空时覆盖秒值） |
+| <code>/FatigueRiseGameHours</code> | null | <code>null</code> | 疲劳上升时间（显式游戏小时，非空时覆盖秒值） |
+| <code>/FatigueSleepRecoveryGameHours</code> | null | <code>null</code> | 睡眠恢复疲劳时间（显式游戏小时，非空时覆盖秒值） |
+| <code>/FatigueSeatedRecoveryGameHours</code> | null | <code>null</code> | 坐姿恢复疲劳时间（显式游戏小时，非空时覆盖秒值） |
+| <code>/Mode</code> | string | <code>"survival"</code> | 运行模式 |
+| <code>/PhysiologySpeed</code> | number | <code>1</code> | 调节生理模拟时间的推进速度，1 为常速。 |
+| <code>/FatigueRiseSeconds</code> | number | <code>172800</code> | 疲劳上升时间（规范化游戏秒） |
+| <code>/FatigueSleepRecoverySeconds</code> | number | <code>28800</code> | 睡眠恢复疲劳时间（规范化游戏秒） |
+| <code>/FatigueSeatedRecoverySeconds</code> | number | <code>74805.1948051948</code> | 坐姿恢复疲劳时间（规范化游戏秒） |
+| <code>/SleepPressureRiseSeconds</code> | number | <code>90000</code> | 睡压上升时间（规范化游戏秒） |
+| <code>/SleepPressureRecoverySeconds</code> | number | <code>28800</code> | 睡压恢复时间（规范化游戏秒） |
+| <code>/BedSleepPressureRecoveryMultiplier</code> | number | <code>2</code> | 床上睡眠的睡压恢复倍率 |
+| <code>/TelemetryEnabled</code> | boolean | <code>false</code> | 开启后定期记录生理诊断采样。 |
+| <code>/CheckpointSeconds</code> | number | <code>30</code> | 自动保存玩家生理状态的间隔（现实秒）。 |
+| <code>/EnableMovementEffects</code> | boolean | <code>true</code> | 移动效果开关 |
+| <code>/EnableWoundTracking</code> | boolean | <code>true</code> | 伤口追踪开关 |
+| <code>/EnableGroundWaterDrinking</code> | boolean | <code>true</code> | 控制玩家能否对世界中的水源直接饮水。 |
+| <code>/EnableMedicalActions</code> | boolean | <code>true</code> | 控制能否对角色执行止血和其他护理，需同时开启临床效果。 |
+| <code>/EnableEstimatedFoodEnergy</code> | boolean | <code>false</code> | 食物能量估算开关 |
+| <code>/EstimatedKJPerSaturation</code> | number | <code>8</code> | 每饱食度的估算能量（千焦） |
+| <code>/DrinkServingL</code> | number | <code>0.25</code> | 单次饮水份量（升） |
+| <code>/DrinkCooldownRealSeconds</code> | number | <code>3</code> | 同一角色两次饮水之间的最短间隔（现实秒）。 |
+| <code>/EnableDefecation</code> | boolean | <code>true</code> | 排泄开关 |
+| <code>/BowelUnitsPerSaturation</code> | number | <code>0.2</code> | 饱食度到排泄游戏单位的换算 |
+| <code>/FreshWaterHazardPerL</code> | number | <code>0.02</code> | 淡水每升危险参数 |
+| <code>/RainWaterHazardPerL</code> | number | <code>0.005</code> | 雨水每升危险参数 |
+| <code>/FecalWaterHazardPerL</code> | number | <code>0.5</code> | 粪便污染水每升危险参数 |
+| <code>/WaterPollutionHazardPerLByBlockCode</code> | object | <code>{}</code> | 方块水污染来源映射 |
+| <code>/AnimalWastePathogens/ecoli</code> | number | <code>0.6</code> | 动物排泄物病原组成，此条指定 ecoli 的相对负荷。 |
+| <code>/AnimalWastePathogens/salmonella</code> | number | <code>0.4</code> | 动物排泄物病原组成，此条指定 salmonella 的相对负荷。 |
+| <code>/CarrionPathogens/salmonella</code> | number | <code>0.7</code> | 腐肉病原组成，此条指定 salmonella 的相对负荷。 |
+| <code>/CarrionPathogens/wound-staph</code> | number | <code>0.3</code> | 腐肉病原组成，此条指定 wound-staph 的相对负荷。 |
+| <code>/DefaultRelativeHumidity</code> | number | <code>0.5</code> | 默认相对湿度 |
+| <code>/DefaultClothingClo</code> | number | <code>0.6</code> | 默认服装保温值（clo） |
+| <code>/WindGameUnitToMps</code> | number | <code>1</code> | 风速游戏单位到米／秒换算 |
+| <code>/HeatCacheToRadiantC</code> | number | <code>4</code> | 附近热源到辐射温度换算 |
+| <code>/SolarPowerWAtFullExposure</code> | number | <code>120</code> | 无遮挡且达到峰值日照时角色吸收的太阳功率（瓦） |
+| <code>/RoomHeatMaxBonusC</code> | number | <code>18</code> | 室内增温上限（摄氏度） |
+| <code>/RoomHeatCelsiusPerStrength</code> | number | <code>1.8</code> | 每热源强度的室内增温（摄氏度） |
+| <code>/RoomHeatHalfLifeHours</code> | number | <code>4</code> | 室内热量半衰期（小时） |
+| <code>/RainGameUnitToFilmKgPerSecond</code> | number | <code>0.0001</code> | 雨量到表面水膜质量速率换算 |
+| <code>/ClothingCloByCode</code> | object | <code>{}</code> | 物品保温值表（clo） |
+| <code>/HeadgearDefaultShadeFraction</code> | number | <code>0.35</code> | 未单独列出的头饰遮挡头顶日晒的比例，0 完全透光，1 完全遮挡 |
+| <code>/HeadgearShadeByCode</code> | object | <code>{}</code> | 头部装备遮阳比例表 |
+| <code>/CsvMaximumMiB</code> | number | <code>16</code> | 遥测文件容量上限（MiB） |
 <!-- generated:end -->

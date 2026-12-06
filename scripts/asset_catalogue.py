@@ -4,10 +4,11 @@ from local_inputs import required_dir, source_dir
 import collections, hashlib, html, itertools, json, os, re, subprocess, zipfile
 from functools import lru_cache
 from pathlib import Path
-from wiki_content import write_generated
+from wiki_content import write_generated, prune_generated
 from public_content import public_food_data
 from recipe_presentation import display_name, recipe_summary
 from nutrition_catalogue import build_catalogue, expand_variants, compact_catalogue
+from site_catalogue import GROUPS
 
 ROOT = Path(__file__).resolve().parent.parent
 GAME = required_dir('SERAPH_GAME_DIR')
@@ -32,16 +33,24 @@ def parse_many(texts):
                        capture_output=True, encoding='utf-8', check=True)
     return json.loads(p.stdout)
 
+
+def parse_language_multiline(source):
+    # Game language packs may contain literal line breaks inside a JSON string.
+    # Only repair quoted text in a language asset, leaving comments and structure intact.
+    tokens = r'"(?:\\.|[^"\\])*"|\x27(?:\\.|[^\x27\\])*\x27|//[^\r\n]*|/\*[\s\S]*?\*/'
+    def quoted(match):
+        token = match.group()
+        if token.startswith('/'):
+            return token
+        return re.sub(r'\r\n?|\n', lambda _: r'\n', token)
+    return parse_many([re.sub(tokens, quoted, source, flags=re.S)])[0]
+
 def selected(name):
     n = '/'+name.lower().replace('\\','/')
     return n.endswith('.json') and any('/'+part+'/' in n for part in
         ['itemtypes','blocktypes','recipes','patches','lang','worldproperties','config/handbook'])
 
 def package_files(entry):
-    # Core survival documentation and its composition model must use the same current assets.
-    if entry['id'] == 'vsslssmod':
-        return [(f.relative_to(SURV).as_posix(), f.read_bytes())
-                for f in sorted((SURV/'assets').rglob('*.json')) if selected(f.as_posix())]
     p = PACK/entry['file']
     if p.is_dir():
         return [(f.relative_to(p).as_posix(),f.read_bytes()) for f in sorted(p.rglob('*.json')) if selected(f.as_posix())]
@@ -91,7 +100,15 @@ def main():
         batch=raw[offset:offset+250]
         results=parse_many([b.decode('utf-8-sig',errors='replace') for _,_,_,b in batch])
         for (slug,name,path,b),r in zip(batch,results):
-            if 'error' in r: errors.append({'mod':slug,'file':path,'error':r['error']}); continue
+            if 'error' in r:
+                source=b.decode('utf-8-sig',errors='replace')
+                if not re.sub(r'/\*[\s\S]*?\*/|//[^\r\n]*','',source).strip():
+                    continue
+                if '/lang/' in path.lower():
+                    r=parse_language_multiline(source)
+                if 'error' in r:
+                    errors.append({'mod':slug,'file':path,'error':r['error']})
+                    continue
             parts=path.replace('\\','/').split('/')
             domain=parts[parts.index('assets')+1] if 'assets' in parts else slug
             if slug=='game' and domain in ('survival','creative'): domain='game'
@@ -154,7 +171,14 @@ def main():
                     codes=codes,names=names,condition=condition,category=vals.get('foodcategory','—'),
                     satiety=vals.get('satiety'),health=vals.get('health'),nutrition=value,
                     file=path,unresolvedVariants=unresolved,liquidUnits=low.get('attributes',{}).get('waterTightContainerProps',{}).get('itemsPerLitre') if isinstance(low.get('attributes'),dict) else None))
-    food_config=json.loads((SURV/'assets/vsslssmod/config/foods.json').read_text(encoding='utf-8-sig'))
+    survival_package=PACK/next(e['file'] for e in MANIFEST if e['id']=='vsslssmod')
+    food_path='assets/vsslssmod/config/foods.json'
+    if survival_package.is_dir():
+        food_bytes=(survival_package/food_path).read_bytes()
+    else:
+        with zipfile.ZipFile(survival_package) as archive:
+            food_bytes=archive.read(food_path)
+    food_config=json.loads(food_bytes.decode('utf-8-sig'))
     calibrations=food_config['Foods']
     for row in foods:
         row['calibrations']=[i for i,f in enumerate(calibrations) if any(match(c,p) for c in row['codes'] for p in f.get('Codes',[]))]
@@ -178,11 +202,10 @@ def main():
     index=['# 整合包配方与手册资料库','','查询各模组的配方条件和手册正文。配方保留数量、网格、工具、时长、温度与变体限制；网格中的字母对应 ingredients 键，空格或下划线为空格。书中 itemstack 图片改为物品代码，正文未解析为网页脚本。','',
         '模组条件、补丁执行顺序和服务器配置可能改变可用配方，请同时核对游戏内手册。','',
         '| 模组 | 配方文件 | 手册章节 |','| --- | ---: | ---: |']
+    titles={s.split('=',1)[0]:s.split('=',1)[1] for listing in GROUPS.values() for s in listing.split('|')}
     for slug in ['game']+[e['slug'] for e in MANIFEST]:
         rec=recipes[slug]; man=manuals[slug]
         if not rec and not man: continue
-        from site_catalogue import GROUPS
-        titles={s.split('=',1)[0]:s.split('=',1)[1] for listing in GROUPS.values() for s in listing.split('|')}
         original_name='原版' if slug=='game' else next(e['name'] for e in MANIFEST if e['slug']==slug)
         name=titles.get(slug,original_name)
         index.append(f'| [{esc(name)}](/reference/recipes/{slug}) | {len(rec)} | {len(man)} |')
@@ -208,6 +231,16 @@ def main():
             lines.extend(['<details><summary>技术说明：完整配方与资源路径</summary>','',f'来源：`{a["file"]}`','',
                 '```json',json.dumps(a['data'],ensure_ascii=False,indent=2),'```','','</details>','','</details>',''])
         write(f'docs/reference/recipes/{slug}.md','\n'.join(lines)+'\n')
+    unavailable = [e for e in errors if any('/'+folder+'/' in e['file'].lower() for folder in ('recipes','itemtypes','blocktypes'))]
+    if unavailable:
+        index += ['', '## 安装包中未能读取的条目', '',
+                  '| 模组 | 资源文件 | 对本资料库的影响 |', '| --- | --- | --- |']
+        for entry in unavailable:
+            slug, path = entry['mod'], entry['file']
+            cause = '文件结尾缺少完整的 JSON 结构' if 'end of input' in entry['error'].lower() else '文件未能按 JSON 资源解析'
+            effect = '配方表缺少此文件的材料和产物。' if '/recipes/' in path else '食物表无法从此文件取得物品及其营养定义。'
+            index.append(f'| {esc(titles.get(slug,slug))} | <code>{esc(path)}</code> | {cause}，{effect} |')
     write('docs/reference/recipes/index.md','\n'.join(index)+'\n')
+    prune_generated(ROOT/'docs/reference/recipes', {'index'} | {k for k in recipes.keys() | manuals.keys() if recipes[k] or manuals[k]})
 
 if __name__=='__main__': main()

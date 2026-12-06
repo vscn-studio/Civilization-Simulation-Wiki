@@ -3,7 +3,7 @@
     "slug": "vsscpmod",
     "name": "Seraph Civilization Patches",
     "id": "vsscpmod",
-    "version": "1.0.1",
+    "version": "1.0.4",
     "category": "三个核心模组",
     "title": "文明兼容补丁"
   },
@@ -11,7 +11,7 @@
     "slug": "vsscsmod",
     "name": "Seraph Civilization Simulation",
     "id": "vsscsmod",
-    "version": "1.0.0",
+    "version": "1.0.2",
     "category": "三个核心模组",
     "title": "文明模拟"
   },
@@ -19,7 +19,7 @@
     "slug": "vsslssmod",
     "name": "Seraph A Living Survival Simulation",
     "id": "vsslssmod",
-    "version": "1.0.3",
+    "version": "1.0.7",
     "category": "三个核心模组",
     "title": "生存模拟"
   },
@@ -40,6 +40,14 @@
     "title": "乡野烹饪"
   },
   {
+    "slug": "invfarming",
+    "name": "Involved Farming",
+    "id": "invfarming",
+    "version": "1.0.7",
+    "category": "农业、饮食与卫生",
+    "title": "休耕与复耕"
+  },
+  {
     "slug": "farmingrevamped",
     "name": "FarmingRevamped",
     "id": "farmingrevamped",
@@ -54,6 +62,14 @@
     "version": "5.1.4",
     "category": "农业、饮食与卫生",
     "title": "原始生存"
+  },
+  {
+    "slug": "horseplow",
+    "name": "Horse Plow",
+    "id": "horseplow",
+    "version": "1.1.2",
+    "category": "农业、饮食与卫生",
+    "title": "双马耕犁"
   },
   {
     "slug": "naturalfertilizer",
@@ -72,14 +88,6 @@
     "title": "屠宰与肉类加工"
   },
   {
-    "slug": "invfarming",
-    "name": "Involved Farming",
-    "id": "invfarming",
-    "version": "1.0.7",
-    "category": "农业、饮食与卫生",
-    "title": "无脊椎动物养殖"
-  },
-  {
     "slug": "ovensmoking",
     "name": "Oven Smoking Racks",
     "id": "ovensmoking",
@@ -91,7 +99,7 @@
     "slug": "fieldsofsalt",
     "name": "Fields of Salt",
     "id": "fieldsofsalt",
-    "version": "1.2.5",
+    "version": "1.3.0",
     "category": "农业、饮食与卫生",
     "title": "盐田"
   },
@@ -120,14 +128,6 @@
     "title": "肥皂与碱液"
   },
   {
-    "slug": "fromgoldencombs",
-    "name": "From Golden Combs",
-    "id": "fromgoldencombs",
-    "version": "2.1.0",
-    "category": "农业、饮食与卫生",
-    "title": "蜂箱与养蜂"
-  },
-  {
     "slug": "tankardsandgoblets",
     "name": "Tankards, Goblets and More!",
     "id": "tankardsandgoblets",
@@ -139,9 +139,9 @@
     "slug": "foragersgamble",
     "name": "Foragers Gamble",
     "id": "foragersgamble",
-    "version": "1.3.1",
+    "version": "1.3.2",
     "category": "农业、饮食与卫生",
-    "title": "采集收获"
+    "title": "野外食物辨识"
   },
   {
     "slug": "wildfarmingfork",
@@ -168,14 +168,6 @@
     "title": "食物架"
   },
   {
-    "slug": "buildwright",
-    "name": "Buildwright",
-    "id": "buildwright",
-    "version": "1.0.4",
-    "category": "建筑、工业与工艺",
-    "title": "Buildwright 建造工具"
-  },
-  {
     "slug": "glazedpots",
     "name": "Glazed Fancy Pots",
     "id": "glazedpots",
@@ -195,7 +187,7 @@
     "slug": "loggingmod",
     "name": "Logging Expanded",
     "id": "loggingmod",
-    "version": "0.3.6",
+    "version": "0.3.7",
     "category": "建筑、工业与工艺",
     "title": "伐木与原木加工"
   },
@@ -219,7 +211,7 @@
     "slug": "rkncrafting",
     "name": "RKN Generic Crafting",
     "id": "rkncrafting",
-    "version": "1.4.5",
+    "version": "1.4.7",
     "category": "建筑、工业与工艺",
     "title": "制作系统"
   },
@@ -227,7 +219,7 @@
     "slug": "vscngroundworks",
     "name": "Ground Works",
     "id": "vscngroundworks",
-    "version": "1.0.4",
+    "version": "1.0.5",
     "category": "建筑、工业与工艺",
     "title": "地面施工"
   },
@@ -251,7 +243,7 @@
     "slug": "cottageindustry",
     "name": "Cottage Industry",
     "id": "cottageindustry",
-    "version": "1.3.0",
+    "version": "1.4.1",
     "category": "建筑、工业与工艺",
     "title": "家庭工坊"
   },
@@ -259,7 +251,7 @@
     "slug": "vsroofing",
     "name": "VS Roofing Mod",
     "id": "vsroofing",
-    "version": "2.1.1",
+    "version": "2.1.2",
     "category": "建筑、工业与工艺",
     "title": "屋顶建造"
   },
@@ -267,7 +259,7 @@
     "slug": "toolsmith",
     "name": "Toolsmith",
     "id": "toolsmith",
-    "version": "1.2.19",
+    "version": "1.2.20",
     "category": "建筑、工业与工艺",
     "title": "工具锻造"
   },
@@ -512,14 +504,6 @@
     "title": "爬行与潜水"
   },
   {
-    "slug": "vscnroping",
-    "name": "VSCN Roping",
-    "id": "vscnroping",
-    "version": "1.1.15",
-    "category": "交通、地图与搬运",
-    "title": "绳索交互"
-  },
-  {
     "slug": "carryon",
     "name": "Carry On",
     "id": "carryon",
@@ -555,7 +539,7 @@
     "slug": "downed",
     "name": "Downed",
     "id": "downed",
-    "version": "2.9.4",
+    "version": "2.10.1",
     "category": "身体、战斗与成长",
     "title": "倒地系统"
   },
@@ -563,7 +547,7 @@
     "slug": "seraphleveling",
     "name": "Seraph Leveling",
     "id": "seraphleveling",
-    "version": "1.22.5",
+    "version": "1.23.0",
     "category": "身体、战斗与成长",
     "title": "技能成长"
   },
@@ -579,7 +563,7 @@
     "slug": "dead",
     "name": "Dead",
     "id": "dead",
-    "version": "2.9.8",
+    "version": "2.10.0",
     "category": "身体、战斗与成长",
     "title": "死亡扩展"
   },
@@ -598,14 +582,6 @@
     "version": "1.7.1",
     "category": "身体、战斗与成长",
     "title": "渐进出血"
-  },
-  {
-    "slug": "vscnfirearrows",
-    "name": "VSCN Fire Arrows",
-    "id": "vscnfirearrows",
-    "version": "1.0.1",
-    "category": "身体、战斗与成长",
-    "title": "火箭矢"
   },
   {
     "slug": "survivalcomplements",
@@ -627,7 +603,7 @@
     "slug": "bloodtrail",
     "name": "BloodTrail",
     "id": "bloodtrail",
-    "version": "1.2.13",
+    "version": "1.2.14",
     "category": "身体、战斗与成长",
     "title": "血迹追踪"
   },
@@ -659,7 +635,7 @@
     "slug": "dynamicseasonaltemperature",
     "name": "Dynamic Seasonal Temperature",
     "id": "dynamicseasonaltemperature",
-    "version": "1.4.0",
+    "version": "1.6.0",
     "category": "世界、气候与环境",
     "title": "季节温度"
   },
@@ -739,7 +715,7 @@
     "slug": "footprints",
     "name": "Footprints",
     "id": "footprints",
-    "version": "1.2.16",
+    "version": "1.2.17",
     "category": "世界、气候与环境",
     "title": "足迹"
   },
@@ -766,14 +742,6 @@
     "version": "2.0.0",
     "category": "交易、社交与创作",
     "title": "乐器扩展"
-  },
-  {
-    "slug": "scribe",
-    "name": "Scribe",
-    "id": "scribe",
-    "version": "1.4.4",
-    "category": "交易、社交与创作",
-    "title": "书写"
   },
   {
     "slug": "envelopes",
@@ -827,7 +795,7 @@
     "slug": "vintagecanvas",
     "name": "VintageCanvas",
     "id": "vintagecanvas",
-    "version": "1.4.2",
+    "version": "1.4.3",
     "category": "交易、社交与创作",
     "title": "绘画画布"
   },
@@ -843,9 +811,17 @@
     "slug": "coinage",
     "name": "Coinage",
     "id": "coinage",
-    "version": "2.4.0",
+    "version": "2.5.0",
     "category": "交易、社交与创作",
     "title": "铸币"
+  },
+  {
+    "slug": "komet",
+    "name": "Komet",
+    "id": "komet",
+    "version": "2.0.0",
+    "category": "界面、汉化与客户端工具",
+    "title": "Komet 性能监测与优化"
   },
   {
     "slug": "chineselinebreak",
@@ -875,7 +851,7 @@
     "slug": "betterentityinteraction",
     "name": "更好的实体交互",
     "id": "betterentityinteraction",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "category": "界面、汉化与客户端工具",
     "title": "实体交互改进"
   },
@@ -904,18 +880,10 @@
     "title": "拼音搜索"
   },
   {
-    "slug": "precisepickedup",
-    "name": "精确拾取",
-    "id": "precisepickedup",
-    "version": "1.1.6",
-    "category": "界面、汉化与客户端工具",
-    "title": "拾取提示"
-  },
-  {
     "slug": "vscnlangpack",
-    "name": "VSCN Vintage Story 汉化包",
+    "name": "中文社区汉化包",
     "id": "vscnlangpack",
-    "version": "26.11.7",
+    "version": "26.12.4",
     "category": "界面、汉化与客户端工具",
     "title": "整合包汉化"
   },
@@ -923,15 +891,15 @@
     "slug": "hudclockpatch",
     "name": "HUD Clock",
     "id": "hudclockpatch",
-    "version": "4.5.0",
+    "version": "4.5.3",
     "category": "界面、汉化与客户端工具",
     "title": "时钟显示补丁"
   },
   {
     "slug": "vscnlangpackupdater",
-    "name": "VSCN 汉化包自动更新器",
+    "name": "中文社区汉化包更新器",
     "id": "vscnlangpackupdater",
-    "version": "26.8.7",
+    "version": "26.12.2",
     "category": "界面、汉化与客户端工具",
     "title": "汉化更新"
   },
@@ -944,20 +912,20 @@
     "title": "界面工具"
   },
   {
+    "slug": "precisepickedup",
+    "name": "精确拾取",
+    "id": "precisepickedup",
+    "version": "1.1.7",
+    "category": "界面、汉化与客户端工具",
+    "title": "精确拾取"
+  },
+  {
     "slug": "extrainfo",
     "name": "Extra Info",
     "id": "extrainfo",
     "version": "2.2.1",
     "category": "界面、汉化与客户端工具",
     "title": "额外信息"
-  },
-  {
-    "slug": "buildwrightserver",
-    "name": "Buildwright Server",
-    "id": "buildwrightserver",
-    "version": "1.0.4",
-    "category": "依赖、兼容与管理工具",
-    "title": "Buildwright 服务端"
   },
   {
     "slug": "tandemwaterwheelfix",
@@ -968,10 +936,10 @@
     "title": "串联水轮修复"
   },
   {
-    "slug": "launchergoserverbridge",
-    "name": "LauncherGo Server Bridge",
-    "id": "launchergoserverbridge",
-    "version": "2.2.0",
+    "slug": "serverbridge",
+    "name": "Server Bridge",
+    "id": "serverbridge",
+    "version": "3.0.0",
     "category": "依赖、兼容与管理工具",
     "title": "启动器服务器桥接"
   },
