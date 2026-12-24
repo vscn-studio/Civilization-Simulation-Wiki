@@ -4,7 +4,7 @@ const mods=JSON.parse(fs.readFileSync('docs/public/data/mod-catalogue.json','utf
 const legacy=JSON.parse(fs.readFileSync('docs/public/data/food-catalogue.json','utf8'))
 const nutrition=JSON.parse(fs.readFileSync('docs/public/data/nutrition-catalogue.json','utf8'))
 
-const routes = ['/', '/guide/diseases.html', '/guide/food-catalogue.html', '/admin/seraph-config-semantics.html', '/develop/api.html', '/mods/']
+const routes = ['/', '/core/', '/guide/tools.html', '/guide/technology.html', '/guide/achievements.html', '/guide/workshops.html', '/guide/diseases.html', '/guide/food-catalogue.html', '/admin/seraph-config-semantics.html', '/develop/api.html', '/mods/']
 for (const width of [375,768,1440]) {
   for (const theme of ['light','dark']) {
     test(`阅读布局 ${width}px / ${theme}`, async ({page}) => {
@@ -92,11 +92,11 @@ test('从管理首页按模组查指令示例、别名与配置字段', async ({
 
   await page.locator('.VPNavBarMenu').getByRole('link',{name:'管理员',exact:true}).click()
   await article.getByRole('link',{name:'按模组查配置教程',exact:true}).click()
-  await article.getByRole('link',{name:'双马耕犁',exact:true}).click()
-  await expect(page).toHaveURL(/horseplow\.html#settings$/)
-  await article.getByRole('link',{name:'horseplow.json',exact:true}).click()
-  await expect(article.getByRole('row').filter({hasText:'/ForwardSpeedMultiplier'})).toContainText('前进速度')
-  await expect(article).toContainText('挂好两匹马后在同一块地上比较')
+  await article.getByRole('link',{name:'领地科技树',exact:true}).click()
+  await expect(page).toHaveURL(/vssttmod\.html#settings$/)
+  await article.getByRole('link',{name:'vssttmod.json',exact:true}).click()
+  await expect(article.getByRole('row').filter({hasText:'/BlocksPerPlayerPerTick'})).toContainText('走近补查')
+  await expect(article).toContainText('放置新设施比较登记时间')
 })
 
 test('完整营养检索、多条件筛选、排序、份量、腐败与链接恢复',async ({page})=>{

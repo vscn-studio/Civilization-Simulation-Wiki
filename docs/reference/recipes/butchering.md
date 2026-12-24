@@ -12,49 +12,49 @@
 
 简介
 
-本模组旨在提供更具沉浸感的屠宰机制，但同时也会提高游戏难度。你需要通过多个步骤才能从动物身上获取资源。
+此模组旨在提供更有沉浸感的屠宰机制，但也确实会让游戏更难。你需要先完成多个步骤，才能从动物身上取得资源。
 
 如何开始屠宰动物？
 
 分步指南
 
-步骤 0:
+步骤 0：
 
-你需要准备以下物品开始屠宰：
+开始屠宰需要准备以下物品：
 
 - 任意刀具
 
--  [handbooksearch://剥皮钩] 剥皮钩
+-  [handbooksearch://Skinning Hook] 剥皮钩
 
--  [handbooksearch://屠宰桌] 屠宰桌（屠宰桌会放入你的背包槽位，可以像放置装满的蜂箱一样使用ctrl + 数字1-4或滚轮放置。屠宰桌宽度为3格，并会向你放置位置的右侧延伸2格。）
+-  [handbooksearch://Butchering Table] 屠宰台（屠宰台会占用你的背包槽位，可像装满的蜂箱一样，通过 ctrl + 数字 1-4 或鼠标滚轮放置。屠宰台宽 3 格，并会从放置位置向右延伸 2 格。）
 
-- 可选： [handbooksearch://屠宰袋] 屠宰袋
+- 可选： [handbooksearch://Butchering Bag] 屠宰袋
 
-- 可选：任意劈刀（在屠宰桌上处理动物时，劈刀比刀具消耗更少的耐久度）
+- 可选：任意剁肉刀（在屠宰台上处理动物时，剁肉刀比普通刀具消耗更少耐久）
 
-步骤 1:
+步骤 1：
 
-当你杀死一个生物时，你有两个选择。要么你把它切开，只得到其中一小部分物品（当你真的绝望时），要么你右键点击它，它会被放置到一个空的袋子槽位（快捷栏右侧的四个）。如果你有屠宰袋，它会被放置到你的物品栏中。
+杀死生物后，你有两种选择。你可以直接剖开它，只取得少量物品（适合真正走投无路的时候），也可以右键点击它，将其放入空背包槽位（快捷栏右侧的四个槽位）。如果你有屠宰袋，它会改为放入你的物品栏。
 
-步骤 2:
+步骤 2：
 
-把那只动物带到你建造了剥皮钩的地方。右键点击这个钩子会将动物从你的物品栏或袋子槽位中放到钩子上。
+把动物带到建有剥皮钩的地方。右键点击剥皮钩，会从你的物品栏或背包槽位中取出动物并挂到钩上。
 
-步骤 3:
+步骤 3：
 
-瞄准钩子，用任意刀具按住右键直到生物被剥皮。
+对准剥皮钩，手持任意刀具按住右键，直到生物剥皮完成。
 
-步骤 4:
+步骤 4：
 
-等待生物放血完毕（这需要一小段时间）。你会注意到尸体的颜色会变成不那么红的色调。
+等待生物放血完成（这需要一小段时间）。完成后，你会看到尸体颜色变得没那么红。
 
-步骤 5:
+步骤 5：
 
-再次右键点击钩子取下尸体，它会再次被放回你的物品栏（如果你有屠宰袋）或袋子槽位。
+再次右键点击剥皮钩，将尸体取下。它会再次进入你的物品栏（如果你有屠宰袋）或背包槽位。
 
-步骤 6:
+步骤 6：
 
-将放血后的尸体放在屠宰桌上，然后用任意刀具或劈刀按住右键。这将把尸体分解成生肉块，并留下一个可以打碎获取骨头的骨架。
+将放血完成的尸体放到屠宰台上，然后手持任意刀具或剁肉刀按住右键。这样会把尸体分解为原材料，并留下一个可破坏取得骨头的骨架。
 
 ## 手册 2：屠宰：信息
 
@@ -63,85 +63,85 @@
 
 掉落物与用途：
 
-- 肌腱（来自野味生物，需晾干后使用）
+- 筋腱（来自野味肉类生物，使用前必须晾干）
 
 用途：
 
-[handbooksearch://弓] 弓
+[handbooksearch://Bow] 弓
 
-缝纫工具包
+缝纫套件
 
-肌腱胶
+筋腱胶
 
-- 上等肉（来自红肉生物，提供高饱食度和生命恢复）
+- 上等肉（来自红肉类生物，提供高饱食度和生命恢复）
 
 用途：
 
 餐食
 
-预处理疗愈上等肉
+预处理上等肉（疗伤）
 
-脂肪提炼
+熬脂
 
-- 内脏（屠宰生物的内脏器官，在木桶中清洗后可用于食物配方）
-
-用途：
-
-血肠 &amp; 黑布丁
-
-- 血液（可用于多种食物配方，通过在剥皮钩上进入放血阶段的生物下方2-4格处放置木桶来收集）
+- 内脏（屠宰生物的内部器官，在木桶中清洗后可用于食物配方）
 
 用途：
 
-[handbooksearch://血面团] 血面团（用于制作面包和馅饼）
+血肠和英式血肠
 
-血汤（在汤的烹饪配方中替代水）
+- 血（可用于多种食物配方；动物在剥皮钩上进入放血阶段时，可在其下方 2-4 格处放置桶来收集）
+
+用途：
+
+[handbooksearch://Blooddough] 血面团（可制作面包和派）
+
+血汤（在汤类烹饪配方中替代水）
 
 - 生皮
 
 用途：
 
-皮胶
+生皮胶
 
 - 骨头
 
 用途：
 
-骨制敲击（可制作箭头和骨针）
+骨头打制（可制作箭头和针）
 
 模组机制：
 
-- 熏制（通过在熏制架下方放置火坑来熏制食物，以延长食物的保质期）
+- 烟熏（在烟熏架下方放置篝火即可烟熏食物，延长食物保质期）
 
-- 血液收集（通过在放血动物下方2-4格处放置木桶，并等待生物变为放血完毕状态来获取血液）
+- 收集血液（在正在放血的动物下方 2-4 格处放置桶，并等待生物进入放血完成状态，即可获得血）
 
-- 动物重量（动物尸体现在会减慢你的移动速度）
+- 动物重量（动物尸体现在会拖慢你的移动速度）
 
 注意事项：
 
-- 小型生物如鸡、野兔和狐狸可以放入任何物品栏槽位，不需要放在袋子槽位中。
+- 鸡、野兔和狐狸等小型生物可以放入任意物品栏槽位，不需要放入背包槽位。
 
-- 在屠宰桌上屠宰动物时，劈刀比刀具消耗更少的耐久度。
+- 在屠宰台上屠宰动物时，剁肉刀消耗的耐久比普通刀具更少。
 
-- 如果生物在剥皮钩和屠宰桌上放置时间过长，它们会腐烂。要从中获取腐肉，只需将其放入你的合成栏中。
+- 生物如果在剥皮钩或屠宰台上放置太久会腐烂。只需把它们放入合成栏，就可以从中取得腐烂物。
 
-- 屠宰和熏制最好在地窖环境中进行。
+- 屠宰和烟熏最好在地窖环境中进行。
 
-- 可以制作屠宰袋来提供额外的空间来运回死去的动物。
+- 可以制作屠宰袋，为带回动物尸体提供额外空间。
 
-- 屠宰桌会放入你的背包槽位，可以像放置蜂箱一样放置。其次，它们有3格宽，并将向你放置位置的右侧延伸2格。
+- 屠宰台会占用你的背包槽位，并可像蜂箱一样放置。它宽 3 格，并会从放置位置向右延伸 2 格。
 
 ## 配方清单
 
 每个折叠项保留完整配方；`ingredients` 是投入，`output` 是产物，`pattern` 是网格或逐层锻造/陶塑图。
 
-<details><summary>干净内脏 · cleanoffal</summary>
+<details><summary>洗净的内脏 · cleanoffal</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 水<br><code>game:waterportion</code> | 1 升 | 未声明附加限制 |
-| 投入 2 | 血淋内脏<br><code>offal-bloody</code> | 1 | 未声明附加限制 |
-| 产物 | 干净内脏<br><code>offal-clean</code> | 1 | 未声明附加限制 |
+| 投入 2 | 带血的内脏<br><code>offal-bloody</code> | 1 | 未声明附加限制 |
+| 产物 | 洗净的内脏<br><code>offal-clean</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：24。
 
@@ -179,13 +179,13 @@
 
 </details>
 
-<details><summary>腌制疗愈上等肉 · curedhealingprimemeat</summary>
+<details><summary>腌制上等肉（疗伤） · curedhealingprimemeat</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 盐<br><code>game:salt</code> | 2 | 未声明附加限制 |
-| 投入 2 | 预处理疗愈上等肉<br><code>primemeat-healing</code> | 1 | 未声明附加限制 |
-| 产物 | 腌制疗愈上等肉<br><code>primemeat-curedhealing</code> | 1 | 未声明附加限制 |
+| 投入 2 | 预处理上等肉（疗伤）<br><code>primemeat-healing</code> | 1 | 未声明附加限制 |
+| 产物 | 腌制上等肉（疗伤）<br><code>primemeat-curedhealing</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：480。
 
@@ -551,14 +551,14 @@
 
 </details>
 
-<details><summary>生黑布丁 · blackpudding</summary>
+<details><summary>生英式血肠 · blackpudding</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 C | 干净内脏<br><code>offal-clean</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 洗净的内脏<br><code>offal-clean</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 H | 手提木桶<br><code>game:woodbucket</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 生黑布丁<br><code>sausage-blackpudding-raw</code> | 1 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 生英式血肠<br><code>sausage-blackpudding-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
 
@@ -1037,7 +1037,7 @@ WF
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 C | 干净内脏<br><code>offal-clean</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 洗净的内脏<br><code>offal-clean</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 H | 手提木桶<br><code>game:woodbucket</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:redmeat-*</code> | 2 | 允许变体：['raw', 'cured'] |
 | 产物 | 生血肠<br><code>sausage-bloodsausage-raw</code> | 1 | 未声明附加限制 |
@@ -1056,7 +1056,7 @@ M
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 C | 干净内脏<br><code>offal-clean</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 洗净的内脏<br><code>offal-clean</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 H | 手提木桶<br><code>game:woodbucket</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:bushmeat-*</code> | 4 | 允许变体：['raw', 'cured'] |
 | 产物 | 生血肠<br><code>sausage-bloodsausage-raw</code> | 1 | 未声明附加限制 |
@@ -1075,7 +1075,7 @@ M
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 C | 干净内脏<br><code>offal-clean</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 洗净的内脏<br><code>offal-clean</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 H | 手提木桶<br><code>game:woodbucket</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:poultry-*</code> | 3 | 允许变体：['raw'] |
 | 产物 | 生血肠<br><code>sausage-bloodsausage-raw</code> | 1 | 未声明附加限制 |
@@ -1367,7 +1367,7 @@ BK
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 H | 骨质镐头<br><code>toolhead-pick-bone</code> | 1 | 未声明附加限制 |
+| 投入 H | 骨镐头<br><code>toolhead-pick-bone</code> | 1 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 1 | 未声明附加限制 |
 | 产物 | 骨镐<br><code>bonepickaxe</code> | 1 | 未声明附加限制 |
 
@@ -1384,7 +1384,7 @@ S
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 H | 骨质箭头<br><code>toolhead-arrow-bone</code> | 1 | 未声明附加限制 |
+| 投入 H | 骨箭头<br><code>toolhead-arrow-bone</code> | 1 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 1 | 未声明附加限制 |
 | 投入 F | 羽毛<br><code>game:feather</code> | 1 | 未声明附加限制 |
 | 产物 | 骨箭<br><code>arrow-bone</code> | 1 | 未声明附加限制 |
@@ -1403,7 +1403,7 @@ F
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 H | 骨质箭头<br><code>toolhead-arrow-bone</code> | 1 | 未声明附加限制 |
+| 投入 H | 骨箭头<br><code>toolhead-arrow-bone</code> | 1 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 1 | 未声明附加限制 |
 | 产物 | 粗制箭<br><code>game:arrow-crude</code> | 1 | 未声明附加限制 |
 
@@ -1528,7 +1528,7 @@ RHF
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:log-*</code> | 2 | 未声明附加限制 |
 | 投入 H | 燧石钩<br><code>hook-flint</code> | 2 | 未声明附加限制 |
-| 投入 R | 脂肪块<br><code>game:fat</code> | 1 | 未声明附加限制 |
+| 投入 R | 生脂肪块<br><code>game:fat</code> | 1 | 未声明附加限制 |
 | 投入 F | 燧石<br><code>game:flint</code> | 1 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 4 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>butcherhook-flint-north</code> | 1 | 未声明附加限制 |
@@ -1548,7 +1548,7 @@ RHF
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:log-*</code> | 2 | 未声明附加限制 |
 | 投入 H | 燧石钩<br><code>hook-flint</code> | 2 | 未声明附加限制 |
-| 投入 R | 熬制的脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 R | 炼制脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 F | 燧石<br><code>game:flint</code> | 1 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 4 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>butcherhook-flint-north</code> | 1 | 未声明附加限制 |
@@ -1587,7 +1587,7 @@ RHF
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 4 | 未声明附加限制 |
-| 投入 H | 铁制钩<br><code>hook-iron</code> | 2 | 未声明附加限制 |
+| 投入 H | 铁钩<br><code>hook-iron</code> | 2 | 未声明附加限制 |
 | 投入 R | 树脂<br><code>game:resin</code> | 1 | 未声明附加限制 |
 | 投入 F | 铁钉子和垫片<br><code>game:metalnailsandstrips-iron</code> | 2 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 4 | 未声明附加限制 |
@@ -2283,7 +2283,7 @@ PIP
 
 </details>
 
-<details><summary>屠宰袋 · butcherybaghide</summary>
+<details><summary>生皮屠宰袋 · butcherybaghide</summary>
 
 **方案 1**
 
@@ -2293,7 +2293,7 @@ PIP
 | 投入 F | 亚麻线<br><code>game:flaxtwine</code> | 2 | 未声明附加限制 |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 8 | 未声明附加限制 |
-| 产物 | 屠宰袋<br><code>butcherybag-standard</code> | 1 | 未声明附加限制 |
+| 产物 | 生皮屠宰袋<br><code>butcherybag-standard</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
 
@@ -2312,7 +2312,7 @@ KTP
 | 投入 F | 亚麻线<br><code>game:flaxtwine</code> | 2 | 未声明附加限制 |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 8 | 未声明附加限制 |
-| 产物 | 屠宰袋<br><code>butcherybag-standard</code> | 1 | 未声明附加限制 |
+| 产物 | 生皮屠宰袋<br><code>butcherybag-standard</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
 
@@ -2331,7 +2331,7 @@ KTP
 | 投入 F | 亚麻线<br><code>game:flaxtwine</code> | 2 | 未声明附加限制 |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 8 | 未声明附加限制 |
-| 产物 | 屠宰袋<br><code>butcherybag-standard</code> | 1 | 未声明附加限制 |
+| 产物 | 生皮屠宰袋<br><code>butcherybag-standard</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
 
@@ -2350,7 +2350,7 @@ KTP
 | 投入 F | 亚麻线<br><code>game:flaxtwine</code> | 2 | 未声明附加限制 |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 8 | 未声明附加限制 |
-| 产物 | 屠宰袋<br><code>butcherybag-standard</code> | 1 | 未声明附加限制 |
+| 产物 | 生皮屠宰袋<br><code>butcherybag-standard</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
 
@@ -2564,7 +2564,7 @@ KTP
 
 </details>
 
-<details><summary>原始屠宰袋 · butcherybagreed</summary>
+<details><summary>芦苇屠宰袋 · butcherybagreed</summary>
 
 **方案 1**
 
@@ -2574,7 +2574,7 @@ KTP
 | 投入 R | 绳索捆<br><code>game:rope</code> | 2 | 未声明附加限制 |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 6 | 未声明附加限制 |
-| 产物 | 原始屠宰袋<br><code>butcherybag-primitive</code> | 1 | 未声明附加限制 |
+| 产物 | 芦苇屠宰袋<br><code>butcherybag-primitive</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
 
@@ -2593,7 +2593,7 @@ KTS
 | 投入 R | 绳索捆<br><code>game:rope</code> | 2 | 未声明附加限制 |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 6 | 未声明附加限制 |
-| 产物 | 原始屠宰袋<br><code>butcherybag-primitive</code> | 1 | 未声明附加限制 |
+| 产物 | 芦苇屠宰袋<br><code>butcherybag-primitive</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
 
@@ -2680,7 +2680,7 @@ KTS
 
 </details>
 
-<details><summary>结实皮革屠宰袋 · butcherybagsturdyleather</summary>
+<details><summary>结实的皮革屠宰袋 · butcherybagsturdyleather</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
@@ -2688,7 +2688,7 @@ KTS
 | 投入 F | 铁棒<br><code>game:rod-iron</code> | 1 | 未声明附加限制 |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 铁钉子和垫片<br><code>game:metalnailsandstrips-iron</code> | 2 | 未声明附加限制 |
-| 产物 | 结实皮革屠宰袋<br><code>butcherybag-sturdyleather</code> | 1 | 未声明附加限制 |
+| 产物 | 结实的皮革屠宰袋<br><code>butcherybag-sturdyleather</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
 
@@ -2743,14 +2743,14 @@ KTP
 
 </details>
 
-<details><summary>预处理疗愈上等肉 · healingprimemeat</summary>
+<details><summary>预处理上等肉（疗伤） · healingprimemeat</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 T | 名称未汉化（见物品代码）<br><code>game:flower-horsetail-free</code> | 2 | 未声明附加限制 |
 | 投入 H | 手提木桶<br><code>game:woodbucket</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生上等肉<br><code>primemeat-raw</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 预处理疗愈上等肉<br><code>primemeat-healing</code> | 1 | 未声明附加限制 |
+| 产物 | 预处理上等肉（疗伤）<br><code>primemeat-healing</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
 
@@ -2928,7 +2928,7 @@ MMF
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 K | 骨针<br><code>needle-bone</code> | 1 | 未声明附加限制 |
-| 投入 M | 干燥肌腱<br><code>sinew-dry</code> | 1 | 未声明附加限制 |
+| 投入 M | 干筋腱<br><code>sinew-dry</code> | 1 | 未声明附加限制 |
 | 投入 F | 亚麻纤维<br><code>game:flaxfibers</code> | 2 | 未声明附加限制 |
 | 产物 | 针线包<br><code>game:sewingkit</code> | 1 | 未声明附加限制 |
 
@@ -3018,7 +3018,7 @@ MMF
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 T | 干燥肌腱<br><code>sinew-dry</code> | 4 | 未声明附加限制 |
+| 投入 T | 干筋腱<br><code>sinew-dry</code> | 4 | 未声明附加限制 |
 | 产物 | 简易弓<br><code>game:bow-simple</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -3036,9 +3036,9 @@ _ST
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 晾干的长弓弓材<br><code>game:bowstave-long-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 T | 干燥肌腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
+| 投入 T | 干筋腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
 | 投入 L | 皮革<br><code>game:leather-normal-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 长弓<br><code>game:bow-long</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -3056,7 +3056,7 @@ _FT
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 晾干的长弓弓材<br><code>game:bowstave-long-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 T | 干燥肌腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
+| 投入 T | 干筋腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
 | 投入 L | 皮革<br><code>game:leather-normal-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 树脂<br><code>game:resin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 长弓<br><code>game:bow-long</code> | 1 | 未声明附加限制 |
@@ -3076,7 +3076,7 @@ _FT
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 晾干的长弓弓材<br><code>game:bowstave-long-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 T | 干燥肌腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
+| 投入 T | 干筋腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
 | 投入 L | 皮革<br><code>game:leather-normal-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 蜂蜡<br><code>game:beeswax</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 长弓<br><code>game:bow-long</code> | 1 | 未声明附加限制 |
@@ -3096,9 +3096,9 @@ _FT
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 晾干的长弓弓材<br><code>game:bowstave-long-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 T | 干燥肌腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
+| 投入 T | 干筋腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:hide-pelt-*</code> | 未声明；按配方类型判定 | 允许变体：['small', 'medium'] |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 长弓<br><code>game:bow-long</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -3116,7 +3116,7 @@ _FT
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 晾干的长弓弓材<br><code>game:bowstave-long-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 T | 干燥肌腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
+| 投入 T | 干筋腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:hide-pelt-*</code> | 未声明；按配方类型判定 | 允许变体：['small', 'medium'] |
 | 投入 F | 树脂<br><code>game:resin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 长弓<br><code>game:bow-long</code> | 1 | 未声明附加限制 |
@@ -3136,7 +3136,7 @@ _FT
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 晾干的长弓弓材<br><code>game:bowstave-long-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 T | 干燥肌腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
+| 投入 T | 干筋腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:hide-pelt-*</code> | 未声明；按配方类型判定 | 允许变体：['small', 'medium'] |
 | 投入 F | 蜂蜡<br><code>game:beeswax</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 长弓<br><code>game:bow-long</code> | 1 | 未声明附加限制 |
@@ -3156,9 +3156,9 @@ _FT
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 晾干的长弓弓材<br><code>game:bowstave-long-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 T | 干燥肌腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
+| 投入 T | 干筋腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:hide-pelt-fox-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 长弓<br><code>game:bow-long</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -3176,7 +3176,7 @@ _FT
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 晾干的长弓弓材<br><code>game:bowstave-long-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 T | 干燥肌腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
+| 投入 T | 干筋腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:hide-pelt-fox-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 树脂<br><code>game:resin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 长弓<br><code>game:bow-long</code> | 1 | 未声明附加限制 |
@@ -3196,7 +3196,7 @@ _FT
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 晾干的长弓弓材<br><code>game:bowstave-long-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 T | 干燥肌腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
+| 投入 T | 干筋腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:hide-pelt-fox-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 蜂蜡<br><code>game:beeswax</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 长弓<br><code>game:bow-long</code> | 1 | 未声明附加限制 |
@@ -3216,9 +3216,9 @@ _FT
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 晾干的长弓弓材<br><code>game:bowstave-long-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 T | 干燥肌腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
+| 投入 T | 干筋腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:hide-pelt-raccoon-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 长弓<br><code>game:bow-long</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -3236,7 +3236,7 @@ _FT
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 晾干的长弓弓材<br><code>game:bowstave-long-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 T | 干燥肌腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
+| 投入 T | 干筋腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:hide-pelt-raccoon-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 树脂<br><code>game:resin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 长弓<br><code>game:bow-long</code> | 1 | 未声明附加限制 |
@@ -3256,7 +3256,7 @@ _FT
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 晾干的长弓弓材<br><code>game:bowstave-long-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 T | 干燥肌腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
+| 投入 T | 干筋腱<br><code>sinew-dry</code> | 6 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:hide-pelt-raccoon-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 蜂蜡<br><code>game:beeswax</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 长弓<br><code>game:bow-long</code> | 1 | 未声明附加限制 |
@@ -3276,7 +3276,7 @@ _FT
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 晾干的反曲弓弓材<br><code>game:bowstave-recurve-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 T | 干燥肌腱<br><code>sinew-dry</code> | 8 | 未声明附加限制 |
+| 投入 T | 干筋腱<br><code>sinew-dry</code> | 8 | 未声明附加限制 |
 | 投入 L | 皮革<br><code>game:leather-normal-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 骨头<br><code>game:bone</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生野味<br><code>game:bushmeat-raw</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -3945,11 +3945,11 @@ RMR
 
 </details>
 
-<details><summary>骨质箭头 · bone-arrowhead</summary>
+<details><summary>骨箭头 · bone-arrowhead</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 产物 | 骨质箭头<br><code>toolhead-arrow-bone</code> | 10 | 未声明附加限制 |
+| 产物 | 骨箭头<br><code>toolhead-arrow-bone</code> | 10 | 未声明附加限制 |
 
 **操作顺序：** 准备上表投入，核对所属加工设备及条件，再检查产物。此文件未提供通用工作台摆放图；锻造、陶塑或特殊加工的形状见原始定义。
 
@@ -3989,11 +3989,11 @@ RMR
 
 </details>
 
-<details><summary>骨质镐头 · bone-pick</summary>
+<details><summary>骨镐头 · bone-pick</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 产物 | 骨质镐头<br><code>toolhead-pick-bone</code> | 1 | 未声明附加限制 |
+| 产物 | 骨镐头<br><code>toolhead-pick-bone</code> | 1 | 未声明附加限制 |
 
 **操作顺序：** 准备上表投入，核对所属加工设备及条件，再检查产物。此文件未提供通用工作台摆放图；锻造、陶塑或特殊加工的形状见原始定义。
 
@@ -4077,15 +4077,15 @@ RMR
 
 </details>
 
-<details><summary>生血肠、生黑布丁 · bloodmeatnuggetsausages</summary>
+<details><summary>生血肠、生英式血肠 · bloodmeatnuggetsausages</summary>
 
 **方案 1**
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 inputs 1 | 干净内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
-| 投入 2 inputs 1 | 血液<br><code>butchering:bloodportion</code> | 20 | 未声明附加限制 |
-| 投入 3 inputs 1 | 生野味肉块<br><code>expandedfoods:meatnugget-bushmeat-raw</code> | 4 | 未声明附加限制 |
+| 投入 1 inputs 1 | 洗净的内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
+| 投入 2 inputs 1 | 血<br><code>butchering:bloodportion</code> | 20 | 未声明附加限制 |
+| 投入 3 inputs 1 | 生野味块<br><code>expandedfoods:meatnugget-bushmeat-raw</code> | 4 | 未声明附加限制 |
 | 产物 | 生血肠<br><code>butchering:sausage-bloodsausage-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False。
@@ -4096,8 +4096,8 @@ RMR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 inputs 1 | 干净内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
-| 投入 2 inputs 1 | 血液<br><code>butchering:bloodportion</code> | 20 | 未声明附加限制 |
+| 投入 1 inputs 1 | 洗净的内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
+| 投入 2 inputs 1 | 血<br><code>butchering:bloodportion</code> | 20 | 未声明附加限制 |
 | 投入 3 inputs 1 | 生红肉块<br><code>expandedfoods:meatnugget-redmeat-raw</code> | 2 | 未声明附加限制 |
 | 产物 | 生血肠<br><code>butchering:sausage-bloodsausage-raw</code> | 1 | 未声明附加限制 |
 
@@ -4109,10 +4109,10 @@ RMR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 inputs 1 | 干净内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
-| 投入 2 inputs 1 | 血液<br><code>butchering:bloodportion</code> | 80 | 未声明附加限制 |
-| 投入 3 inputs 1 | 熬制的脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
-| 产物 | 生黑布丁<br><code>butchering:sausage-blackpudding-raw</code> | 1 | 未声明附加限制 |
+| 投入 1 inputs 1 | 洗净的内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
+| 投入 2 inputs 1 | 血<br><code>butchering:bloodportion</code> | 80 | 未声明附加限制 |
+| 投入 3 inputs 1 | 炼制脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
+| 产物 | 生英式血肠<br><code>butchering:sausage-blackpudding-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False。
 
@@ -4241,13 +4241,13 @@ RMR
 
 </details>
 
-<details><summary>干净内脏 · cleaningoffal</summary>
+<details><summary>洗净的内脏 · cleaningoffal</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 inputs 1 | 血淋内脏<br><code>butchering:offal-bloody</code> | 1 | 未声明附加限制 |
+| 投入 1 inputs 1 | 带血的内脏<br><code>butchering:offal-bloody</code> | 1 | 未声明附加限制 |
 | 投入 2 inputs 1 | 水<br><code>game:waterportion</code> | 20 | 未声明附加限制 |
-| 产物 | 干净内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
+| 产物 | 洗净的内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False。
 
@@ -4299,10 +4299,10 @@ RMR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 inputs 1 | 熬制的脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 1 inputs 1 | 炼制脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 1 inputs 2 | 猪油<br><code>expandedfoods:lard</code> | 10 | 未声明附加限制 |
 | 投入 2 inputs 1 | 生鱼肉块<br><code>expandedfoods:fishnugget-raw</code> | 1 | 未声明附加限制 |
-| 投入 3 inputs 1 | 干净内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
+| 投入 3 inputs 1 | 洗净的内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
 | 产物 | 生鱼肉香肠<br><code>expandedfoods:sausagefish-normal-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False。
@@ -4313,11 +4313,11 @@ RMR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 inputs 1 | 熬制的脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 1 inputs 1 | 炼制脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 1 inputs 2 | 猪油<br><code>expandedfoods:lard</code> | 10 | 未声明附加限制 |
 | 投入 2 inputs 1 | 生鱼肉块<br><code>expandedfoods:fishnugget-raw</code> | 1 | 未声明附加限制 |
 | 投入 3 inputs 1 | 盐<br><code>game:salt</code> | 1 | 未声明附加限制 |
-| 投入 4 inputs 1 | 干净内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
+| 投入 4 inputs 1 | 洗净的内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
 | 产物 | 腌制中的鱼肉香肠<br><code>expandedfoods:sausagefish-normal-curing</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False。
@@ -4328,12 +4328,12 @@ RMR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 inputs 1 | 熬制的脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 1 inputs 1 | 炼制脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 1 inputs 2 | 猪油<br><code>expandedfoods:lard</code> | 10 | 未声明附加限制 |
 | 投入 2 inputs 1 | 生鱼肉块<br><code>expandedfoods:fishnugget-raw</code> | 1 | 未声明附加限制 |
 | 投入 3 inputs 1 | 一份切达奶酪<br><code>game:cheese-cheddar-1slice</code> | 1 | 未声明附加限制 |
 | 投入 3 inputs 2 | 一份蓝纹奶酪<br><code>game:cheese-blue-1slice</code> | 1 | 未声明附加限制 |
-| 投入 4 inputs 1 | 干净内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
+| 投入 4 inputs 1 | 洗净的内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
 | 产物 | 生奶酪鱼肉香肠<br><code>expandedfoods:sausagefish-cheese-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False。
@@ -4344,13 +4344,13 @@ RMR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 inputs 1 | 熬制的脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 1 inputs 1 | 炼制脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 1 inputs 2 | 猪油<br><code>expandedfoods:lard</code> | 10 | 未声明附加限制 |
 | 投入 2 inputs 1 | 生鱼肉块<br><code>expandedfoods:fishnugget-raw</code> | 1 | 未声明附加限制 |
 | 投入 3 inputs 1 | 一份切达奶酪<br><code>game:cheese-cheddar-1slice</code> | 1 | 未声明附加限制 |
 | 投入 3 inputs 2 | 一份蓝纹奶酪<br><code>game:cheese-blue-1slice</code> | 1 | 未声明附加限制 |
 | 投入 4 inputs 1 | 盐<br><code>game:salt</code> | 1 | 未声明附加限制 |
-| 投入 5 inputs 1 | 干净内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
+| 投入 5 inputs 1 | 洗净的内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
 | 产物 | 腌制中的奶酪鱼肉香肠<br><code>expandedfoods:sausagefish-cheese-curing</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False。
@@ -4589,10 +4589,10 @@ RMR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 inputs 1 | 熬制的脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 1 inputs 1 | 炼制脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 1 inputs 2 | 猪油<br><code>expandedfoods:lard</code> | 10 | 未声明附加限制 |
 | 投入 2 inputs 1 | 变体材料（按代码匹配）<br><code>expandedfoods:meatnugget-*-raw</code> | 1 | 未声明附加限制 |
-| 投入 3 inputs 1 | 干净内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
+| 投入 3 inputs 1 | 洗净的内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>expandedfoods:sausage-{meat}-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False。
@@ -4603,11 +4603,11 @@ RMR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 inputs 1 | 熬制的脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 1 inputs 1 | 炼制脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 1 inputs 2 | 猪油<br><code>expandedfoods:lard</code> | 10 | 未声明附加限制 |
 | 投入 2 inputs 1 | 变体材料（按代码匹配）<br><code>expandedfoods:meatnugget-*-raw</code> | 1 | 未声明附加限制 |
 | 投入 3 inputs 1 | 盐<br><code>game:salt</code> | 1 | 未声明附加限制 |
-| 投入 4 inputs 1 | 干净内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
+| 投入 4 inputs 1 | 洗净的内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>expandedfoods:sausage-{meat}-curing</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False。
@@ -4618,12 +4618,12 @@ RMR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 inputs 1 | 熬制的脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 1 inputs 1 | 炼制脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 1 inputs 2 | 猪油<br><code>expandedfoods:lard</code> | 10 | 未声明附加限制 |
 | 投入 2 inputs 1 | 变体材料（按代码匹配）<br><code>expandedfoods:meatnugget-*-raw</code> | 1 | 未声明附加限制 |
 | 投入 3 inputs 1 | 一份切达奶酪<br><code>game:cheese-cheddar-1slice</code> | 1 | 未声明附加限制 |
 | 投入 3 inputs 2 | 一份蓝纹奶酪<br><code>game:cheese-blue-1slice</code> | 1 | 未声明附加限制 |
-| 投入 4 inputs 1 | 干净内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
+| 投入 4 inputs 1 | 洗净的内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>expandedfoods:sausage-{meat}cheese-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False。
@@ -4634,13 +4634,13 @@ RMR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 inputs 1 | 熬制的脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 1 inputs 1 | 炼制脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 1 inputs 2 | 猪油<br><code>expandedfoods:lard</code> | 10 | 未声明附加限制 |
 | 投入 2 inputs 1 | 变体材料（按代码匹配）<br><code>expandedfoods:meatnugget-*-raw</code> | 1 | 未声明附加限制 |
 | 投入 3 inputs 1 | 一份切达奶酪<br><code>game:cheese-cheddar-1slice</code> | 1 | 未声明附加限制 |
 | 投入 3 inputs 2 | 一份蓝纹奶酪<br><code>game:cheese-blue-1slice</code> | 1 | 未声明附加限制 |
 | 投入 4 inputs 1 | 盐<br><code>game:salt</code> | 1 | 未声明附加限制 |
-| 投入 5 inputs 1 | 干净内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
+| 投入 5 inputs 1 | 洗净的内脏<br><code>butchering:offal-clean</code> | 1 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>expandedfoods:sausage-{meat}cheese-curing</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False。

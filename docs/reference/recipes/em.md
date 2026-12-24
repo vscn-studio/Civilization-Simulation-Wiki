@@ -132,15 +132,15 @@ P
 
 </details>
 
-<details><summary>媒染羊毛布、媒染羊毛线 · mordant_wool</summary>
+<details><summary>名称未汉化（见物品代码） · mordant_wool</summary>
 
 **方案 1**
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 硫酸铜<br><code>game:sulfate-full-copper</code> | 1 升 | 未声明附加限制 |
-| 投入 2 | 素色羊毛布<br><code>wool:cloth-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 媒染羊毛布<br><code>wool:cloth-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：8。
 
@@ -151,8 +151,8 @@ P
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 硫酸亚铁<br><code>game:sulfate-full-iron</code> | 1 升 | 未声明附加限制 |
-| 投入 2 | 素色羊毛布<br><code>wool:cloth-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 媒染羊毛布<br><code>wool:cloth-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：8。
 
@@ -163,8 +163,8 @@ P
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 硫酸锌<br><code>game:sulfate-full-zinc</code> | 1 升 | 未声明附加限制 |
-| 投入 2 | 素色羊毛布<br><code>wool:cloth-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 媒染羊毛布<br><code>wool:cloth-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：8。
 
@@ -175,8 +175,8 @@ P
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 洗涤碱<br><code>em:washingsodaportion</code> | 1 升 | 未声明附加限制 |
-| 投入 2 | 素色羊毛布<br><code>wool:cloth-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 媒染羊毛布<br><code>wool:cloth-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：8。
 
@@ -187,8 +187,8 @@ P
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 硫酸铜<br><code>game:sulfate-full-copper</code> | 0.25 升 | 未声明附加限制 |
-| 投入 2 | 羊毛线<br><code>wool:twine-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 媒染羊毛线<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：6。
 
@@ -199,8 +199,8 @@ P
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 硫酸亚铁<br><code>game:sulfate-full-iron</code> | 0.25 升 | 未声明附加限制 |
-| 投入 2 | 羊毛线<br><code>wool:twine-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 媒染羊毛线<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：6。
 
@@ -211,8 +211,8 @@ P
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 硫酸锌<br><code>game:sulfate-full-zinc</code> | 0.25 升 | 未声明附加限制 |
-| 投入 2 | 羊毛线<br><code>wool:twine-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 媒染羊毛线<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：6。
 
@@ -223,8 +223,8 @@ P
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 洗涤碱<br><code>em:washingsodaportion</code> | 0.25 升 | 未声明附加限制 |
-| 投入 2 | 羊毛线<br><code>wool:twine-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 媒染羊毛线<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：8。
 

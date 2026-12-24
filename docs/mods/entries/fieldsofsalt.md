@@ -6,6 +6,8 @@
 | 模组名称 | Fields of Salt |
 | 模组 ID | <code>fieldsofsalt</code> |
 | 模组版本 | 1.3.0 |
+| 声明运行端 | 未单独声明 |
+| 声明依赖 | 游戏本体 1.22.0 |
 | 玩法分类 | 农业、饮食与卫生 |
 
 ## 使用教程 {#guide}
@@ -29,7 +31,7 @@
 
 ## 聊天指令 {#commands}
 
-此版本未注册独立聊天指令。
+本站暂未收录独立指令。可在游戏内输入 `/help` 或 `.help` 核对。
 
 [配方与游戏内手册](/reference/recipes/fieldsofsalt)
 

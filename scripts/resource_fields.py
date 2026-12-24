@@ -12,6 +12,8 @@ def resource_fields(mod, filename, data, strict=True):
     group = filename.split('/')[0]
     if filename == 'configlib-patches.json':
         return {}
+    if mod == 'gunsofhistory' and filename == 'woods.json' and isinstance(data, dict):
+        return {'木材代码': '按木材代码映射枪械系统使用的对应参数倍率。'}
     if group == 'transformations' and data == {}:
         return {'{}': '当前文件没有为特定物品覆盖摆放方式。需要调整时，可参照同组非空文件，以物品代码指定位置、旋转与缩放。'}
     rows = {}
@@ -19,7 +21,55 @@ def resource_fields(mod, filename, data, strict=True):
     def visit(value, path, field):
         key = path or '[]'
         special = NOTES.get(mod, {})
-        note = special.get(filename+'/'+path) or special.get(field) or NOTES['common'].get(field)
+        note = special.get(filename+'/'+path)
+        if not note:
+            note = special.get(filename+'/*')
+        if not note and path:
+            section = path.split('.', 1)[0].split('[', 1)[0]
+            prefix = 'default.json' if mod == 'sheydermod' else filename
+            note = special.get(prefix+'/'+section)
+            # The section contains named effects or visual settings. Keep the
+            # section description once and show the shipped values on its leaves.
+            if (note and path != section and '[]' not in path and
+                    mod in ('herbalinfusions', 'herbalmedicinals', 'herbalsmokeables', 'sheydermod')):
+                if isinstance(value, dict) and value:
+                    note = None
+                elif not isinstance(value, list) or all(not isinstance(v, (list,dict)) for v in value):
+                    note = '包内值为 '+json.dumps(value, ensure_ascii=False)+'。'
+        note = note or special.get(field) or NOTES['common'].get(field)
+        if not note and mod == 'vsimgui' and filename == 'defaultstyle.json':
+            if field.startswith('Padding'):
+                note = '界面区域内边距的像素值。'
+            elif field.startswith('Spacing'):
+                note = '界面元素之间的间距像素值。'
+            elif field.startswith('Border'):
+                note = '界面控件边框宽度。'
+            elif field.startswith('Rounding'):
+                note = '界面控件圆角半径。'
+            elif field.startswith('Size'):
+                note = '界面控件的尺寸参数。'
+            elif field.startswith('Align'):
+                note = '界面文本的对齐位置。'
+            elif field.startswith('Color'):
+                note = '界面调色板中对应控件状态的颜色值。'
+            elif field.startswith('Font'):
+                note = '界面使用的字体名称或字号。'
+            elif field.startswith('AntiAliased'):
+                note = '界面绘制抗锯齿设置。'
+            elif field.startswith('Hover'):
+                note = '鼠标悬停和提示显示时序设置。'
+            elif field in ('Alpha', 'DisabledAlpha'):
+                note = '界面整体或禁用控件的不透明度。'
+            elif field in ('CurveTessellationTol', 'CircleTessellationMaxError'):
+                note = '曲线或圆形绘制的细分误差参数。'
+            elif field == 'LogSliderDeadzone':
+                note = '对数滑块起始区间参数。'
+            elif field == 'MouseCursorScale':
+                note = '鼠标光标缩放比例。'
+            elif field == 'TabMinWidthForCloseButton':
+                note = '显示页签关闭按钮所需的最小宽度。'
+            elif field in ('WindowMenuButtonPosition', 'ColorButtonPosition'):
+                note = '对应界面按钮在控件中的位置。'
         if mod in ('grasstoropes','toolsmith','toolsmithweapons') and not note:
             note = HELP['ToolsmithPartsStats.json'].get(field)
         if path and field != 'DataSource' and (field.lower() in ('sources','source','bedsources','sourceurl','evidence','dependencies','archiveurl') or field.lower().endswith(('source','sha256'))):
@@ -30,8 +80,6 @@ def resource_fields(mod, filename, data, strict=True):
         if field in ('IntegrationDomains','Acceptance','SeraphHandling','CapabilityOwner') and mod == 'vsslssmod':
             return
         if field in ('GroupingCodes','attachmentBoxes','attributes','uvsHigh','uvsLow','textureMapping') and note:
-            return
-        if mod == 'roughseas' and field in ('densities','alike','unslowingArmourKg','containerKg','remaps','joulesPerDamage','variation','bedsources'):
             return
         if isinstance(value, list):
             if not path and not any(isinstance(x,dict) for x in value):
@@ -55,20 +103,14 @@ def resource_fields(mod, filename, data, strict=True):
                 continue
             if ((mod in ('foodshelves','purposefulstorage') and group=='transformations' and (not path or ':' in k))
                 or (mod=='carryon' and field in ('transformGroups','itemPoseGroups'))
-                or (mod=='roughseas' and ((filename=='vessels/materials.json' and not path) or field in ('tools','stages','loops','models','joulesPerDamage','variation')))
                 or (mod=='vsslssmod' and field=='Dependencies')):
                 part='*'
             full = path+'.'+part if path else part
-            if mod=='roughseas' and filename in ('vessels/canoebarks.json','vessels/notwood.json','remaps.json') and not path:
-                rows['*'] = special[filename+'/*']
-                continue
             if mod in ('foodshelves','purposefulstorage') and group=='transformations' and ':' in field and not isinstance(item,dict):
                 continue
             if mod=='carryon' and field=='itemPoseGroups':
                 rows[full] = '键为匹配的物品代码，值为该物品采用的持握姿态组名。'
                 continue
-            if mod=='roughseas' and filename=='vessels/woodrecipes.json' and field=='ingredients':
-                full=path+'.*'
             visit(item,full,part)
 
     visit(data,'','')

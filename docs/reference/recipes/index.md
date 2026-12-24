@@ -16,8 +16,8 @@
 | [灯具](/reference/recipes/candela) | 8 | 2 |
 | [马车与商队](/reference/recipes/cartwrightscaravan) | 21 | 0 |
 | [司南与罗盘](/reference/recipes/chinesecompass) | 7 | 1 |
+| [中国农耕](/reference/recipes/chinesefarming) | 10 | 1 |
 | [雕刻工具](/reference/recipes/chiseltools) | 56 | 1 |
-| [铸币](/reference/recipes/coinage) | 10 | 1 |
 | [舒适床铺](/reference/recipes/comfybeds) | 9 | 0 |
 | [家庭工坊](/reference/recipes/cottageindustry) | 32 | 13 |
 | [季节温度](/reference/recipes/dynamicseasonaltemperature) | 1 | 0 |
@@ -26,14 +26,22 @@
 | [扩展材料](/reference/recipes/em) | 72 | 0 |
 | [农业改造](/reference/recipes/farmingrevamped) | 1 | 1 |
 | [盐田](/reference/recipes/fieldsofsalt) | 5 | 1 |
+| [鸟群与迁徙](/reference/recipes/flocks) | 0 | 1 |
+| [花坛](/reference/recipes/flowerbeds) | 13 | 0 |
 | [食物架](/reference/recipes/foodshelves) | 32 | 1 |
 | [野外食物辨识](/reference/recipes/foragersgamble) | 2 | 0 |
 | [上釉陶罐](/reference/recipes/glazedpots) | 11 | 0 |
 | [草绳工艺](/reference/recipes/grasstoropes) | 14 | 0 |
-| [双马耕犁](/reference/recipes/horseplow) | 2 | 1 |
+| [历史火器](/reference/recipes/gunsofhistory) | 57 | 5 |
+| [草药浸饮](/reference/recipes/herbalinfusions) | 37 | 8 |
+| [草药药剂](/reference/recipes/herbalmedicinals) | 4 | 1 |
+| [草药熏香](/reference/recipes/herbalsmokeables) | 2 | 1 |
+| [冰块利用](/reference/recipes/icecycle) | 7 | 0 |
 | [纺纱与纤维工艺](/reference/recipes/spinningwheel) | 10 | 4 |
 | [皮革加工](/reference/recipes/hideracks) | 5 | 1 |
 | [沉浸地图](/reference/recipes/immersivemaps) | 6 | 1 |
+| [生石灰煅烧](/reference/recipes/immersivequicklimefork) | 1 | 2 |
+| [木工与树皮](/reference/recipes/immersivewoodworking) | 36 | 0 |
 | [休耕与复耕](/reference/recipes/invfarming) | 0 | 1 |
 | [旅行与移动](/reference/recipes/jaunt) | 1 | 0 |
 | [家具](/reference/recipes/kevinsfurniture) | 21 | 0 |
@@ -41,15 +49,14 @@
 | [长期储存食品](/reference/recipes/longtermfood) | 47 | 0 |
 | [机械锁](/reference/recipes/vsmechanicallocks) | 8 | 0 |
 | [天然肥料](/reference/recipes/naturalfertilizer) | 4 | 0 |
+| [闸门与吊桥](/reference/recipes/portcullis) | 93 | 3 |
+| [制陶轮](/reference/recipes/potterwheelfork) | 1 | 1 |
 | [原始生存](/reference/recipes/primitivesurvival) | 55 | 1 |
 | [专用储存](/reference/recipes/purposefulstorage) | 26 | 0 |
 | [真实烟雾](/reference/recipes/realsmoke) | 0 | 1 |
 | [制作系统](/reference/recipes/rkncrafting) | 0 | 1 |
-| [海浪](/reference/recipes/roughseas) | 6 | 6 |
 | [乡野烹饪](/reference/recipes/rusticcookery) | 4 | 0 |
-| [脚手架](/reference/recipes/scaffolding) | 1 | 0 |
-| [生存模拟](/reference/recipes/vsslssmod) | 16 | 22 |
-| [文明兼容补丁](/reference/recipes/vsscpmod) | 1 | 0 |
+| [脚手架](/reference/recipes/scaffolding) | 2 | 0 |
 | [技能成长](/reference/recipes/seraphleveling) | 0 | 1 |
 | [造船](/reference/recipes/shipwright) | 15 | 1 |
 | [锻造改进](/reference/recipes/smithingplusplus) | 9 | 1 |
@@ -57,17 +64,21 @@
 | [望远镜](/reference/recipes/spyglassfork) | 3 | 0 |
 | [石砌烤炉](/reference/recipes/stonebakeoven) | 3 | 1 |
 | [采石工艺](/reference/recipes/stonequarryrepckfipil) | 10 | 3 |
-| [生存补充](/reference/recipes/survivalcomplements) | 25 | 0 |
+| [石镐](/reference/recipes/stonepickaxe) | 2 | 0 |
+| [生存建材补充](/reference/recipes/survivalcomplements) | 26 | 0 |
 | [酒杯与高脚杯](/reference/recipes/tankardsandgoblets) | 8 | 0 |
 | [工具锻造](/reference/recipes/toolsmith) | 17 | 7 |
+| [麻醉箭](/reference/recipes/tranqarrows) | 1 | 0 |
 | [灰烬材料](/reference/recipes/ashes) | 7 | 0 |
 | [经济系统](/reference/recipes/vinconomy) | 21 | 0 |
 | [绘画画布](/reference/recipes/vintagecanvas) | 22 | 5 |
 | [乐器扩展](/reference/recipes/vsinstrumentsreduxexpansionc) | 39 | 0 |
-| [束缚交互](/reference/recipes/vsrestraints) | 4 | 0 |
 | [屋顶建造](/reference/recipes/vsroofing) | 0 | 2 |
 | [乐器](/reference/recipes/vsinstrumentsredux) | 15 | 0 |
+| [文明兼容补丁](/reference/recipes/vsscpmod) | 1 | 0 |
+| [生存模拟](/reference/recipes/vsslssmod) | 16 | 22 |
 | [野生种植](/reference/recipes/wildfarmingfork) | 12 | 1 |
+| [滑索与绳桥](/reference/recipes/ziplines) | 1 | 1 |
 
 ## 安装包中未能读取的条目
 

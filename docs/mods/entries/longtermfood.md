@@ -6,6 +6,8 @@
 | 模组名称 | Long-term food |
 | 模组 ID | <code>longtermfood</code> |
 | 模组版本 | 0.7.3 |
+| 声明运行端 | 通用 |
+| 声明依赖 | 未列出 |
 | 玩法分类 | 农业、饮食与卫生 |
 
 ## 使用教程 {#guide}
@@ -39,7 +41,7 @@
 
 ## 聊天指令 {#commands}
 
-此版本未注册独立聊天指令。
+本站暂未收录独立指令。可在游戏内输入 `/help` 或 `.help` 核对。
 
 [配方与游戏内手册](/reference/recipes/longtermfood)
 

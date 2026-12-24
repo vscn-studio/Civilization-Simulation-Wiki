@@ -5,44 +5,48 @@
 
 配方显示安装包原始条件，`*` 和 `{变量}` 需要代入允许的变体；未声明 enabled 不等于最终启用。数量未声明时以游戏配方类型的默认规则为准。
 
-## 手册 1：食品架指南
+## 手册 1：食物架指南
 
 
-食品架：玩家指南
+食物架使用指南
 
-介绍
+简介
 
-此模组添加了多种存储选项，例如用于展示的架子、用于装饰的篮子以及其他专用容器。某些方块还提供机械效果，例如对保鲜度、熟化或干燥速度的增益。
+模组提供了展示架、装饰篮和多种专用容器。部分方块还有额外效果，能延长保鲜时间，或加快熟成和干燥。
 
 注意
 
-此模组在设计时考虑了 [https://mods.vintagestory.at/expandedfoods] 扩展食品。只有安装了扩展食品模组，某些方块（例如桶架）才能熟化液体。如果没有安装，它们仍会提供与保鲜度相关的增益，但不会发生熟化过程。
+部分方块（如木桶架）只有在安装了 [https://mods.vintagestory.at/expandedfoods] 扩展食品后才能让液体熟成。未安装时，保鲜效果仍然有效，但液体不会熟成。
 
-方块增益
+方块效果
 
-某些方块会提供对腐烂速度、熟化速度或干燥速度的增益。如果方块具有此类增益，将直接显示在鼠标悬停时的方块提示信息中。这些提示信息也可能显示有用的生活便利功能——例如， [handbook://block-foodshelves:seedbins-normal-east] 种子箱会显示其所含种子所需的养分类型。
+将准星对准方块，即可在提示中查看它对腐烂速度、熟成速度或干燥速度的影响。有些提示还会显示实用信息，例如 [handbook://block-foodshelves:seedbins-normal-east] 种子箱会列出箱内种子生长所需的养分类型。
 
-冰块冷却机制
+加冰保鲜
 
-诸如 [handbook://block-foodshelves:coolingcabinet-normal-east] 冷藏柜和 [handbook://block-foodshelves:meatfreezer-normal-east] 肉类冷冻柜等方块，在其门关闭时提供微小的基础保鲜增益。让门敞开则会抵消此效果，因此请始终保持门关闭！
+[handbook://block-foodshelves:coolingcabinet-normal-east] 冷藏柜和 [handbook://block-foodshelves:meatfreezer-normal-east] 肉类冷冻柜等容器只要关好柜门就能稍微延长保鲜时间。开着门就没有这个效果。
 
-这些方块可以通过 [handbook://item-foodshelves:cutice] 冰砖进一步增强。冰块被放置在专用的抽屉中，会随时间融化，并且必须定期更换。此增益仅在主隔层和冰块抽屉都关闭时才生效，所以请务必检查好这些门！
+把 [handbook://item-foodshelves:cutice] 冰砖放进专用抽屉可以进一步延长保鲜时间。冰砖会逐渐融化，需要定期更换。只有柜门和冰砖抽屉都关好，加冰的额外效果才会生效。
 
-用于装饰和保存的篮子
+储冰箱
 
-篮子主要用于装饰，并非为批量存储而设计。但是，当放置在 [handbook://block-foodshelves:coolingcabinet-normal-east] 冷藏柜内时，它们会继承冷藏柜的保鲜增益（无论是否使用了冰块），这使其成为一种既能保鲜又能增添时尚感的食品储存方式。
+[handbook://block-foodshelves:icekeeper-normal-east] 储冰箱专门存放 [handbook://item-foodshelves:cutice] 冰砖，最多可放16 组。冰砖在箱内不会融化，可以提前备好，随时给冷藏设备补冰。
 
-更多信息
+篮子的装饰与保鲜用途
 
-并非所有容器都能接受所有物品。每个方块都有专门的手册条目，列出了有效的物品类型，并在相关时注明这些物品来自哪个模组。
+篮子主要用于装饰，容量有限。放进 [handbook://block-foodshelves:coolingcabinet-normal-east] 冷藏柜后，无论柜中是否加冰，篮里的食物都能享受与柜内其他食物相同的保鲜效果。
+
+可存放的物品
+
+每种容器都有自己的收纳范围。查看对应方块的手册条目，即可了解能放哪些物品，部分物品还会注明来自哪个模组。
 
 交互操作
 
-大多数交互操作都会通过世界交互提示（游戏内浮动的提示）显示。例如：向篮子添加物品、关闭柜门或用冰块填充抽屉。
+往篮里放物品、关柜门、给抽屉加冰等操作，通常都有游戏内的悬浮交互提示。
 
-某些交互操作不会显示，特别是当篮子位于柜子内部时。你仍然可以直接将物品放入篮子（右键单击正确的物品，或按住 CTRL 键以插入多个物品）。空手时，按住 CTRL 键可以一次取出一个物品。
+有些操作没有提示，尤其是篮子放在柜中时。手持合适的物品右键点击篮子即可放入，按住 CTRL 可一次放入多个。空手按住 CTRL 操作则每次取出一个。
 
-尽情享受你装饰精美且功能齐全的厨房吧！
+祝你打造出既漂亮又实用的厨房！
 
 ## 配方清单
 
@@ -2259,7 +2263,7 @@ HZN
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 I | 蓝冰<br><code>game:glacierice</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 I | 冰川冰（不融化）<br><code>game:glacierice</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 冰砖<br><code>cutice</code> | 8 | 未声明附加限制 |
 
@@ -2291,7 +2295,7 @@ IS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 I | 致密蓝冰<br><code>game:packedglacierice</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 I | 浮冰（不融化）<br><code>game:packedglacierice</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 冰砖<br><code>cutice</code> | 8 | 未声明附加限制 |
 
@@ -2463,7 +2467,7 @@ IS
 
 </details>
 
-<details><summary>食物展示盒、顶级食品展示盒 · fooddisplayblock</summary>
+<details><summary>食物展示盒、食物展示盒（上层） · fooddisplayblock</summary>
 
 **方案 1**
 
@@ -2510,7 +2514,7 @@ PPP
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-{wood}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 G | 变体材料（按代码匹配）<br><code>game:glass-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 顶级食品展示盒<br><code>fooddisplayblock-top</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 食物展示盒（上层）<br><code>fooddisplayblock-top</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -2529,7 +2533,7 @@ P_P
 | 投入 P | 变体材料（按代码匹配）<br><code>*:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 G | 变体材料（按代码匹配）<br><code>*:glass-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 顶级食品展示盒<br><code>fooddisplayblock-top</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 食物展示盒（上层）<br><code>fooddisplayblock-top</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 

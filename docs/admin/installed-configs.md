@@ -50,11 +50,54 @@
 | <code>/ModPolicy/Mode</code> | string | <code>"Whitelist"</code> | Whitelist 为白名单，Blacklist 为黑名单。 |
 | <code>/ModPolicy/IncludeServerMods</code> | boolean | <code>true</code> | 自动将服务器安装的模组加入校验规则。 |
 | <code>/ModPolicy/ReportTimeoutSeconds</code> | number | <code>30</code> | 等待客户端提交模组报告的时间，范围 5–300 秒。 |
-| <code>/ModPolicy/Mods</code> | array | <code>[]</code> | JSON 数组，每项填写 ModId 与 Version。Version 可填 * 表示任意版本。 |
+| <code>/ModPolicy/Mods/0/ModId</code> | string | <code>"hudclockpatch"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/0/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/1/ModId</code> | string | <code>"darkui2"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/1/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/2/ModId</code> | string | <code>"optitime"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/2/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/3/ModId</code> | string | <code>"ghostchunks"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/3/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/4/ModId</code> | string | <code>"vscnlangpack"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/4/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/5/ModId</code> | string | <code>"vscnlangpackupdater"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/5/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/6/ModId</code> | string | <code>"betterchinese"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/6/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/7/ModId</code> | string | <code>"visibleoresandminerals"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/7/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/8/ModId</code> | string | <code>"hudclockpatch"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/8/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/9/ModId</code> | string | <code>"extrainfo"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/9/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/10/ModId</code> | string | <code>"unbindkey"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/10/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/11/ModId</code> | string | <code>"buildwright"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/11/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/12/ModId</code> | string | <code>"vsimgui"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/12/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/13/ModId</code> | string | <code>"imblocker"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/13/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/14/ModId</code> | string | <code>"displayfps"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/14/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/15/ModId</code> | string | <code>"immersivefoliage"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/15/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/16/ModId</code> | string | <code>"gridforbeams"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/16/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/17/ModId</code> | string | <code>"drtagx"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/17/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/18/ModId</code> | string | <code>"vssmaa"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/18/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/19/ModId</code> | string | <code>"betterchinese"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/19/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/20/ModId</code> | string | <code>"sheydermod"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/20/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
+| <code>/ModPolicy/Mods/21/ModId</code> | string | <code>"opineuponpine"</code> | 规则匹配的模组 ID。 |
+| <code>/ModPolicy/Mods/21/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
 | <code>/Respawn/Enabled</code> | boolean | <code>true</code> | 启用生命数、转世与回归的重生规则。 |
 | <code>/Respawn/ProtectionSeconds</code> | number | <code>10</code> | 玩家重生后的保护时长，0 表示无保护。 |
-| <code>/Respawn/InitialLives</code> | number | <code>-1</code> | 新玩家的初始生命次数。-1 表示无限。 |
-| <code>/Respawn/NewbornMinimumLivingMembers</code> | number | <code>5</code> | 允许接收转生玩家的部落最低存活成员人数。 |
+| <code>/Respawn/InitialLives</code> | number | <code>3</code> | 新玩家的初始生命次数。-1 表示无限。 |
+| <code>/Respawn/NewbornMinimumLivingMembers</code> | number | <code>4</code> | 允许接收转生玩家的部落最低存活成员人数。 |
 | <code>/Respawn/ReincarnationChance</code> | number | <code>1</code> | 符合条件时转生成功的概率，0–1。 |
 | <code>/Respawn/HomecomingMinimumChance</code> | number | <code>0.5</code> | 达到最低部落人数时的回归概率，0–1。 |
 | <code>/Respawn/HomecomingChancePerExtraLivingMember</code> | number | <code>0.1</code> | 每超过最低人数一名存活成员增加的概率，0–1。 |
@@ -63,9 +106,9 @@
 | <code>/Sleep/Enabled</code> | boolean | <code>true</code> | 启用睡眠交互限制。 |
 | <code>/Clusters/Enabled</code> | boolean | <code>true</code> | 使用聚落分配出生地点。 |
 | <code>/Clusters/TotalClusters</code> | number | <code>10</code> | 自动生成的出生聚落数量。已有出生聚落保持原位置。 |
-| <code>/Clusters/GlobalRadius</code> | number | <code>10000</code> | 围绕世界出生点搜索出生聚落的最大范围。 |
-| <code>/Clusters/ClusterRadius</code> | number | <code>250</code> | 单个出生聚落的分配范围。 |
-| <code>/Clusters/MinDistanceBetween</code> | number | <code>1000</code> | 新生成出生聚落之间必须保持的最短距离。 |
+| <code>/Clusters/GlobalRadius</code> | number | <code>2000</code> | 围绕世界出生点搜索出生聚落的最大范围。 |
+| <code>/Clusters/ClusterRadius</code> | number | <code>100</code> | 单个出生聚落的分配范围。 |
+| <code>/Clusters/MinDistanceBetween</code> | number | <code>500</code> | 新生成出生聚落之间必须保持的最短距离。 |
 | <code>/Clusters/MaxPlayersPerCluster</code> | number | <code>15</code> | 按顺序分配时单个出生聚落可容纳的玩家数。 |
 | <code>/Clusters/LandValidationRadius</code> | number | <code>150</code> | 选择出生聚落中心时评估周围陆地的范围。 |
 | <code>/Clusters/MinLandRatio</code> | number | <code>0.6</code> | 候选出生聚落中心周围所需的陆地比例，0–1。 |
@@ -73,15 +116,15 @@
 | <code>/Clusters/AvoidExtremeClimate</code> | boolean | <code>true</code> | 仅选取温度在指定上下限之间的出生聚落位置。 |
 | <code>/Clusters/MinTemperature</code> | number | <code>-5</code> | 新出生聚落选址允许的最低温度。 |
 | <code>/Clusters/MaxTemperature</code> | number | <code>35</code> | 新出生聚落选址允许的最高温度。 |
-| <code>/Clusters/AssignmentMode</code> | string | <code>"Sequential"</code> | Sequential 顺序填满。Balanced 优先人数较少出生聚落。Random 随机。 |
+| <code>/Clusters/AssignmentMode</code> | string | <code>"Balanced"</code> | Sequential 顺序填满。Balanced 优先人数较少出生聚落。Random 随机。 |
 | <code>/Clusters/ManualClusters</code> | array | <code>[]</code> | JSON 数组，每项包含整数 X、Y、Z。已有出生聚落坐标不因热重载而重新生成。 |
 | <code>/Territory/BoundaryDisplayEnabled</code> | boolean | <code>true</code> | 允许客户端显示部落领地边界。 |
-| <code>/Territory/ReinforcementPerLivingMember</code> | number | <code>10</code> | 每名存活成员提供的建筑加固强度。 |
-| <code>/Territory/ReinforcementMaximum</code> | number | <code>200</code> | 部落建筑加固可达到的最高强度。 |
-| <code>/Territory/ReinforcementRecoveryPerMemberPerMinute</code> | number | <code>0.2</code> | 每名存活成员每分钟恢复的加固强度。 |
-| <code>/Territory/ReinforcementRecoveryMaximumPerMinute</code> | number | <code>4</code> | 所有成员合计每分钟最多恢复的加固强度。 |
+| <code>/Territory/ReinforcementPerLivingMember</code> | number | <code>1</code> | 每名存活成员提供的建筑加固强度。 |
+| <code>/Territory/ReinforcementMaximum</code> | number | <code>20</code> | 部落建筑加固可达到的最高强度。 |
+| <code>/Territory/ReinforcementRecoveryPerMemberPerMinute</code> | number | <code>0.1</code> | 每名存活成员每分钟恢复的加固强度。 |
+| <code>/Territory/ReinforcementRecoveryMaximumPerMinute</code> | number | <code>0.2</code> | 所有成员合计每分钟最多恢复的加固强度。 |
 | <code>/Territory/ReinforcementRecoveryDelaySeconds</code> | number | <code>600</code> | 建筑最后一次受击后，等待多久开始恢复加固。 |
-| <code>/Territory/CenterCooldownMinutes</code> | number | <code>60</code> | 两次迁移部落中心之间的最短时间。 |
+| <code>/Territory/CenterCooldownMinutes</code> | number | <code>36000</code> | 两次迁移部落中心之间的最短时间。 |
 | <code>/Territory/HealthBonus</code> | number | <code>0</code> | 在自家或获授权领地内增加的最大生命值。 |
 | <code>/BuildingProtection/Enabled</code> | boolean | <code>true</code> | 启用建筑保护及其耐火、损坏结算。 |
 | <code>/BuildingProtection/FireProtectionDamagePerSecond</code> | number | <code>0.2</code> | 建筑燃烧时每秒消耗的部落加固强度。 |
@@ -97,7 +140,7 @@
 | <code>/BuildingProtection/WoodFailureSeconds</code> | number | <code>120</code> | 普通木材建筑燃烧到损坏所需时间。 |
 | <code>/BuildingProtection/TimberIgnitionSeconds</code> | number | <code>90</code> | 大木梁持续受热到起火所需时间。 |
 | <code>/BuildingProtection/TimberFailureSeconds</code> | number | <code>240</code> | 大木梁燃烧到损坏所需时间。 |
-| <code>/Tribes/AllowSoloCreation</code> | boolean | <code>false</code> | 允许玩家独自成立部落，已获单人资格的部落保持该资格。 |
+| <code>/Tribes/AllowSoloCreation</code> | boolean | <code>true</code> | 允许玩家独自成立部落，已获单人资格的部落保持该资格。 |
 | <code>/TribeAuthorization/Enabled</code> | boolean | <code>true</code> | 对建造和部落权益应用部落授权检查。 |
 | <code>/TribeAuthorization/ConstructionEnabled</code> | boolean | <code>true</code> | 允许首领向指定玩家授予领地建造权限。 |
 | <code>/TribeAuthorization/BenefitsEnabled</code> | boolean | <code>true</code> | 允许首领向指定玩家授予领地增益。 |
@@ -136,8 +179,7 @@
 | <code>/TribeAuthorization/OutsiderBlockQuota</code> | number | <code>64</code> | 每名未获授权访客可在同一领地保留的建筑上限。 |
 | <code>/TribeAuthorization/ProtectCriticalAreas</code> | boolean | <code>false</code> | 禁止未获授权的玩家在部落中心附近放置建筑。 |
 | <code>/TribeAuthorization/CriticalAreaRadius</code> | number | <code>5</code> | 部落中心附近禁止访客建造的半径。 |
-| <code>/Roster/HeaderSvg</code> | string | <code>已隐藏地址或路径</code> | Tab 成员 HUD 顶部的 SVG 图案，最多 65536 字符。必须是有效且无外部实体的 SVG。 |
-| <code>/PaperMaps/MaxSheets</code> | number | <code>49</code> | 一张纸质地图允许使用的纸张数量，范围 2–256。 |
+| <code>/Roster/HeaderSvg</code> | string | <code>已隐藏地址或路径</code> | 玩家名册页面顶部显示的 SVG 横幅图像。 |
 
 ## vsscpmod-privacy.json
 
@@ -154,22 +196,6 @@
 | <code>/BlockInformationCommands</code> | boolean | <code>true</code> | 阻止可能泄露受限信息的查询指令。 |
 | <code>/HideImmersiveMapsCoordinateUi</code> | boolean | <code>true</code> | 隐藏沉浸地图显示坐标的界面。 |
 | <code>/RedactCoordinateNotifications</code> | boolean | <code>true</code> | 在通知里遮盖可能泄露位置的坐标。 |
-
-## vsscpmod-quarry-carry.json
-
-按岩石块数设减速及停止门槛，重启服务端，再背负一块已知容量的石板测试移动。
-
-[vsscpmod-quarry-carry.json](/reference/configs/66ce5124cc2e)
-
-| 字段路径 | 类型 | 当前值 | 作用 |
-| --- | --- | --- | --- |
-| <code>/Enabled</code> | boolean | <code>true</code> | 启用采石石板搬运限制。 |
-| <code>/SlowdownStartsAtBlocks</code> | number | <code>32</code> | 从多少岩石块开始降低搬运速度。 |
-| <code>/ImmobileAtBlocks</code> | number | <code>224</code> | 达到多少块后搬运者无法移动。 |
-| <code>/BackpackSlotAtBlocks</code> | number | <code>32</code> | 达到多少块后要求使用背部栏位。 |
-| <code>/MaximumCarryBlocks</code> | number | <code>64</code> | 允许搬运的岩石总块数上限。 |
-| <code>/MaximumCarriedSlabs</code> | number | <code>1</code> | 同时允许携带的石板数量上限。 |
-| <code>/RestrictedActionsAtBlocks</code> | number | <code>16</code> | 达到多少块后限制部分操作。 |
 
 ## vsslssmod.Server.json
 
@@ -197,16 +223,16 @@
 | <code>/DiseaseExposure/SepsisHpPerTenGameMinutes</code> | number | <code>5</code> | 败血症每 10 游戏分钟伤害 |
 | <code>/DiseaseExposure/SepsisOnsetHours</code> | number | <code>2</code> | 败血症危险条件持续时间（小时） |
 | <code>/DiseaseExposure/SepsisRecoveryHours</code> | number | <code>2</code> | 败血症恢复条件持续时间（小时） |
-| <code>/SurfaceWater/PondTurbidity</code> | number | <code>0.3</code> | 池塘水的基础浑浊度 |
-| <code>/SurfaceWater/LakeTurbidity</code> | number | <code>0.16</code> | 湖水的基础浑浊度 |
+| <code>/SurfaceWater/PondTurbidity</code> | number | <code>0.4</code> | 池塘水的基础浑浊度 |
+| <code>/SurfaceWater/LakeTurbidity</code> | number | <code>0.15</code> | 湖水的基础浑浊度 |
 | <code>/SurfaceWater/RiverTurbidity</code> | number | <code>0.1</code> | 河水的基础浑浊度 |
 | <code>/SurfaceWater/PondShigellaPerL</code> | number | <code>50</code> | 池塘天然水基础微生物负荷的历史字段，保留并校验。具体病原来自实际污染源。 |
 | <code>/SurfaceWater/LakeShigellaPerL</code> | number | <code>35</code> | 湖泊天然水基础微生物负荷的历史字段，保留并校验。具体病原来自实际污染源。 |
 | <code>/SurfaceWater/RiverShigellaPerL</code> | number | <code>20</code> | 河流天然水基础微生物负荷的历史字段，保留并校验。具体病原来自实际污染源。 |
 | <code>/SurfaceWater/Valid</code> | boolean | <code>true</code> | 水质参数是否通过校验，由模组计算 |
-| <code>/Sanitation/DirtyGroundPerGameHour</code> | number | <code>0.0025</code> | 脏污地面引起的脏污增量／游戏小时 |
-| <code>/Sanitation/PollutionPerPointPerGameHour</code> | number | <code>0.00025</code> | 每污染点的脏污增量／游戏小时 |
-| <code>/Sanitation/DirtyWaterRisePerGameHour</code> | number | <code>0.006</code> | 脏水造成的脏污增量／游戏小时 |
+| <code>/Sanitation/DirtyGroundPerGameHour</code> | number | <code>0.01</code> | 脏污地面引起的脏污增量／游戏小时 |
+| <code>/Sanitation/PollutionPerPointPerGameHour</code> | number | <code>0.001</code> | 每污染点的脏污增量／游戏小时 |
+| <code>/Sanitation/DirtyWaterRisePerGameHour</code> | number | <code>0.02</code> | 脏水造成的脏污增量／游戏小时 |
 | <code>/Sanitation/CleanWaterFallPerGameHour</code> | number | <code>0.5</code> | 洁净水清洁速率／游戏小时 |
 | <code>/Sanitation/RainWashPerGameHour</code> | number | <code>0.1</code> | 雨水清洗速率／游戏小时 |
 | <code>/Sanitation/CleanGameHours</code> | number | <code>24</code> | 清洁状态时长（游戏小时） |
@@ -224,7 +250,7 @@
 | <code>/Circulation/RenalToxicityThreshold</code> | number | <code>0.5</code> | 肾脏反应毒性阈值 |
 | <code>/Circulation/RenalBasalMultiplier</code> | number | <code>1.55</code> | 肾脏反应基础倍率 |
 | <code>/Circulation/RenalClearanceMultiplier</code> | number | <code>2</code> | 肾脏反应清除倍率 |
-| <code>/Circulation/RenalElectrolytesMgPerExtraMl</code> | number | <code>0</code> | 兼容旧版的电解质扣除系数。当前版本的额外肾脏过滤不消耗电解质。 |
+| <code>/Circulation/RenalElectrolytesMgPerExtraMl</code> | number | <code>50</code> | 兼容旧版的电解质扣除系数。当前版本的额外肾脏过滤不消耗电解质。 |
 | <code>/Exertion/BurstSeconds</code> | number | <code>3</code> | 疾跑爆发时长（现实秒） |
 | <code>/Exertion/BurstTransitionSeconds</code> | number | <code>1</code> | 疾跑转为快跑的过渡时间（现实秒） |
 | <code>/Exertion/BurstRearmSeconds</code> | number | <code>2</code> | 疾跑爆发再次就绪的间隔（现实秒） |
@@ -239,17 +265,14 @@
 | <code>/Exertion/UnlockStamina</code> | number | <code>0.2</code> | 解除体力锁定的耐力阈值 |
 | <code>/Exertion/ExhaustedJumpCooldownSeconds</code> | number | <code>3</code> | 力竭跳跃冷却（现实秒） |
 | <code>/Exertion/UnlockLactateRatio</code> | number | <code>0.6</code> | 解除锁定的乳酸比例阈值 |
-| <code>/DigestionGPerGameHour</code> | number | <code>1667</code> | 消化吞吐量（克／游戏小时） |
-| <code>/Digestion/WaterHalfLifeHours</code> | number | <code>0.3333333333333333</code> | 胃水排空半衰期（小时） |
+| <code>/DigestionGPerGameHour</code> | number | <code>1000</code> | 消化吞吐量（克／游戏小时） |
+| <code>/Digestion/WaterHalfLifeHours</code> | number | <code>0.5</code> | 胃水排空半衰期（小时） |
 | <code>/Digestion/CarbohydrateHalfLifeHours</code> | number | <code>1.5</code> | 碳水排空半衰期（小时） |
 | <code>/Digestion/ProteinHalfLifeHours</code> | number | <code>2</code> | 蛋白质排空半衰期（小时） |
 | <code>/Digestion/FatHalfLifeHours</code> | number | <code>3</code> | 脂肪排空半衰期（小时） |
 | <code>/Digestion/ResidueHalfLifeHours</code> | number | <code>3</code> | 残渣排空半衰期（小时） |
-| <code>/Digestion/MicronutrientHalfLifeHours</code> | number | <code>2</code> | 胃内微量营养素排空一半所需的游戏小时 |
-| <code>/Digestion/ProteinDigestSlowMul</code> | number | <code>2.25</code> | 蛋白质消化相对基础吞吐量的减慢倍率 |
-| <code>/Digestion/WaterMlPerHour</code> | number | <code>2000</code> | 水吸收速率上限（毫升／小时） |
+| <code>/Digestion/WaterMlPerHour</code> | number | <code>1000</code> | 水吸收速率上限（毫升／小时） |
 | <code>/BasalWaterLossGPerGameHour</code> | number | <code>75</code> | 基础失水量（克／游戏小时） |
-| <code>/UrineProductionMlPerGameHour</code> | number | <code>60</code> | 旧版每游戏小时的尿量（毫升）。当前生存模拟将尿量维持在 0，修改此值不会改变失水。 |
 | <code>/EntericWaterLossLPerHour</code> | number | <code>0.5</code> | 肠道疾病失水参数（升／小时） |
 | <code>/ClinicalDamageMultiplier</code> | number | <code>1</code> | 临床伤害倍率 |
 | <code>/EnableInjuryActionEffects</code> | boolean | <code>true</code> | 伤势行动效果开关 |
@@ -292,13 +315,10 @@
 | <code>/DefaultClothingClo</code> | number | <code>0.6</code> | 默认服装保温值（clo） |
 | <code>/WindGameUnitToMps</code> | number | <code>1</code> | 风速游戏单位到米／秒换算 |
 | <code>/HeatCacheToRadiantC</code> | number | <code>4</code> | 附近热源到辐射温度换算 |
-| <code>/SolarPowerWAtFullExposure</code> | number | <code>120</code> | 无遮挡且达到峰值日照时角色吸收的太阳功率（瓦） |
 | <code>/RoomHeatMaxBonusC</code> | number | <code>18</code> | 室内增温上限（摄氏度） |
 | <code>/RoomHeatCelsiusPerStrength</code> | number | <code>1.8</code> | 每热源强度的室内增温（摄氏度） |
 | <code>/RoomHeatHalfLifeHours</code> | number | <code>4</code> | 室内热量半衰期（小时） |
 | <code>/RainGameUnitToFilmKgPerSecond</code> | number | <code>0.0001</code> | 雨量到表面水膜质量速率换算 |
 | <code>/ClothingCloByCode</code> | object | <code>{}</code> | 物品保温值表（clo） |
-| <code>/HeadgearDefaultShadeFraction</code> | number | <code>0.35</code> | 未单独列出的头饰遮挡头顶日晒的比例，0 完全透光，1 完全遮挡 |
-| <code>/HeadgearShadeByCode</code> | object | <code>{}</code> | 头部装备遮阳比例表 |
 | <code>/CsvMaximumMiB</code> | number | <code>16</code> | 遥测文件容量上限（MiB） |
 <!-- generated:end -->

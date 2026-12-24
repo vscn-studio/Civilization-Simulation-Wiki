@@ -54,7 +54,7 @@
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 V | 千穗谷籽<br><code>game:grain-amaranth</code> | 1 | 未声明附加限制 |
+| 投入 V | 千穗谷粒<br><code>game:grain-amaranth</code> | 1 | 未声明附加限制 |
 | 产物 | 千穗谷种子<br><code>game:seeds-amaranth</code> | 32 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：1。
@@ -69,7 +69,7 @@ V
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 V | 亚麻籽<br><code>game:grain-flax</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 V | 亚麻粒<br><code>game:grain-flax</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 亚麻种子<br><code>game:seeds-flax</code> | 32 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：1。
@@ -129,7 +129,7 @@ V
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 V | 向日葵种子<br><code>game:grain-sunflower</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 V | 葵花籽<br><code>game:grain-sunflower</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 向日葵种子<br><code>game:seeds-sunflower</code> | 32 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：1。

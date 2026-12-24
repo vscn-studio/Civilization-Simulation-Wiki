@@ -6,6 +6,8 @@
 | 模组名称 | Primitive Survival |
 | 模组 ID | <code>primitivesurvival</code> |
 | 模组版本 | 5.1.4 |
+| 声明运行端 | 未单独声明 |
+| 声明依赖 | 未列出 |
 | 玩法分类 | 农业、饮食与卫生 |
 
 ## 使用教程 {#guide}

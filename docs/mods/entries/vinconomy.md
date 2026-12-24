@@ -6,6 +6,8 @@
 | 模组名称 | Vinconomy |
 | 模组 ID | <code>vinconomy</code> |
 | 模组版本 | 6.0.3 |
+| 声明运行端 | 未单独声明 |
+| 声明依赖 | 游戏本体 1.22.0、[商业交易](/mods/entries/commercially) 0.1.1 |
 | 玩法分类 | 交易、社交与创作 |
 
 ## 使用教程 {#guide}

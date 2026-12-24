@@ -513,7 +513,7 @@ CDC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 A | 桦木木材<br><code>game:plank-birch</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 A | 桦木材<br><code>game:plank-birch</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 蜂蜡<br><code>game:beeswax</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>vsinstrumentsredux:phonographcylinder</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 

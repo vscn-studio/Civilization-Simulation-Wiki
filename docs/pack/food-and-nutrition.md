@@ -13,6 +13,8 @@
 | --- | --- | --- |
 | 种植食材 | [农业改造手册与配方](/reference/recipes/farmingrevamped) | 当前种子、作物与服务器规则。 |
 | 利用动物原料 | [屠宰与加工](/reference/recipes/butchering) | 工具、处理阶段、生熟状态与产物。 |
+| 制作茶饮 | [草药浸饮](/mods/entries/herbalinfusions)、[提神时长](/guide/survival#sleep) | 至少饮用 50 毫升，困倦缓解期间仍会累积睡压。 |
+| 离线存粮 | [背包与容器保护条件](/guide/tools#storage) | 关闭容器，检查授权使用者是否都已离线。保护期内仍按 0.9 倍腐烂。 |
 | 延长保存 | [长期食品](/reference/recipes/longtermfood)、[炉内烟熏模组](/mods/entries/ovensmoking) | 实际配方、保存方式与加工后营养。 |
 | 改善烹饪 | [乡野烹饪](/reference/recipes/rusticcookery)、[石砌烤炉](/reference/recipes/stonebakeoven) | 容器、配料、加工条件和成品份量。 |
 | 储存和陈列 | [食物架](/reference/recipes/foodshelves) | 适用物品和容器，不能把陈列效果当成额外营养。 |
@@ -23,7 +25,7 @@
 
 ## 动物肉量
 
-生存模拟 1.0.7 的去骨肌肉基础预算为动物活重的 **3%**。最终产量还受原版体况、野外损耗、技能和屠宰模组倍率影响；皮、骨、脂肪、血液和额外优质切块单独结算，不能把 3% 当作全部掉落物的比例。
+原版动物按体重和动物类别计算基础肉量，体况与掉落加成影响实际产量。带有生肉掉落的动物首次收获至少一块肉。切过的大肉按剩余份数处理，见[晾晒架烟熏](/guide/patches#晾晒架烟熏)。
 
 馅饼每片为整只的四分之一，食品手册按每片显示；液体容器按每升内容物显示。制作后的实际配料与剩余份量，比仅按成品名称查询更准确。
 

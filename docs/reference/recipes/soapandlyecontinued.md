@@ -124,7 +124,7 @@ L
 
 </details>
 
-<details><summary>媒染羊毛线、羊毛线 · undye_twine</summary>
+<details><summary>名称未汉化（见物品代码） · undye_twine</summary>
 
 **方案 1**
 
@@ -132,7 +132,7 @@ L
 | --- | --- | --- | --- |
 | 投入 1 | 碱液皂<br><code>soapandlyecontinued:soapportion-lye</code> | 0.5 升 | 未声明附加限制 |
 | 投入 2 | 变体材料（按代码匹配）<br><code>wool:twine-wool-*</code> | 未声明；按配方类型判定 | 允许变体：['gray', 'green', 'orange', 'white', 'yellow'] |
-| 产物 | 媒染羊毛线<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：12。
 
@@ -144,7 +144,7 @@ L
 | --- | --- | --- | --- |
 | 投入 1 | 蜂蜜皂<br><code>soapandlyecontinued:soapportion-honey</code> | 0.25 升 | 未声明附加限制 |
 | 投入 2 | 变体材料（按代码匹配）<br><code>wool:twine-wool-*</code> | 未声明；按配方类型判定 | 允许变体：['gray', 'green', 'orange', 'white', 'yellow'] |
-| 产物 | 媒染羊毛线<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：6。
 
@@ -156,7 +156,7 @@ L
 | --- | --- | --- | --- |
 | 投入 1 | 碱液皂<br><code>soapandlyecontinued:soapportion-lye</code> | 1 升 | 未声明附加限制 |
 | 投入 2 | 变体材料（按代码匹配）<br><code>wool:twine-wool-*</code> | 未声明；按配方类型判定 | 允许变体：['black', 'blue', 'brown', 'purple', 'red', 'darkblue', 'darkbrown', 'darkgreen', 'darkred'] |
-| 产物 | 媒染羊毛线<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：24。
 
@@ -168,7 +168,7 @@ L
 | --- | --- | --- | --- |
 | 投入 1 | 蜂蜜皂<br><code>soapandlyecontinued:soapportion-honey</code> | 0.5 升 | 未声明附加限制 |
 | 投入 2 | 变体材料（按代码匹配）<br><code>wool:twine-wool-*</code> | 未声明；按配方类型判定 | 允许变体：['black', 'blue', 'brown', 'purple', 'red', 'darkblue', 'darkbrown', 'darkgreen', 'darkred'] |
-| 产物 | 媒染羊毛线<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：12。
 
@@ -179,8 +179,8 @@ L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 碱液皂<br><code>soapandlyecontinued:soapportion-lye</code> | 0.5 升 | 未声明附加限制 |
-| 投入 2 | 媒染羊毛线<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛线<br><code>wool:twine-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：12。
 
@@ -191,8 +191,8 @@ L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 蜂蜜皂<br><code>soapandlyecontinued:soapportion-honey</code> | 0.25 升 | 未声明附加限制 |
-| 投入 2 | 媒染羊毛线<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 羊毛线<br><code>wool:twine-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-mordant</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:twine-wool-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：6。
 
@@ -370,7 +370,7 @@ L
 
 </details>
 
-<details><summary>媒染羊毛布、素色羊毛布 · undye_wool</summary>
+<details><summary>名称未汉化（见物品代码） · undye_wool</summary>
 
 **方案 1**
 
@@ -378,7 +378,7 @@ L
 | --- | --- | --- | --- |
 | 投入 1 | 碱液皂<br><code>soapandlyecontinued:soapportion-lye</code> | 1 升 | 未声明附加限制 |
 | 投入 2 | 变体材料（按代码匹配）<br><code>wool:cloth-wool-*</code> | 1 | 允许变体：['gray', 'green', 'orange', 'white', 'yellow'] |
-| 产物 | 媒染羊毛布<br><code>wool:cloth-wool-mordant</code> | 1 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-mordant</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：12。
 
@@ -390,7 +390,7 @@ L
 | --- | --- | --- | --- |
 | 投入 1 | 蜂蜜皂<br><code>soapandlyecontinued:soapportion-honey</code> | 0.5 升 | 未声明附加限制 |
 | 投入 2 | 变体材料（按代码匹配）<br><code>wool:cloth-wool-*</code> | 1 | 允许变体：['gray', 'green', 'orange', 'white', 'yellow'] |
-| 产物 | 媒染羊毛布<br><code>wool:cloth-wool-mordant</code> | 1 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-mordant</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：6。
 
@@ -402,7 +402,7 @@ L
 | --- | --- | --- | --- |
 | 投入 1 | 碱液皂<br><code>soapandlyecontinued:soapportion-lye</code> | 2 升 | 未声明附加限制 |
 | 投入 2 | 变体材料（按代码匹配）<br><code>wool:cloth-wool-*</code> | 1 | 允许变体：['black', 'blue', 'brown', 'purple', 'red', 'darkblue', 'darkbrown', 'darkgreen', 'darkred'] |
-| 产物 | 媒染羊毛布<br><code>wool:cloth-wool-mordant</code> | 1 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-mordant</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：24。
 
@@ -414,7 +414,7 @@ L
 | --- | --- | --- | --- |
 | 投入 1 | 蜂蜜皂<br><code>soapandlyecontinued:soapportion-honey</code> | 1 升 | 未声明附加限制 |
 | 投入 2 | 变体材料（按代码匹配）<br><code>wool:cloth-wool-*</code> | 1 | 允许变体：['black', 'blue', 'brown', 'purple', 'red', 'darkblue', 'darkbrown', 'darkgreen', 'darkred'] |
-| 产物 | 媒染羊毛布<br><code>wool:cloth-wool-mordant</code> | 1 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-mordant</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：12。
 
@@ -425,8 +425,8 @@ L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 碱液皂<br><code>soapandlyecontinued:soapportion-lye</code> | 0.5 升 | 未声明附加限制 |
-| 投入 2 | 媒染羊毛布<br><code>wool:cloth-wool-mordant</code> | 1 | 未声明附加限制 |
-| 产物 | 素色羊毛布<br><code>wool:cloth-wool-plain</code> | 1 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-mordant</code> | 1 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-plain</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：12。
 
@@ -437,8 +437,8 @@ L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 蜂蜜皂<br><code>soapandlyecontinued:soapportion-honey</code> | 0.25 升 | 未声明附加限制 |
-| 投入 2 | 媒染羊毛布<br><code>wool:cloth-wool-mordant</code> | 1 | 未声明附加限制 |
-| 产物 | 素色羊毛布<br><code>wool:cloth-wool-plain</code> | 1 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-mordant</code> | 1 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:cloth-wool-plain</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：6。
 
@@ -624,7 +624,7 @@ L
 
 </details>
 
-<details><summary>变体材料（按代码匹配）、棕色羊毛纤维、麝牛毛纤维、白色羊毛纤维、安哥拉羊毛纤维 · washing_fleece</summary>
+<details><summary>变体材料（按代码匹配）、名称未汉化（见物品代码） · washing_fleece</summary>
 
 **方案 1**
 
@@ -667,8 +667,8 @@ L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 蜂蜜皂<br><code>soapandlyecontinued:soapportion-honey</code> | 0.25 升 | 未声明附加限制 |
-| 投入 2 | 棕色羊毛<br><code>wool:fleece-generic-brown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 棕色羊毛纤维<br><code>wool:fibers-generic-brown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:fleece-generic-brown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:fibers-generic-brown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：6。
 
@@ -679,8 +679,8 @@ L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 蜂蜜皂<br><code>soapandlyecontinued:soapportion-honey</code> | 0.25 升 | 未声明附加限制 |
-| 投入 2 | 麝牛毛<br><code>wool:fleece-muskox-brown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 麝牛毛纤维<br><code>wool:fibers-muskox-brown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:fleece-muskox-brown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:fibers-muskox-brown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：6。
 
@@ -799,8 +799,8 @@ L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 蜂蜜皂<br><code>soapandlyecontinued:soapportion-honey</code> | 0.25 升 | 未声明附加限制 |
-| 投入 2 | 白色羊毛<br><code>wool:fleece-generic-white</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 白色羊毛纤维<br><code>wool:fibers-generic-white</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:fleece-generic-white</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:fibers-generic-white</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：6。
 
@@ -811,8 +811,8 @@ L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 蜂蜜皂<br><code>soapandlyecontinued:soapportion-honey</code> | 0.25 升 | 未声明附加限制 |
-| 投入 2 | 安哥拉羊毛<br><code>wool:fleece-angora-white</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 安哥拉羊毛纤维<br><code>wool:fibers-angora-white</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 2 | 名称未汉化（见物品代码）<br><code>wool:fleece-angora-white</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 名称未汉化（见物品代码）<br><code>wool:fibers-angora-white</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：6。
 
@@ -1620,7 +1620,7 @@ L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 碱液<br><code>lyeportion</code> | 2 升 | 未声明附加限制 |
-| 投入 2 | 熬制的脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 2 | 炼制脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
 | 产物 | 碱液皂块<br><code>soapbar-lye</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：24。

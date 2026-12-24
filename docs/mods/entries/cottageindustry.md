@@ -6,6 +6,8 @@
 | 模组名称 | Cottage Industry |
 | 模组 ID | <code>cottageindustry</code> |
 | 模组版本 | 1.4.1 |
+| 声明运行端 | 通用 |
+| 声明依赖 | 未列出 |
 | 玩法分类 | 建筑、工业与工艺 |
 
 ## 使用教程 {#guide}

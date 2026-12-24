@@ -10,7 +10,7 @@
 
 指南
 
-放入任意手即可显示屏幕顶部居中的方向刻度 HUD。无背景框和图标，“南、北、东、西”文字显示在刻度上方，正三角紧贴刻度下方表示当前朝向。室外风会扰动刻度；室内和石英盖内不受影响。 安装 VSCN Civilization Simulation 时手持指南针并按住 Ctrl 滚动鼠标滚轮，可切换部落导航。启用后刻度上方显示“部落”文字，同向文字会错开放置；目标超出视野时文字停留在对应边缘。再次操作关闭部落标记。放置后右键可拨动指针。
+放入任意手即可显示屏幕顶部居中的方向刻度 HUD。无背景框和图标，“南、北、东、西”文字显示在刻度上方，正三角紧贴刻度下方表示当前朝向。室外风会扰动刻度；室内和石英盖内不受影响。 安装 Seraph Civilization Simulation 或旧版 VSCN Civilization Simulation 时手持指南针并按住 Ctrl 滚动鼠标滚轮，可切换部落导航。启用后刻度上方显示“部落”文字，同向文字会错开放置；目标超出视野时文字停留在对应边缘。再次操作关闭部落标记。放置后右键可拨动指针。
 
 制作磁针
 
@@ -1129,7 +1129,7 @@ CQ
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 桦木木材<br><code>game:plank-birch</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 桦木材<br><code>game:plank-birch</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 罗盘磁针<br><code>chinesecompass:magnetic-needle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 中国航海罗盘（桦木）<br><code>chinesecompass:marinerscompass-birch-open</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1148,7 +1148,7 @@ W_W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 橡木木材<br><code>game:plank-oak</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 橡木材<br><code>game:plank-oak</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 罗盘磁针<br><code>chinesecompass:magnetic-needle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 中国航海罗盘（橡木）<br><code>chinesecompass:marinerscompass-oak-open</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1167,7 +1167,7 @@ W_W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 枫木木材<br><code>game:plank-maple</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 枫木材<br><code>game:plank-maple</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 罗盘磁针<br><code>chinesecompass:magnetic-needle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 中国航海罗盘（枫木）<br><code>chinesecompass:marinerscompass-maple-open</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1186,7 +1186,7 @@ W_W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 松木木材<br><code>game:plank-pine</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 松木材<br><code>game:plank-pine</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 罗盘磁针<br><code>chinesecompass:magnetic-needle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 中国航海罗盘（松木）<br><code>chinesecompass:marinerscompass-pine-open</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1205,7 +1205,7 @@ W_W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 金合欢木木材<br><code>game:plank-acacia</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 金合欢木材<br><code>game:plank-acacia</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 罗盘磁针<br><code>chinesecompass:magnetic-needle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 中国航海罗盘（金合欢木）<br><code>chinesecompass:marinerscompass-acacia-open</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1224,7 +1224,7 @@ W_W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 木棉木木材<br><code>game:plank-kapok</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 木棉木材<br><code>game:plank-kapok</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 罗盘磁针<br><code>chinesecompass:magnetic-needle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 中国航海罗盘（木棉木）<br><code>chinesecompass:marinerscompass-kapok-open</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1243,7 +1243,7 @@ W_W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 落羽杉木木材<br><code>game:plank-baldcypress</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 落羽杉木材<br><code>game:plank-baldcypress</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 罗盘磁针<br><code>chinesecompass:magnetic-needle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 中国航海罗盘（落羽杉）<br><code>chinesecompass:marinerscompass-baldcypress-open</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1262,7 +1262,7 @@ W_W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 落叶松木木材<br><code>game:plank-larch</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 落叶松木材<br><code>game:plank-larch</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 罗盘磁针<br><code>chinesecompass:magnetic-needle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 中国航海罗盘（落叶松）<br><code>chinesecompass:marinerscompass-larch-open</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1281,7 +1281,7 @@ W_W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 红杉木木材<br><code>game:plank-redwood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 红杉木材<br><code>game:plank-redwood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 罗盘磁针<br><code>chinesecompass:magnetic-needle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 中国航海罗盘（红杉）<br><code>chinesecompass:marinerscompass-redwood-open</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1300,7 +1300,7 @@ W_W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 黑檀木木材<br><code>game:plank-ebony</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 黑檀木材<br><code>game:plank-ebony</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 罗盘磁针<br><code>chinesecompass:magnetic-needle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 中国航海罗盘（乌木）<br><code>chinesecompass:marinerscompass-ebony-open</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1319,7 +1319,7 @@ W_W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 胡桃木木材<br><code>game:plank-walnut</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 胡桃木材<br><code>game:plank-walnut</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 罗盘磁针<br><code>chinesecompass:magnetic-needle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 中国航海罗盘（胡桃木）<br><code>chinesecompass:marinerscompass-walnut-open</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1338,7 +1338,7 @@ W_W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 紫心木木材<br><code>game:plank-purpleheart</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 紫心木材<br><code>game:plank-purpleheart</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 罗盘磁针<br><code>chinesecompass:magnetic-needle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 中国航海罗盘（紫心木）<br><code>chinesecompass:marinerscompass-purpleheart-open</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1357,7 +1357,7 @@ W_W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 古木木材<br><code>game:plank-aged</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 古木材<br><code>game:plank-aged</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 罗盘磁针<br><code>chinesecompass:magnetic-needle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 中国航海罗盘（老化木）<br><code>chinesecompass:marinerscompass-aged-open</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1376,7 +1376,7 @@ W_W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 陈旧古木木材<br><code>game:plank-veryaged</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 陈旧古木材<br><code>game:plank-veryaged</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 罗盘磁针<br><code>chinesecompass:magnetic-needle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 中国航海罗盘（重度老化木）<br><code>chinesecompass:marinerscompass-veryaged-open</code> | 未声明；按配方类型判定 | 未声明附加限制 |

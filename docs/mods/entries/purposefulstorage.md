@@ -6,6 +6,8 @@
 | 模组名称 | PurposefulStorage |
 | 模组 ID | <code>purposefulstorage</code> |
 | 模组版本 | 2.3.1 |
+| 声明运行端 | 未单独声明 |
+| 声明依赖 | 游戏本体 1.22.0 |
 | 玩法分类 | 建筑、工业与工艺 |
 
 ## 使用教程 {#guide}
@@ -333,7 +335,7 @@
 
 ## 聊天指令 {#commands}
 
-此版本未注册独立聊天指令。
+本站暂未收录独立指令。可在游戏内输入 `/help` 或 `.help` 核对。
 
 [配方与游戏内手册](/reference/recipes/purposefulstorage)
 

@@ -36,22 +36,14 @@ def asset_help(path):
         return '大缸密封加工配方。ingredients 指定投料，sealHours 控制密封小时数，output 指定产物。'
     if group == 'evaporation':
         return '蒸发池配方。input 指定原液，litres 是每批用量，output 指定结晶产物。'
+    if group == 'flocks-species':
+        return '定义一种鸟类的鸟群飞行、季节活动、鸣叫和落地参数。'
+    if group == 'loadingsteps':
+        return '定义对应枪械的装填与操作步骤，包括顺序、动作、耗时和所需材料。'
     lookup = {
         'weathering':'stages 定义材料在风化架上经历的各个阶段。',
-        'draftprofiles':'HitchWhitelist 指定可挂接动物，DefaultProfile 为默认牵引参数，EntityProfiles 按动物覆盖，TeamSpeedMode 决定两匹马的速度如何合并。',
         'rkncrafting_animations':'defaultAnimation 指定默认制作动作，toolCraftingAnimation 和 tagMatch 分别按工具及标签替换动作。',
-        'compat/extremeweather':'把极端天气的风暴、龙卷风设置映射到海况与船舶模拟。',
-        'person':'body、carried 和 breaking 分别设定游泳者身体、携带重量和碎浪作用。',
-        'propulsion':'rower、pole、strokes 分别设定划手出力、撑篙和划桨行程。',
-        'remapentities':'列出需要重映射船型或材质的实体代码。',
-        'remaps':'按船型选择船壳或芦苇材料的对应关系。',
-        'sailing':'设置帆的曲度、单位面积质量、船员、索具和风对船帆的作用。',
-        'seaweather':'设置海况成长时间、主导风向、天气系统、洋流与波浪。',
-        'shore':'设置岸浪爬升、水层、海床类型与沿岸过渡范围。',
-        'soundscape':'设置海声探测间隔、岸浪声、波峰声、船壳声和划桨音量。',
-        'storms':'设置风暴更新间隔、舱底进水、系泊受力、搁浅、雷击和风眼。',
-        'wind':'设置空气密度、参考高度、风速梯度及船体风阻。',
-        'vessels/canoebarks':'按树皮材料指定树皮舟的物理参数。','vessels/damage':'定义船体受损条件和损伤响应。','vessels/drag':'定义船型的水阻和速度损失。','vessels/hides':'定义皮船使用的兽皮材料。','vessels/hull':'定义船壳几何及浮力模拟参数。','vessels/mass':'定义船体质量相关参数。','vessels/materials':'定义造船材料的物理属性。','vessels/notwood':'列出应从木材匹配中排除的代码。','vessels/rapids':'定义船只在急流中的响应。','vessels/woodrecipes':'按制船配方识别所用木料。',
+        'remaps':'定义脚手架相关资源代码的重映射关系。',
         'braisingfats':'按 code 匹配焖煮油脂，rendered 指定熬制后的对应材料。','braisingliquids':'按 code 匹配焖煮液，look 指定成品显示外观。','braisingmeats':'按 code 匹配可焖煮的肉类，meat 指定对应肉类类别。','eggsides':'登记蛋料理配菜的物品代码、模型与纹理。','toppings':'登记装盘配料代码及其显示纹理。',
         'compatibility':'记录本版识别的外部模组、版本、能力归属及配套处理。用 /vsslssmod compat 查看实际加载结果。',
         'foods':'定义食材匹配规则、每份重量和每百克组成。覆盖文件及逐项用途见本页的 vsslssmod.Foods.json。',
@@ -59,6 +51,23 @@ def asset_help(path):
         'rockdata':'按岩种对应原岩、裂纹岩、石料、抛光石、砖、砾石和沙的物品或方块代码。',
         'torchescontributeheat':'heatStrength 控制火把供热强度，maxDistance 控制有效距离。',
         'characterclasses':'注册角色职业，enabled 决定是否启用，traits 指定特质，gear 指定初始装备。',
+        'defaultstyle':'定义 VS ImGui 界面的控件间距、颜色、字体、边框和圆角等样式参数。',
+        'metals':'按金属类型定义相关枪械材料参数。','woods':'按木材类型定义枪械系统使用的数值倍率。',
+        'hod.additemhydration':'为草药饮品和酊剂指定摄入后的水分补充量。',
+        'infusions':'定义草药效果、发酵、调配、陈化及制作参数。',
+        'medicinals':'定义药物类别、药剂效果、制作材料及相关成长参数。',
+        'smokeables':'定义烟草、烟斗、香类和咀嚼物品的效果与使用参数。',
+        'coverage':'将整合包模组关联到科技树卡片，并记录其目录角色与说明。',
+        'tree':'定义科技树主题、卡片连线、目标、提示和关联代码。',
+        'recipe-domains':'列出生存指南配方索引收录的资源域。',
+        'seraphguide/workshops':'定义手册制作演示及其步骤、材料、动作和结果。',
+        'limeproducing':'定义可用于煅烧生石灰的石块代码模式。',
+        'barkdrops':'按树种定义树皮采集时可获得的材料与概率。',
+        'chapters':'定义生存指南章节及其包含的模组、手册页和配方。',
+        'default':'定义 SheyderMod 各项默认图形效果参数。',
+        'news':'模组附带的版本与更新摘要元数据。',
+        'nil':'定义 SheyderMod 的图形效果配置值。',
+        'performance':'定义 SheyderMod 的性能档图形效果配置值。',
         'drum-durations':'以打击乐音符编号为键，值为该音符的声音持续时间。',
         'package-record':'schemaVersion 标记结构，modId 与 packageVersion 标记汉化包，entries 记录所收录翻译。由更新器维护。',
     }

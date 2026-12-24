@@ -6,6 +6,8 @@
 | 模组名称 | Weaponsmith a Toolsmith addon |
 | 模组 ID | <code>toolsmithweapons</code> |
 | 模组版本 | 1.1.7 |
+| 声明运行端 | 未单独声明 |
+| 声明依赖 | 游戏本体 1.22.0、[工具锻造](/mods/entries/toolsmith) 1.2.19 |
 | 玩法分类 | 身体、战斗与成长 |
 
 ## 使用教程 {#guide}
@@ -36,7 +38,7 @@
 
 ## 聊天指令 {#commands}
 
-此版本未注册独立聊天指令。
+本站暂未收录独立指令。可在游戏内输入 `/help` 或 `.help` 核对。
 
 [返回模组清单](/mods/)
 <!-- generated:end -->

@@ -46,3 +46,16 @@ def public_food_data(payload):
     payload.pop('patches', None)
     payload['counts'] = {key: payload['counts'][key] for key in ('foodRows', 'foodMods')}
     return payload
+
+
+def pack_handbook(text, versions):
+    """Keep the player guide and the recipe reference on the same installed integrations."""
+    if 'smokescent' not in versions:
+        text = text.replace('成功采样时只抑制已识别 SmokeScent 火塘重复饱食消耗，不统一关闭其所有机制。', '')
+        text = text.replace('SmokeScent/Candela', 'Candela')
+    if 'rivers' not in versions:
+        text = text.replace('Rivers 提供专用河流分类；', '')
+    if versions.get('herbalinfusions') == '1.48.2':
+        text = text.replace('安装 Herbal Infusions 1.32.4、1.34.0 或 1.48.2 后，', '本包使用 Herbal Infusions 1.48.2。')
+        text = text.replace('马尾草药膏', '马尾草强效药膏').replace('1.48.2 使用强效药膏。', '')
+    return text.replace('Vintage Story 1.22.7 原版蒸馏设备', '原版蒸馏设备')

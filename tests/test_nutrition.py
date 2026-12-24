@@ -41,6 +41,14 @@ class NutritionTests(unittest.TestCase):
         result = combine([{'mass': 100, 'values': {'protein': 5, 'ironMg': 2}}, {'mass': 100, 'values': {'protein': 3}}])
         self.assertEqual(result['values'], {'protein': 8})
 
+    def test_sparse_translations_preserve_other_food_names(self):
+        base = dict(file='assets/game/lang/zh-cn.json', domain='game', mod='game',
+                    data={'item-apple': '苹果', 'item-pear': '梨'})
+        overlay = dict(base, mod='addon', data={'item-apple': '红苹果'})
+        assets, _ = patch_assets([base, overlay], [])
+        self.assertEqual(assets[0]['data'], {'item-apple': '红苹果', 'item-pear': '梨'})
+        self.assertEqual(base['data']['item-apple'], '苹果')
+
     def test_patches_obey_dependencies_and_disabled_state(self):
         parsed = [dict(file='assets/game/itemtypes/food/test.json', domain='game', mod='game', data={'nutritionProps': {'satiety': 1}}),
                   dict(file='assets/addon/patches/foods.json', domain='addon', mod='addon', data=[

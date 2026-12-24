@@ -1,5 +1,5 @@
 <!-- generated:start -->
-# 生存补充：配方与手册
+# 生存建材补充：配方与手册
 
 [返回资料库](/reference/) · [食物检索](/guide/food-catalogue)
 
@@ -9,13 +9,895 @@
 
 每个折叠项保留完整配方；`ingredients` 是投入，`output` 是产物，`pattern` 是网格或逐层锻造/陶塑图。
 
+<details><summary>名称未汉化（见物品代码） · doors-sleek-windowed</summary>
+
+**方案 1**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 名称未汉化（见物品代码）<br><code>game:log-placed-acacia-ud</code> | 1 | 未声明附加限制 |
+| 投入 G | 玻璃<br><code>game:glass-plain</code> | 1 | 未声明附加限制 |
+| 投入 P | 金合欢木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 1 | 未声明附加限制 |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
+| 产物 | 名称未汉化（见物品代码）<br><code>game:door-sleek-windowed-acacia</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LGP
+LNP
+LLS
+```
+
+**方案 2**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 名称未汉化（见物品代码）<br><code>game:log-placed-aged-ud</code> | 1 | 未声明附加限制 |
+| 投入 G | 玻璃<br><code>game:glass-plain</code> | 1 | 未声明附加限制 |
+| 投入 P | 古木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 1 | 未声明附加限制 |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
+| 产物 | 名称未汉化（见物品代码）<br><code>game:door-sleek-windowed-aged</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LGP
+LNP
+LLS
+```
+
+**方案 3**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 名称未汉化（见物品代码）<br><code>game:log-placed-baldcypress-ud</code> | 1 | 未声明附加限制 |
+| 投入 G | 玻璃<br><code>game:glass-plain</code> | 1 | 未声明附加限制 |
+| 投入 P | 落羽杉木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 1 | 未声明附加限制 |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
+| 产物 | 名称未汉化（见物品代码）<br><code>game:door-sleek-windowed-baldcypress</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LGP
+LNP
+LLS
+```
+
+**方案 4**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 名称未汉化（见物品代码）<br><code>game:log-placed-birch-ud</code> | 1 | 未声明附加限制 |
+| 投入 G | 玻璃<br><code>game:glass-plain</code> | 1 | 未声明附加限制 |
+| 投入 P | 桦木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 1 | 未声明附加限制 |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
+| 产物 | 名称未汉化（见物品代码）<br><code>game:door-sleek-windowed-birch</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LGP
+LNP
+LLS
+```
+
+**方案 5**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 名称未汉化（见物品代码）<br><code>game:log-placed-ebony-ud</code> | 1 | 未声明附加限制 |
+| 投入 G | 玻璃<br><code>game:glass-plain</code> | 1 | 未声明附加限制 |
+| 投入 P | 黑檀木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 1 | 未声明附加限制 |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
+| 产物 | 名称未汉化（见物品代码）<br><code>game:door-sleek-windowed-ebony</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LGP
+LNP
+LLS
+```
+
+**方案 6**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 名称未汉化（见物品代码）<br><code>game:log-placed-kapok-ud</code> | 1 | 未声明附加限制 |
+| 投入 G | 玻璃<br><code>game:glass-plain</code> | 1 | 未声明附加限制 |
+| 投入 P | 木棉木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 1 | 未声明附加限制 |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
+| 产物 | 名称未汉化（见物品代码）<br><code>game:door-sleek-windowed-kapok</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LGP
+LNP
+LLS
+```
+
+**方案 7**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 名称未汉化（见物品代码）<br><code>game:log-placed-larch-ud</code> | 1 | 未声明附加限制 |
+| 投入 G | 玻璃<br><code>game:glass-plain</code> | 1 | 未声明附加限制 |
+| 投入 P | 落叶松木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 1 | 未声明附加限制 |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
+| 产物 | 名称未汉化（见物品代码）<br><code>game:door-sleek-windowed-larch</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LGP
+LNP
+LLS
+```
+
+**方案 8**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 名称未汉化（见物品代码）<br><code>game:log-placed-maple-ud</code> | 1 | 未声明附加限制 |
+| 投入 G | 玻璃<br><code>game:glass-plain</code> | 1 | 未声明附加限制 |
+| 投入 P | 枫木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 1 | 未声明附加限制 |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
+| 产物 | 名称未汉化（见物品代码）<br><code>game:door-sleek-windowed-maple</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LGP
+LNP
+LLS
+```
+
+**方案 9**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 名称未汉化（见物品代码）<br><code>game:log-placed-oak-ud</code> | 1 | 未声明附加限制 |
+| 投入 G | 玻璃<br><code>game:glass-plain</code> | 1 | 未声明附加限制 |
+| 投入 P | 橡木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 1 | 未声明附加限制 |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
+| 产物 | 名称未汉化（见物品代码）<br><code>game:door-sleek-windowed-oak</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LGP
+LNP
+LLS
+```
+
+**方案 10**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 名称未汉化（见物品代码）<br><code>game:log-placed-pine-ud</code> | 1 | 未声明附加限制 |
+| 投入 G | 玻璃<br><code>game:glass-plain</code> | 1 | 未声明附加限制 |
+| 投入 P | 松木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 1 | 未声明附加限制 |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
+| 产物 | 名称未汉化（见物品代码）<br><code>game:door-sleek-windowed-pine</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LGP
+LNP
+LLS
+```
+
+**方案 11**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 名称未汉化（见物品代码）<br><code>game:log-placed-purpleheart-ud</code> | 1 | 未声明附加限制 |
+| 投入 G | 玻璃<br><code>game:glass-plain</code> | 1 | 未声明附加限制 |
+| 投入 P | 紫心木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 1 | 未声明附加限制 |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
+| 产物 | 名称未汉化（见物品代码）<br><code>game:door-sleek-windowed-purpleheart</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LGP
+LNP
+LLS
+```
+
+**方案 12**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 名称未汉化（见物品代码）<br><code>game:log-placed-redwood-ud</code> | 1 | 未声明附加限制 |
+| 投入 G | 玻璃<br><code>game:glass-plain</code> | 1 | 未声明附加限制 |
+| 投入 P | 红杉木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 1 | 未声明附加限制 |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
+| 产物 | 名称未汉化（见物品代码）<br><code>game:door-sleek-windowed-redwood</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LGP
+LNP
+LLS
+```
+
+**方案 13**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 名称未汉化（见物品代码）<br><code>game:log-placed-walnut-ud</code> | 1 | 未声明附加限制 |
+| 投入 G | 玻璃<br><code>game:glass-plain</code> | 1 | 未声明附加限制 |
+| 投入 P | 胡桃木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 1 | 未声明附加限制 |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
+| 产物 | 名称未汉化（见物品代码）<br><code>game:door-sleek-windowed-walnut</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LGP
+LNP
+LLS
+```
+
+**方案 14**
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 L | 名称未汉化（见物品代码）<br><code>game:log-placed-aged-ud</code> | 1 | 未声明附加限制 |
+| 投入 G | 玻璃<br><code>game:glass-plain</code> | 1 | 未声明附加限制 |
+| 投入 P | 陈旧古木材<br><code>game:plank-veryaged</code> | 1 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 1 | 未声明附加限制 |
+| 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
+| 产物 | 名称未汉化（见物品代码）<br><code>game:door-sleek-windowed-veryaged</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：3；网格高度：3。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+LGP
+LNP
+LLS
+```
+
+<details><summary>技术说明：完整配方</summary>
+
+
+```json
+[
+  {
+    "name": "survivalcomplements:door-sleek-windowed-acacia",
+    "ingredientPattern": "LGP,LNP,LLS",
+    "width": 3,
+    "height": 3,
+    "shapeless": false,
+    "ingredients": {
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-acacia-ud",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:glass-plain",
+        "quantity": 1
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-acacia",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true,
+        "toolDurabilityCost": 1,
+        "quantity": 1
+      }
+    },
+    "output": {
+      "type": "block",
+      "code": "game:door-sleek-windowed-acacia",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "survivalcomplements:door-sleek-windowed-aged",
+    "ingredientPattern": "LGP,LNP,LLS",
+    "width": 3,
+    "height": 3,
+    "shapeless": false,
+    "ingredients": {
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-aged-ud",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:glass-plain",
+        "quantity": 1
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-aged",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true,
+        "toolDurabilityCost": 1,
+        "quantity": 1
+      }
+    },
+    "output": {
+      "type": "block",
+      "code": "game:door-sleek-windowed-aged",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "survivalcomplements:door-sleek-windowed-baldcypress",
+    "ingredientPattern": "LGP,LNP,LLS",
+    "width": 3,
+    "height": 3,
+    "shapeless": false,
+    "ingredients": {
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-baldcypress-ud",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:glass-plain",
+        "quantity": 1
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-baldcypress",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true,
+        "toolDurabilityCost": 1,
+        "quantity": 1
+      }
+    },
+    "output": {
+      "type": "block",
+      "code": "game:door-sleek-windowed-baldcypress",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "survivalcomplements:door-sleek-windowed-birch",
+    "ingredientPattern": "LGP,LNP,LLS",
+    "width": 3,
+    "height": 3,
+    "shapeless": false,
+    "ingredients": {
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-birch-ud",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:glass-plain",
+        "quantity": 1
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-birch",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true,
+        "toolDurabilityCost": 1,
+        "quantity": 1
+      }
+    },
+    "output": {
+      "type": "block",
+      "code": "game:door-sleek-windowed-birch",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "survivalcomplements:door-sleek-windowed-ebony",
+    "ingredientPattern": "LGP,LNP,LLS",
+    "width": 3,
+    "height": 3,
+    "shapeless": false,
+    "ingredients": {
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-ebony-ud",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:glass-plain",
+        "quantity": 1
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-ebony",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true,
+        "toolDurabilityCost": 1,
+        "quantity": 1
+      }
+    },
+    "output": {
+      "type": "block",
+      "code": "game:door-sleek-windowed-ebony",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "survivalcomplements:door-sleek-windowed-kapok",
+    "ingredientPattern": "LGP,LNP,LLS",
+    "width": 3,
+    "height": 3,
+    "shapeless": false,
+    "ingredients": {
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-kapok-ud",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:glass-plain",
+        "quantity": 1
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-kapok",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true,
+        "toolDurabilityCost": 1,
+        "quantity": 1
+      }
+    },
+    "output": {
+      "type": "block",
+      "code": "game:door-sleek-windowed-kapok",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "survivalcomplements:door-sleek-windowed-larch",
+    "ingredientPattern": "LGP,LNP,LLS",
+    "width": 3,
+    "height": 3,
+    "shapeless": false,
+    "ingredients": {
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-larch-ud",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:glass-plain",
+        "quantity": 1
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-larch",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true,
+        "toolDurabilityCost": 1,
+        "quantity": 1
+      }
+    },
+    "output": {
+      "type": "block",
+      "code": "game:door-sleek-windowed-larch",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "survivalcomplements:door-sleek-windowed-maple",
+    "ingredientPattern": "LGP,LNP,LLS",
+    "width": 3,
+    "height": 3,
+    "shapeless": false,
+    "ingredients": {
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-maple-ud",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:glass-plain",
+        "quantity": 1
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-maple",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true,
+        "toolDurabilityCost": 1,
+        "quantity": 1
+      }
+    },
+    "output": {
+      "type": "block",
+      "code": "game:door-sleek-windowed-maple",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "survivalcomplements:door-sleek-windowed-oak",
+    "ingredientPattern": "LGP,LNP,LLS",
+    "width": 3,
+    "height": 3,
+    "shapeless": false,
+    "ingredients": {
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-oak-ud",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:glass-plain",
+        "quantity": 1
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-oak",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true,
+        "toolDurabilityCost": 1,
+        "quantity": 1
+      }
+    },
+    "output": {
+      "type": "block",
+      "code": "game:door-sleek-windowed-oak",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "survivalcomplements:door-sleek-windowed-pine",
+    "ingredientPattern": "LGP,LNP,LLS",
+    "width": 3,
+    "height": 3,
+    "shapeless": false,
+    "ingredients": {
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-pine-ud",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:glass-plain",
+        "quantity": 1
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-pine",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true,
+        "toolDurabilityCost": 1,
+        "quantity": 1
+      }
+    },
+    "output": {
+      "type": "block",
+      "code": "game:door-sleek-windowed-pine",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "survivalcomplements:door-sleek-windowed-purpleheart",
+    "ingredientPattern": "LGP,LNP,LLS",
+    "width": 3,
+    "height": 3,
+    "shapeless": false,
+    "ingredients": {
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-purpleheart-ud",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:glass-plain",
+        "quantity": 1
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-purpleheart",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true,
+        "toolDurabilityCost": 1,
+        "quantity": 1
+      }
+    },
+    "output": {
+      "type": "block",
+      "code": "game:door-sleek-windowed-purpleheart",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "survivalcomplements:door-sleek-windowed-redwood",
+    "ingredientPattern": "LGP,LNP,LLS",
+    "width": 3,
+    "height": 3,
+    "shapeless": false,
+    "ingredients": {
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-redwood-ud",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:glass-plain",
+        "quantity": 1
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-redwood",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true,
+        "toolDurabilityCost": 1,
+        "quantity": 1
+      }
+    },
+    "output": {
+      "type": "block",
+      "code": "game:door-sleek-windowed-redwood",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "survivalcomplements:door-sleek-windowed-walnut",
+    "ingredientPattern": "LGP,LNP,LLS",
+    "width": 3,
+    "height": 3,
+    "shapeless": false,
+    "ingredients": {
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-walnut-ud",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:glass-plain",
+        "quantity": 1
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-walnut",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true,
+        "toolDurabilityCost": 1,
+        "quantity": 1
+      }
+    },
+    "output": {
+      "type": "block",
+      "code": "game:door-sleek-windowed-walnut",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "survivalcomplements:door-sleek-windowed-veryaged",
+    "ingredientPattern": "LGP,LNP,LLS",
+    "width": 3,
+    "height": 3,
+    "shapeless": false,
+    "ingredients": {
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-aged-ud",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:glass-plain",
+        "quantity": 1
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-veryaged",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saw-*",
+        "isTool": true,
+        "toolDurabilityCost": 1,
+        "quantity": 1
+      }
+    },
+    "output": {
+      "type": "block",
+      "code": "game:door-sleek-windowed-veryaged",
+      "quantity": 1
+    }
+  }
+]
+```
+
+</details>
+
+</details>
+
 <details><summary>金合欢木屋脊梁 · roofing-acacia</summary>
 
 **方案 1**
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 金合欢木木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
+| 投入 M | 金合欢木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 金合欢木屋脊梁<br><code>game:beam-ridge-acacia-free</code> | 1 | 未声明附加限制 |
 
@@ -33,7 +915,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 金合欢木木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
+| 投入 M | 金合欢木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 金合欢木屋脊梁<br><code>game:beam-ridge-acacia-free</code> | 1 | 未声明附加限制 |
 
@@ -51,7 +933,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 金合欢木木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
+| 投入 M | 金合欢木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 金合欢木屋脊梁<br><code>game:beam-ridge-acacia-free</code> | 1 | 未声明附加限制 |
 
@@ -69,7 +951,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 金合欢木木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
+| 投入 M | 金合欢木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 金合欢木屋脊梁<br><code>game:beam-ridge-acacia-free</code> | 1 | 未声明附加限制 |
 
@@ -87,7 +969,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 金合欢木木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
+| 投入 M | 金合欢木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 金合欢木屋脊梁<br><code>game:beam-ridge-acacia-free</code> | 1 | 未声明附加限制 |
 
@@ -105,7 +987,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 金合欢木木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
+| 投入 M | 金合欢木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 金合欢木屋脊梁<br><code>game:beam-ridge-acacia-free</code> | 1 | 未声明附加限制 |
 
@@ -123,7 +1005,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 金合欢木木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
+| 投入 M | 金合欢木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 金合欢木屋脊梁<br><code>game:beam-plane-acacia-free</code> | 1 | 未声明附加限制 |
 
@@ -141,7 +1023,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 金合欢木木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
+| 投入 M | 金合欢木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 金合欢木屋脊梁<br><code>game:beam-plane-acacia-free</code> | 1 | 未声明附加限制 |
 
@@ -159,7 +1041,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 金合欢木木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
+| 投入 M | 金合欢木材<br><code>game:plank-acacia</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 金合欢木屋脊梁<br><code>game:beam-plane-acacia-free</code> | 1 | 未声明附加限制 |
 
@@ -425,7 +1307,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 古木木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
+| 投入 M | 古木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 古木屋脊梁<br><code>game:beam-ridge-aged-free</code> | 1 | 未声明附加限制 |
 
@@ -443,7 +1325,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 古木木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
+| 投入 M | 古木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 古木屋脊梁<br><code>game:beam-ridge-aged-free</code> | 1 | 未声明附加限制 |
 
@@ -461,7 +1343,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 古木木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
+| 投入 M | 古木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 古木屋脊梁<br><code>game:beam-ridge-aged-free</code> | 1 | 未声明附加限制 |
 
@@ -479,7 +1361,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 古木木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
+| 投入 M | 古木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 古木屋脊梁<br><code>game:beam-ridge-aged-free</code> | 1 | 未声明附加限制 |
 
@@ -497,7 +1379,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 古木木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
+| 投入 M | 古木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 古木屋脊梁<br><code>game:beam-ridge-aged-free</code> | 1 | 未声明附加限制 |
 
@@ -515,7 +1397,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 古木木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
+| 投入 M | 古木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 古木屋脊梁<br><code>game:beam-ridge-aged-free</code> | 1 | 未声明附加限制 |
 
@@ -533,7 +1415,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 古木木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
+| 投入 M | 古木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 古木屋脊梁<br><code>game:beam-plane-aged-free</code> | 1 | 未声明附加限制 |
 
@@ -551,7 +1433,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 古木木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
+| 投入 M | 古木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 古木屋脊梁<br><code>game:beam-plane-aged-free</code> | 1 | 未声明附加限制 |
 
@@ -569,7 +1451,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 古木木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
+| 投入 M | 古木材<br><code>game:plank-aged</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 古木屋脊梁<br><code>game:beam-plane-aged-free</code> | 1 | 未声明附加限制 |
 
@@ -829,15 +1711,15 @@ __T
 
 </details>
 
-<details><summary>落羽杉屋脊梁、落羽杉木屋脊梁 · roofing-baldcypress</summary>
+<details><summary>落羽杉木屋脊梁 · roofing-baldcypress</summary>
 
 **方案 1**
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落羽杉木木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
+| 投入 M | 落羽杉木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
-| 产物 | 落羽杉屋脊梁<br><code>game:beam-ridge-baldcypress-free</code> | 1 | 未声明附加限制 |
+| 产物 | 落羽杉木屋脊梁<br><code>game:beam-ridge-baldcypress-free</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -853,9 +1735,9 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落羽杉木木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
+| 投入 M | 落羽杉木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
-| 产物 | 落羽杉屋脊梁<br><code>game:beam-ridge-baldcypress-free</code> | 1 | 未声明附加限制 |
+| 产物 | 落羽杉木屋脊梁<br><code>game:beam-ridge-baldcypress-free</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -871,9 +1753,9 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落羽杉木木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
+| 投入 M | 落羽杉木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
-| 产物 | 落羽杉屋脊梁<br><code>game:beam-ridge-baldcypress-free</code> | 1 | 未声明附加限制 |
+| 产物 | 落羽杉木屋脊梁<br><code>game:beam-ridge-baldcypress-free</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -889,9 +1771,9 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落羽杉木木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
+| 投入 M | 落羽杉木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
-| 产物 | 落羽杉屋脊梁<br><code>game:beam-ridge-baldcypress-free</code> | 1 | 未声明附加限制 |
+| 产物 | 落羽杉木屋脊梁<br><code>game:beam-ridge-baldcypress-free</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -907,9 +1789,9 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落羽杉木木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
+| 投入 M | 落羽杉木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
-| 产物 | 落羽杉屋脊梁<br><code>game:beam-ridge-baldcypress-free</code> | 1 | 未声明附加限制 |
+| 产物 | 落羽杉木屋脊梁<br><code>game:beam-ridge-baldcypress-free</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -925,9 +1807,9 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落羽杉木木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
+| 投入 M | 落羽杉木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
-| 产物 | 落羽杉屋脊梁<br><code>game:beam-ridge-baldcypress-free</code> | 1 | 未声明附加限制 |
+| 产物 | 落羽杉木屋脊梁<br><code>game:beam-ridge-baldcypress-free</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -943,7 +1825,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落羽杉木木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
+| 投入 M | 落羽杉木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 落羽杉木屋脊梁<br><code>game:beam-plane-baldcypress-free</code> | 1 | 未声明附加限制 |
 
@@ -961,7 +1843,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落羽杉木木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
+| 投入 M | 落羽杉木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 落羽杉木屋脊梁<br><code>game:beam-plane-baldcypress-free</code> | 1 | 未声明附加限制 |
 
@@ -979,7 +1861,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落羽杉木木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
+| 投入 M | 落羽杉木材<br><code>game:plank-baldcypress</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 落羽杉木屋脊梁<br><code>game:beam-plane-baldcypress-free</code> | 1 | 未声明附加限制 |
 
@@ -1655,7 +2537,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 桦木木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
+| 投入 M | 桦木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 桦木屋脊梁<br><code>game:beam-ridge-birch-free</code> | 1 | 未声明附加限制 |
 
@@ -1673,7 +2555,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 桦木木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
+| 投入 M | 桦木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 桦木屋脊梁<br><code>game:beam-ridge-birch-free</code> | 1 | 未声明附加限制 |
 
@@ -1691,7 +2573,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 桦木木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
+| 投入 M | 桦木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 桦木屋脊梁<br><code>game:beam-ridge-birch-free</code> | 1 | 未声明附加限制 |
 
@@ -1709,7 +2591,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 桦木木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
+| 投入 M | 桦木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 桦木屋脊梁<br><code>game:beam-ridge-birch-free</code> | 1 | 未声明附加限制 |
 
@@ -1727,7 +2609,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 桦木木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
+| 投入 M | 桦木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 桦木屋脊梁<br><code>game:beam-ridge-birch-free</code> | 1 | 未声明附加限制 |
 
@@ -1745,7 +2627,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 桦木木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
+| 投入 M | 桦木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 桦木屋脊梁<br><code>game:beam-ridge-birch-free</code> | 1 | 未声明附加限制 |
 
@@ -1763,7 +2645,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 桦木木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
+| 投入 M | 桦木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 桦木屋脊梁<br><code>game:beam-plane-birch-free</code> | 1 | 未声明附加限制 |
 
@@ -1781,7 +2663,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 桦木木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
+| 投入 M | 桦木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 桦木屋脊梁<br><code>game:beam-plane-birch-free</code> | 1 | 未声明附加限制 |
 
@@ -1799,7 +2681,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 桦木木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
+| 投入 M | 桦木材<br><code>game:plank-birch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 桦木屋脊梁<br><code>game:beam-plane-birch-free</code> | 1 | 未声明附加限制 |
 
@@ -3705,7 +4587,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 黑檀木木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
+| 投入 M | 黑檀木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 黑檀木屋脊梁<br><code>game:beam-ridge-ebony-free</code> | 1 | 未声明附加限制 |
 
@@ -3723,7 +4605,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 黑檀木木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
+| 投入 M | 黑檀木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 黑檀木屋脊梁<br><code>game:beam-ridge-ebony-free</code> | 1 | 未声明附加限制 |
 
@@ -3741,7 +4623,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 黑檀木木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
+| 投入 M | 黑檀木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 黑檀木屋脊梁<br><code>game:beam-ridge-ebony-free</code> | 1 | 未声明附加限制 |
 
@@ -3759,7 +4641,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 黑檀木木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
+| 投入 M | 黑檀木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 黑檀木屋脊梁<br><code>game:beam-ridge-ebony-free</code> | 1 | 未声明附加限制 |
 
@@ -3777,7 +4659,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 黑檀木木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
+| 投入 M | 黑檀木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 黑檀木屋脊梁<br><code>game:beam-ridge-ebony-free</code> | 1 | 未声明附加限制 |
 
@@ -3795,7 +4677,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 黑檀木木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
+| 投入 M | 黑檀木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 黑檀木屋脊梁<br><code>game:beam-ridge-ebony-free</code> | 1 | 未声明附加限制 |
 
@@ -3813,7 +4695,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 黑檀木木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
+| 投入 M | 黑檀木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 黑檀木屋脊梁<br><code>game:beam-plane-ebony-free</code> | 1 | 未声明附加限制 |
 
@@ -3831,7 +4713,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 黑檀木木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
+| 投入 M | 黑檀木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 黑檀木屋脊梁<br><code>game:beam-plane-ebony-free</code> | 1 | 未声明附加限制 |
 
@@ -3849,7 +4731,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 黑檀木木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
+| 投入 M | 黑檀木材<br><code>game:plank-ebony</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 黑檀木屋脊梁<br><code>game:beam-plane-ebony-free</code> | 1 | 未声明附加限制 |
 
@@ -4935,7 +5817,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 木棉木木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
+| 投入 M | 木棉木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 木棉木屋脊梁<br><code>game:beam-ridge-kapok-free</code> | 1 | 未声明附加限制 |
 
@@ -4953,7 +5835,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 木棉木木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
+| 投入 M | 木棉木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 木棉木屋脊梁<br><code>game:beam-ridge-kapok-free</code> | 1 | 未声明附加限制 |
 
@@ -4971,7 +5853,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 木棉木木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
+| 投入 M | 木棉木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 木棉木屋脊梁<br><code>game:beam-ridge-kapok-free</code> | 1 | 未声明附加限制 |
 
@@ -4989,7 +5871,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 木棉木木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
+| 投入 M | 木棉木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 木棉木屋脊梁<br><code>game:beam-ridge-kapok-free</code> | 1 | 未声明附加限制 |
 
@@ -5007,7 +5889,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 木棉木木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
+| 投入 M | 木棉木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 木棉木屋脊梁<br><code>game:beam-ridge-kapok-free</code> | 1 | 未声明附加限制 |
 
@@ -5025,7 +5907,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 木棉木木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
+| 投入 M | 木棉木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 木棉木屋脊梁<br><code>game:beam-ridge-kapok-free</code> | 1 | 未声明附加限制 |
 
@@ -5043,7 +5925,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 木棉木木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
+| 投入 M | 木棉木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 木棉木屋脊梁<br><code>game:beam-plane-kapok-free</code> | 1 | 未声明附加限制 |
 
@@ -5061,7 +5943,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 木棉木木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
+| 投入 M | 木棉木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 木棉木屋脊梁<br><code>game:beam-plane-kapok-free</code> | 1 | 未声明附加限制 |
 
@@ -5079,7 +5961,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 木棉木木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
+| 投入 M | 木棉木材<br><code>game:plank-kapok</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 木棉木屋脊梁<br><code>game:beam-plane-kapok-free</code> | 1 | 未声明附加限制 |
 
@@ -5345,7 +6227,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落叶松木木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
+| 投入 M | 落叶松木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 落叶松木屋脊梁<br><code>game:beam-ridge-larch-free</code> | 1 | 未声明附加限制 |
 
@@ -5363,7 +6245,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落叶松木木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
+| 投入 M | 落叶松木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 落叶松木屋脊梁<br><code>game:beam-ridge-larch-free</code> | 1 | 未声明附加限制 |
 
@@ -5381,7 +6263,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落叶松木木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
+| 投入 M | 落叶松木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 落叶松木屋脊梁<br><code>game:beam-ridge-larch-free</code> | 1 | 未声明附加限制 |
 
@@ -5399,7 +6281,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落叶松木木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
+| 投入 M | 落叶松木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 落叶松木屋脊梁<br><code>game:beam-ridge-larch-free</code> | 1 | 未声明附加限制 |
 
@@ -5417,7 +6299,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落叶松木木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
+| 投入 M | 落叶松木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 落叶松木屋脊梁<br><code>game:beam-ridge-larch-free</code> | 1 | 未声明附加限制 |
 
@@ -5435,7 +6317,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落叶松木木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
+| 投入 M | 落叶松木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 落叶松木屋脊梁<br><code>game:beam-ridge-larch-free</code> | 1 | 未声明附加限制 |
 
@@ -5453,7 +6335,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落叶松木木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
+| 投入 M | 落叶松木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 落叶松木屋脊梁<br><code>game:beam-plane-larch-free</code> | 1 | 未声明附加限制 |
 
@@ -5471,7 +6353,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落叶松木木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
+| 投入 M | 落叶松木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 落叶松木屋脊梁<br><code>game:beam-plane-larch-free</code> | 1 | 未声明附加限制 |
 
@@ -5489,7 +6371,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 落叶松木木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
+| 投入 M | 落叶松木材<br><code>game:plank-larch</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 落叶松木屋脊梁<br><code>game:beam-plane-larch-free</code> | 1 | 未声明附加限制 |
 
@@ -5755,7 +6637,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 枫木木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
+| 投入 M | 枫木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 枫木屋脊梁<br><code>game:beam-ridge-maple-free</code> | 1 | 未声明附加限制 |
 
@@ -5773,7 +6655,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 枫木木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
+| 投入 M | 枫木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 枫木屋脊梁<br><code>game:beam-ridge-maple-free</code> | 1 | 未声明附加限制 |
 
@@ -5791,7 +6673,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 枫木木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
+| 投入 M | 枫木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 枫木屋脊梁<br><code>game:beam-ridge-maple-free</code> | 1 | 未声明附加限制 |
 
@@ -5809,7 +6691,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 枫木木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
+| 投入 M | 枫木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 枫木屋脊梁<br><code>game:beam-ridge-maple-free</code> | 1 | 未声明附加限制 |
 
@@ -5827,7 +6709,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 枫木木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
+| 投入 M | 枫木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 枫木屋脊梁<br><code>game:beam-ridge-maple-free</code> | 1 | 未声明附加限制 |
 
@@ -5845,7 +6727,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 枫木木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
+| 投入 M | 枫木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 枫木屋脊梁<br><code>game:beam-ridge-maple-free</code> | 1 | 未声明附加限制 |
 
@@ -5863,7 +6745,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 枫木木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
+| 投入 M | 枫木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 枫木屋脊梁<br><code>game:beam-plane-maple-free</code> | 1 | 未声明附加限制 |
 
@@ -5881,7 +6763,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 枫木木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
+| 投入 M | 枫木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 枫木屋脊梁<br><code>game:beam-plane-maple-free</code> | 1 | 未声明附加限制 |
 
@@ -5899,7 +6781,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 枫木木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
+| 投入 M | 枫木材<br><code>game:plank-maple</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 枫木屋脊梁<br><code>game:beam-plane-maple-free</code> | 1 | 未声明附加限制 |
 
@@ -6165,7 +7047,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 橡木木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
+| 投入 M | 橡木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 橡木屋脊梁<br><code>game:beam-ridge-oak-free</code> | 1 | 未声明附加限制 |
 
@@ -6183,7 +7065,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 橡木木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
+| 投入 M | 橡木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 橡木屋脊梁<br><code>game:beam-ridge-oak-free</code> | 1 | 未声明附加限制 |
 
@@ -6201,7 +7083,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 橡木木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
+| 投入 M | 橡木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 橡木屋脊梁<br><code>game:beam-ridge-oak-free</code> | 1 | 未声明附加限制 |
 
@@ -6219,7 +7101,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 橡木木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
+| 投入 M | 橡木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 橡木屋脊梁<br><code>game:beam-ridge-oak-free</code> | 1 | 未声明附加限制 |
 
@@ -6237,7 +7119,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 橡木木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
+| 投入 M | 橡木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 橡木屋脊梁<br><code>game:beam-ridge-oak-free</code> | 1 | 未声明附加限制 |
 
@@ -6255,7 +7137,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 橡木木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
+| 投入 M | 橡木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 橡木屋脊梁<br><code>game:beam-ridge-oak-free</code> | 1 | 未声明附加限制 |
 
@@ -6273,7 +7155,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 橡木木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
+| 投入 M | 橡木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 橡木屋脊梁<br><code>game:beam-plane-oak-free</code> | 1 | 未声明附加限制 |
 
@@ -6291,7 +7173,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 橡木木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
+| 投入 M | 橡木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 橡木屋脊梁<br><code>game:beam-plane-oak-free</code> | 1 | 未声明附加限制 |
 
@@ -6309,7 +7191,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 橡木木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
+| 投入 M | 橡木材<br><code>game:plank-oak</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 橡木屋脊梁<br><code>game:beam-plane-oak-free</code> | 1 | 未声明附加限制 |
 
@@ -6985,7 +7867,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 松木木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
+| 投入 M | 松木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 松木屋脊梁<br><code>game:beam-ridge-pine-free</code> | 1 | 未声明附加限制 |
 
@@ -7003,7 +7885,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 松木木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
+| 投入 M | 松木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 松木屋脊梁<br><code>game:beam-ridge-pine-free</code> | 1 | 未声明附加限制 |
 
@@ -7021,7 +7903,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 松木木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
+| 投入 M | 松木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 松木屋脊梁<br><code>game:beam-ridge-pine-free</code> | 1 | 未声明附加限制 |
 
@@ -7039,7 +7921,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 松木木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
+| 投入 M | 松木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 松木屋脊梁<br><code>game:beam-ridge-pine-free</code> | 1 | 未声明附加限制 |
 
@@ -7057,7 +7939,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 松木木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
+| 投入 M | 松木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 松木屋脊梁<br><code>game:beam-ridge-pine-free</code> | 1 | 未声明附加限制 |
 
@@ -7075,7 +7957,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 松木木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
+| 投入 M | 松木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 松木屋脊梁<br><code>game:beam-ridge-pine-free</code> | 1 | 未声明附加限制 |
 
@@ -7093,7 +7975,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 松木木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
+| 投入 M | 松木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 松木屋脊梁<br><code>game:beam-plane-pine-free</code> | 1 | 未声明附加限制 |
 
@@ -7111,7 +7993,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 松木木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
+| 投入 M | 松木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 松木屋脊梁<br><code>game:beam-plane-pine-free</code> | 1 | 未声明附加限制 |
 
@@ -7129,7 +8011,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 松木木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
+| 投入 M | 松木材<br><code>game:plank-pine</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 松木屋脊梁<br><code>game:beam-plane-pine-free</code> | 1 | 未声明附加限制 |
 
@@ -7395,7 +8277,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 紫心木木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
+| 投入 M | 紫心木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 紫心木屋脊梁<br><code>game:beam-ridge-purpleheart-free</code> | 1 | 未声明附加限制 |
 
@@ -7413,7 +8295,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 紫心木木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
+| 投入 M | 紫心木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 紫心木屋脊梁<br><code>game:beam-ridge-purpleheart-free</code> | 1 | 未声明附加限制 |
 
@@ -7431,7 +8313,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 紫心木木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
+| 投入 M | 紫心木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 紫心木屋脊梁<br><code>game:beam-ridge-purpleheart-free</code> | 1 | 未声明附加限制 |
 
@@ -7449,7 +8331,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 紫心木木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
+| 投入 M | 紫心木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 紫心木屋脊梁<br><code>game:beam-ridge-purpleheart-free</code> | 1 | 未声明附加限制 |
 
@@ -7467,7 +8349,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 紫心木木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
+| 投入 M | 紫心木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 紫心木屋脊梁<br><code>game:beam-ridge-purpleheart-free</code> | 1 | 未声明附加限制 |
 
@@ -7485,7 +8367,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 紫心木木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
+| 投入 M | 紫心木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 紫心木屋脊梁<br><code>game:beam-ridge-purpleheart-free</code> | 1 | 未声明附加限制 |
 
@@ -7503,7 +8385,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 紫心木木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
+| 投入 M | 紫心木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 紫心木屋脊梁<br><code>game:beam-plane-purpleheart-free</code> | 1 | 未声明附加限制 |
 
@@ -7521,7 +8403,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 紫心木木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
+| 投入 M | 紫心木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 紫心木屋脊梁<br><code>game:beam-plane-purpleheart-free</code> | 1 | 未声明附加限制 |
 
@@ -7539,7 +8421,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 紫心木木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
+| 投入 M | 紫心木材<br><code>game:plank-purpleheart</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 紫心木屋脊梁<br><code>game:beam-plane-purpleheart-free</code> | 1 | 未声明附加限制 |
 
@@ -8215,7 +9097,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 红杉木木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
+| 投入 M | 红杉木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 红杉木屋脊梁<br><code>game:beam-ridge-redwood-free</code> | 1 | 未声明附加限制 |
 
@@ -8233,7 +9115,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 红杉木木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
+| 投入 M | 红杉木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 红杉木屋脊梁<br><code>game:beam-ridge-redwood-free</code> | 1 | 未声明附加限制 |
 
@@ -8251,7 +9133,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 红杉木木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
+| 投入 M | 红杉木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 红杉木屋脊梁<br><code>game:beam-ridge-redwood-free</code> | 1 | 未声明附加限制 |
 
@@ -8269,7 +9151,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 红杉木木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
+| 投入 M | 红杉木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 红杉木屋脊梁<br><code>game:beam-ridge-redwood-free</code> | 1 | 未声明附加限制 |
 
@@ -8287,7 +9169,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 红杉木木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
+| 投入 M | 红杉木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 红杉木屋脊梁<br><code>game:beam-ridge-redwood-free</code> | 1 | 未声明附加限制 |
 
@@ -8305,7 +9187,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 红杉木木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
+| 投入 M | 红杉木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 红杉木屋脊梁<br><code>game:beam-ridge-redwood-free</code> | 1 | 未声明附加限制 |
 
@@ -8323,7 +9205,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 红杉木木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
+| 投入 M | 红杉木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 红杉木屋脊梁<br><code>game:beam-plane-redwood-free</code> | 1 | 未声明附加限制 |
 
@@ -8341,7 +9223,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 红杉木木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
+| 投入 M | 红杉木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 红杉木屋脊梁<br><code>game:beam-plane-redwood-free</code> | 1 | 未声明附加限制 |
 
@@ -8359,7 +9241,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 红杉木木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
+| 投入 M | 红杉木材<br><code>game:plank-redwood</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 红杉木屋脊梁<br><code>game:beam-plane-redwood-free</code> | 1 | 未声明附加限制 |
 
@@ -9029,7 +9911,7 @@ __T
 
 </details>
 
-<details><summary>沙色陶瓷瓦片屋脊梁、沙色瓦片屋脊梁 · roofing-tanclay</summary>
+<details><summary>棕黑色瓦片屋脊梁、沙色瓦片屋脊梁 · roofing-tanclay</summary>
 
 **方案 1**
 
@@ -9037,7 +9919,7 @@ __T
 | --- | --- | --- | --- |
 | 投入 M | 沙色瓦片<br><code>game:shingle-burned-tan</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:chisel-*</code> | 1 | 工具；耐久消耗：1 |
-| 产物 | 沙色陶瓷瓦片屋脊梁<br><code>game:beam-ridge-tanclay-free</code> | 1 | 未声明附加限制 |
+| 产物 | 棕黑色瓦片屋脊梁<br><code>game:beam-ridge-tanclay-free</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -9055,7 +9937,7 @@ ___
 | --- | --- | --- | --- |
 | 投入 M | 沙色瓦片<br><code>game:shingle-burned-tan</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:chisel-*</code> | 1 | 工具；耐久消耗：1 |
-| 产物 | 沙色陶瓷瓦片屋脊梁<br><code>game:beam-ridge-tanclay-free</code> | 1 | 未声明附加限制 |
+| 产物 | 棕黑色瓦片屋脊梁<br><code>game:beam-ridge-tanclay-free</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -9073,7 +9955,7 @@ ___
 | --- | --- | --- | --- |
 | 投入 M | 沙色瓦片<br><code>game:shingle-burned-tan</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:chisel-*</code> | 1 | 工具；耐久消耗：1 |
-| 产物 | 沙色陶瓷瓦片屋脊梁<br><code>game:beam-ridge-tanclay-free</code> | 1 | 未声明附加限制 |
+| 产物 | 棕黑色瓦片屋脊梁<br><code>game:beam-ridge-tanclay-free</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -9091,7 +9973,7 @@ ___
 | --- | --- | --- | --- |
 | 投入 M | 沙色瓦片<br><code>game:shingle-burned-tan</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:chisel-*</code> | 1 | 工具；耐久消耗：1 |
-| 产物 | 沙色陶瓷瓦片屋脊梁<br><code>game:beam-ridge-tanclay-free</code> | 1 | 未声明附加限制 |
+| 产物 | 棕黑色瓦片屋脊梁<br><code>game:beam-ridge-tanclay-free</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -9109,7 +9991,7 @@ T__
 | --- | --- | --- | --- |
 | 投入 M | 沙色瓦片<br><code>game:shingle-burned-tan</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:chisel-*</code> | 1 | 工具；耐久消耗：1 |
-| 产物 | 沙色陶瓷瓦片屋脊梁<br><code>game:beam-ridge-tanclay-free</code> | 1 | 未声明附加限制 |
+| 产物 | 棕黑色瓦片屋脊梁<br><code>game:beam-ridge-tanclay-free</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -9127,7 +10009,7 @@ _T_
 | --- | --- | --- | --- |
 | 投入 M | 沙色瓦片<br><code>game:shingle-burned-tan</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:chisel-*</code> | 1 | 工具；耐久消耗：1 |
-| 产物 | 沙色陶瓷瓦片屋脊梁<br><code>game:beam-ridge-tanclay-free</code> | 1 | 未声明附加限制 |
+| 产物 | 棕黑色瓦片屋脊梁<br><code>game:beam-ridge-tanclay-free</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -9445,7 +10327,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 胡桃木木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
+| 投入 M | 胡桃木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 核桃木屋脊梁<br><code>game:beam-ridge-walnut-free</code> | 1 | 未声明附加限制 |
 
@@ -9463,7 +10345,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 胡桃木木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
+| 投入 M | 胡桃木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 核桃木屋脊梁<br><code>game:beam-ridge-walnut-free</code> | 1 | 未声明附加限制 |
 
@@ -9481,7 +10363,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 胡桃木木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
+| 投入 M | 胡桃木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 核桃木屋脊梁<br><code>game:beam-ridge-walnut-free</code> | 1 | 未声明附加限制 |
 
@@ -9499,7 +10381,7 @@ ___
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 胡桃木木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
+| 投入 M | 胡桃木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 核桃木屋脊梁<br><code>game:beam-ridge-walnut-free</code> | 1 | 未声明附加限制 |
 
@@ -9517,7 +10399,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 胡桃木木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
+| 投入 M | 胡桃木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 核桃木屋脊梁<br><code>game:beam-ridge-walnut-free</code> | 1 | 未声明附加限制 |
 
@@ -9535,7 +10417,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 胡桃木木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
+| 投入 M | 胡桃木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 核桃木屋脊梁<br><code>game:beam-ridge-walnut-free</code> | 1 | 未声明附加限制 |
 
@@ -9553,7 +10435,7 @@ __T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 胡桃木木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
+| 投入 M | 胡桃木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 胡桃木屋脊梁<br><code>game:beam-plane-walnut-free</code> | 1 | 未声明附加限制 |
 
@@ -9571,7 +10453,7 @@ T__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 胡桃木木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
+| 投入 M | 胡桃木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 胡桃木屋脊梁<br><code>game:beam-plane-walnut-free</code> | 1 | 未声明附加限制 |
 
@@ -9589,7 +10471,7 @@ _T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 M | 胡桃木木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
+| 投入 M | 胡桃木材<br><code>game:plank-walnut</code> | 1 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 1 | 工具；耐久消耗：1 |
 | 产物 | 胡桃木屋脊梁<br><code>game:beam-plane-walnut-free</code> | 1 | 未声明附加限制 |
 

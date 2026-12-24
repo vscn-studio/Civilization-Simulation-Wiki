@@ -232,7 +232,7 @@
 
 熔炼玻璃
 
-要熔炼玻璃，你需要用 [handbook://item-burnedbrick-fire] 火粘土砖建造一个或多个 [handbook://block-bloomerybase-north] 炼铁炉底座和 [handbook://block-bloomerychimney] 烟囱。
+要熔炼玻璃，你需要用 [handbook://block-bloomerybase-north] 火粘土砖建造一个或多个 [handbook://block-bloomerychimney] 炼铁炉底座和 [handbook://item-burnedbrick-fire] 烟囱。
 
 将玻璃混合料加入炼铁炉，填入足够的燃料并点燃。熔炼过程完成后，拆除炼铁炉并取出玻璃块。
 
@@ -398,7 +398,7 @@ P
 | 投入 C | 碎刚玉<br><code>em:crushed-ore-corundum</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 粉末状刚玉<br><code>em:powdered-ore-corundum</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 名称未汉化（见物品代码）<br><code>morecandles:waxblock</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 皮革<br><code>game:leather-normal-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 W | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 允许变体：['acacia', 'baldcypress', 'birch', 'ebony', 'kapok', 'larch', 'maple', 'oak', 'pine', 'purpleheart', 'redwood', 'walnut'] |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:polishingset-{wood}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -420,7 +420,7 @@ CLP
 | 投入 C | 碎刚玉<br><code>em:crushed-ore-corundum</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 粉末状刚玉<br><code>em:powdered-ore-corundum</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 名称未汉化（见物品代码）<br><code>morecandles:soyblock</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 皮革<br><code>game:leather-normal-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 W | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 允许变体：['acacia', 'baldcypress', 'birch', 'ebony', 'kapok', 'larch', 'maple', 'oak', 'pine', 'purpleheart', 'redwood', 'walnut'] |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:polishingset-{wood}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -3245,7 +3245,7 @@ HKV
 | 投入 C | 碎刚玉<br><code>em:crushed-ore-corundum</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 粉末状刚玉<br><code>em:powdered-ore-corundum</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 蜂蜡<br><code>game:beeswax</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 皮革<br><code>game:leather-normal-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 W | 变体材料（按代码匹配）<br><code>wildcrafttree:plank-*</code> | 未声明；按配方类型判定 | 允许变体：['banyan', 'bearnut', 'beech', 'bluemahoe', 'catalpa', 'cedar', 'chlorociboria', 'dalbergia', 'douglasfir', 'elm', 'empresstree', 'eucalyptus', 'ghostgum', 'ginkgo', 'guajacum', 'honeylocust', 'jacaranda', 'kauri', 'mahogany', 'ohia', 'poplar', 'redcedar', 'sal', 'satinash', 'saxaul', 'spruce', 'sycamore', 'tuja', 'umnini', 'willow', 'yew'] |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:polishingset-{wood}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -32635,7 +32635,7 @@ YY
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 变体材料（按代码匹配）<br><code>bricklayers:porcelainoillampempty-genie-fired-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 2 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 2 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:porcelainoillamp-{color}-white-up</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -53689,7 +53689,7 @@ LLL
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vesselcoloredlid-burnt-*</code> | 未声明；按配方类型判定 | 允许变体：['black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow', 'lavender', 'paleblue', 'palegreen', 'palered', 'peach', 'sunflower', 'white'] |
 | 投入 R | 变体材料（按代码匹配）<br><code>bricklayers:vesselcoloredring-burnt-*</code> | 未声明；按配方类型判定 | 允许变体：['black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow', 'lavender', 'paleblue', 'palegreen', 'palered', 'peach', 'sunflower', 'white'] |
 | 投入 B | 变体材料（按代码匹配）<br><code>bricklayers:vesselcoloredbase-burnt-*</code> | 未声明；按配方类型判定 | 允许变体：['black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow', 'lavender', 'paleblue', 'palegreen', 'palered', 'peach', 'sunflower', 'white'] |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:storagevesselcolored-burnt-{color}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：3。
@@ -55200,7 +55200,7 @@ TTT
 | 投入 C | 碎刚玉<br><code>em:crushed-ore-corundum</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 粉末状刚玉<br><code>em:powdered-ore-corundum</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 蜂蜡<br><code>game:beeswax</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 皮革<br><code>game:leather-normal-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 W | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 允许变体：['acacia', 'baldcypress', 'birch', 'ebony', 'kapok', 'larch', 'maple', 'oak', 'pine', 'purpleheart', 'redwood', 'walnut'] |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:polishingset-{wood}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -55318,7 +55318,7 @@ L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：10 |
-| 投入 L | 盛有餐点的瓷碗（薰衣草紫）<br><code>bricklayers:porcelainbowl-meal-lavender-*</code> | 未声明；按配方类型判定 | 允许变体：['white'] |
+| 投入 L | 盛有{0}的瓷碗（薰衣草紫）<br><code>bricklayers:porcelainbowl-meal-lavender-*</code> | 未声明；按配方类型判定 | 允许变体：['white'] |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:porcelainbowl-burnt-lavender-{inside}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
@@ -55335,7 +55335,7 @@ L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：10 |
-| 投入 L | 盛有餐点的瓷碗（天蓝色）<br><code>bricklayers:porcelainbowl-meal-paleblue-*</code> | 未声明；按配方类型判定 | 允许变体：['white'] |
+| 投入 L | 盛有{0}的瓷碗（天蓝色）<br><code>bricklayers:porcelainbowl-meal-paleblue-*</code> | 未声明；按配方类型判定 | 允许变体：['white'] |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:porcelainbowl-burnt-paleblue-{inside}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
@@ -55352,7 +55352,7 @@ L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：10 |
-| 投入 L | 盛有餐点的瓷碗（薄荷绿）<br><code>bricklayers:porcelainbowl-meal-palegreen-*</code> | 未声明；按配方类型判定 | 允许变体：['white'] |
+| 投入 L | 盛有{0}的瓷碗（薄荷绿）<br><code>bricklayers:porcelainbowl-meal-palegreen-*</code> | 未声明；按配方类型判定 | 允许变体：['white'] |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:porcelainbowl-burnt-palegreen-{inside}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
@@ -55369,7 +55369,7 @@ L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：10 |
-| 投入 L | 盛有餐点的瓷碗（玫瑰红）<br><code>bricklayers:porcelainbowl-meal-palered-*</code> | 未声明；按配方类型判定 | 允许变体：['white'] |
+| 投入 L | 盛有{0}的瓷碗（玫瑰红）<br><code>bricklayers:porcelainbowl-meal-palered-*</code> | 未声明；按配方类型判定 | 允许变体：['white'] |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:porcelainbowl-burnt-palered-{inside}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
@@ -55386,7 +55386,7 @@ L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：10 |
-| 投入 L | 盛有餐点的瓷碗（向日葵黄）<br><code>bricklayers:porcelainbowl-meal-sunflower-*</code> | 未声明；按配方类型判定 | 允许变体：['white'] |
+| 投入 L | 盛有{0}的瓷碗（向日葵黄）<br><code>bricklayers:porcelainbowl-meal-sunflower-*</code> | 未声明；按配方类型判定 | 允许变体：['white'] |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:porcelainbowl-burnt-sunflower-{inside}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
@@ -55403,7 +55403,7 @@ L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：10 |
-| 投入 L | 盛有餐点的瓷碗（雪白）<br><code>bricklayers:porcelainbowl-meal-white-*</code> | 未声明；按配方类型判定 | 允许变体：['white'] |
+| 投入 L | 盛有{0}的瓷碗（雪白）<br><code>bricklayers:porcelainbowl-meal-white-*</code> | 未声明；按配方类型判定 | 允许变体：['white'] |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:porcelainbowl-burnt-white-{inside}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
@@ -57197,7 +57197,7 @@ S
 
 </details>
 
-<details><summary>浅色泥砖、深色泥砖 · slab_mudbrick_to_block</summary>
+<details><summary>浅色耐火泥砖、深色耐火泥砖 · slab_mudbrick_to_block</summary>
 
 **方案 1**
 
@@ -57205,7 +57205,7 @@ S
 | --- | --- | --- | --- |
 | 投入 C | 变体材料（按代码匹配）<br><code>game:clay-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 名称未汉化（见物品代码）<br><code>game:mudbrickslab-light-down-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 浅色泥砖<br><code>game:mudbrick-light</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 浅色耐火泥砖<br><code>game:mudbrick-light</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
 
@@ -57223,7 +57223,7 @@ S
 | --- | --- | --- | --- |
 | 投入 C | 变体材料（按代码匹配）<br><code>game:clay-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 名称未汉化（见物品代码）<br><code>game:mudbrickslab-dark-down-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 深色泥砖<br><code>game:mudbrick-dark</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 深色耐火泥砖<br><code>game:mudbrick-dark</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
 
@@ -57768,7 +57768,7 @@ JB
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['blue', 'black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow'] |
 | 投入 B | 黏土缸（蓝灰色）<br><code>bricklayers:vatplantersmall-fired-blue</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-blue-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -57787,7 +57787,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['blue', 'black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow'] |
 | 投入 B | 黏土缸（黑色）<br><code>bricklayers:vatplantersmall-fired-black</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-black-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -57806,7 +57806,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['blue', 'black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow'] |
 | 投入 B | 黏土缸（蓝色）<br><code>bricklayers:vatplantersmall-fired-blurple</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-blurple-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -57825,7 +57825,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['blue', 'black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow'] |
 | 投入 B | 黏土缸（褐色）<br><code>bricklayers:vatplantersmall-fired-brown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-brown-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -57844,7 +57844,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['blue', 'black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow'] |
 | 投入 B | 黏土缸（深灰色）<br><code>bricklayers:vatplantersmall-fired-darkgrey</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-darkgrey-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -57863,7 +57863,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['blue', 'black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow'] |
 | 投入 B | 黏土缸（耐火黏土）<br><code>bricklayers:vatplantersmall-fired-fire</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-fire-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -57882,7 +57882,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['blue', 'black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow'] |
 | 投入 B | 黏土缸（绿色）<br><code>bricklayers:vatplantersmall-fired-green</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-green-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -57901,7 +57901,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['blue', 'black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow'] |
 | 投入 B | 黏土缸（孔雀石）<br><code>bricklayers:vatplantersmall-fired-malachite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-malachite-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -57920,7 +57920,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['blue', 'black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow'] |
 | 投入 B | 黏土缸（橙色）<br><code>bricklayers:vatplantersmall-fired-orange</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-orange-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -57939,7 +57939,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['blue', 'black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow'] |
 | 投入 B | 黏土缸（粉红色）<br><code>bricklayers:vatplantersmall-fired-pink</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-pink-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -57958,7 +57958,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['blue', 'black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow'] |
 | 投入 B | 黏土缸（紫色）<br><code>bricklayers:vatplantersmall-fired-purple</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-purple-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -57977,7 +57977,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['blue', 'black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow'] |
 | 投入 B | 黏土缸（红色）<br><code>bricklayers:vatplantersmall-fired-red</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-red-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -57996,7 +57996,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['blue', 'black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow'] |
 | 投入 B | 黏土缸（浅色）<br><code>bricklayers:vatplantersmall-fired-light</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-light-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -58015,7 +58015,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['blue', 'black', 'blurple', 'brown', 'darkgrey', 'fire', 'green', 'malachite', 'orange', 'pink', 'purple', 'red', 'light', 'yellow'] |
 | 投入 B | 黏土缸（黄色）<br><code>bricklayers:vatplantersmall-fired-yellow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-yellow-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -59448,7 +59448,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['lavender', 'paleblue', 'palegreen', 'palered', 'peach', 'sunflower', 'white'] |
 | 投入 B | 瓷缸（淡紫色）<br><code>bricklayers:vatplantersmall-fired-lavender</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-lavender-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -59467,7 +59467,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['lavender', 'paleblue', 'palegreen', 'palered', 'peach', 'sunflower', 'white'] |
 | 投入 B | 瓷缸（天蓝色）<br><code>bricklayers:vatplantersmall-fired-paleblue</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-paleblue-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -59486,7 +59486,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['lavender', 'paleblue', 'palegreen', 'palered', 'peach', 'sunflower', 'white'] |
 | 投入 B | 瓷缸（薄荷绿）<br><code>bricklayers:vatplantersmall-fired-palegreen</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-palegreen-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -59505,7 +59505,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['lavender', 'paleblue', 'palegreen', 'palered', 'peach', 'sunflower', 'white'] |
 | 投入 B | 瓷缸（玫瑰红）<br><code>bricklayers:vatplantersmall-fired-palered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-palered-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -59524,7 +59524,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['lavender', 'paleblue', 'palegreen', 'palered', 'peach', 'sunflower', 'white'] |
 | 投入 B | 瓷缸（桃红色）<br><code>bricklayers:vatplantersmall-fired-peach</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-peach-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -59543,7 +59543,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['lavender', 'paleblue', 'palegreen', 'palered', 'peach', 'sunflower', 'white'] |
 | 投入 B | 瓷缸（向日葵黄）<br><code>bricklayers:vatplantersmall-fired-sunflower</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-sunflower-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -59562,7 +59562,7 @@ B
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>bricklayers:vatlidcolored-burnt-spouted-*</code> | 未声明；按配方类型判定 | 允许变体：['lavender', 'paleblue', 'palegreen', 'palered', 'peach', 'sunflower', 'white'] |
 | 投入 B | 瓷缸（雪白）<br><code>bricklayers:vatplantersmall-fired-white</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>bricklayers:vatliquidsmall-white-{lid}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。

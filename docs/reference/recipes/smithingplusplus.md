@@ -16,7 +16,7 @@
 
 允许使用 [handbook://item-metalbit-copper] 金属碎块和天然金属粒锻造，包括 [handbook://item-nugget-nativecopper] 自然铜、 [handbook://item-nugget-nativesilver] 自然银和 [handbook://item-nugget-nativegold] 自然金。安装 [https://mods.vintagestory.at/show/mod/8054] 地质扩展后，还支持 [handbook://item-nugget-nativeplatinum] 自然铂。
 
-手持烧热的金属碎块，按住shift点击 [handbooksearch://anvil] 铁砧即可锻造，操作与使用 [handbook://item-ingot-copper] 金属锭相同。与原版金属锭一样，碎块须加热至可加工温度以上（通常为熔点的一半）。可将碎块放入 [handbook://block-firepit-lit] 篝火上的 [handbook://block-crucible-burned] 坩埚中加热，并在开始熔化前取出。建议使用 [handbook://item-firewood] 木柴或 [handbook://block-peatbrick] 泥炭等燃烧温度较低的燃料。
+手持烧热的金属碎块，按住shift点击 [handbooksearch://anvil] 铁砧即可锻造，操作与使用 [handbook://item-ingot-copper] 金属锭相同。与原版金属锭一样，碎块须加热至可加工温度以上（通常为熔点的一半）。可将碎块放入 [handbook://block-crucible-burned] 篝火上的 [handbook://block-firepit-lit] 坩埚中加热，并在开始熔化前取出。建议使用 [handbook://item-firewood] 木柴或 [handbook://block-peatbrick] 泥炭等燃烧温度较低的燃料。
 
 可分别配置是否允许用碎块补充已有加工件，以及开始新的锻造项目。
 

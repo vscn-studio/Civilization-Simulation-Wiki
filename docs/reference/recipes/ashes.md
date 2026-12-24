@@ -111,7 +111,7 @@ A
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 1 | 烧碱液<br><code>em:causticsodaportion</code> | 1 升 | 未声明附加限制 |
-| 投入 2 | 熬制的脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 2 | 炼制脂肪块<br><code>game:fat-rendered</code> | 1 | 未声明附加限制 |
 | 产物 | 碱液皂块<br><code>soapandlyecontinued:soapbar-lye</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：24。

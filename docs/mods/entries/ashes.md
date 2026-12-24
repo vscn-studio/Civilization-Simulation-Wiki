@@ -5,7 +5,9 @@
 | --- | --- |
 | 模组名称 | Valley of Ashes |
 | 模组 ID | <code>ashes</code> |
-| 模组版本 | 1.5.1 |
+| 模组版本 | 1.5.2 |
+| 声明运行端 | 未单独声明 |
+| 声明依赖 | 游戏本体 1.22.3、原版生存 1.22.3、[扩展材料](/mods/entries/em) 3.8.0 |
 | 玩法分类 | 建筑、工业与工艺 |
 
 ## 使用教程 {#guide}
@@ -22,7 +24,7 @@
 
 | 字段 | 类型 | 声明默认值 | 范围／选项 | 说明 |
 | --- | --- | --- | --- | --- |
-| <code>enable_potash_crafting</code> | boolean | <code>false</code> | — | 启用从潮湿木灰中制作草木灰的功能 |
+| <code>enable_potash_crafting</code> | boolean | <code>false</code> | — | 开启后，可将湿木灰烘干制成钾肥。 |
 
 ### 包内配置资源
 
@@ -38,7 +40,7 @@
 
 ## 聊天指令 {#commands}
 
-此版本未注册独立聊天指令。
+本站暂未收录独立指令。可在游戏内输入 `/help` 或 `.help` 核对。
 
 [配方与游戏内手册](/reference/recipes/ashes)
 

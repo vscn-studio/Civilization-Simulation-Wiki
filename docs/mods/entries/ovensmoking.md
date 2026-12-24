@@ -6,6 +6,8 @@
 | 模组名称 | Oven Smoking Racks |
 | 模组 ID | <code>ovensmoking</code> |
 | 模组版本 | 1.2.0 |
+| 声明运行端 | 通用 |
+| 声明依赖 | 游戏本体、[屠宰与肉类加工](/mods/entries/butchering)、[石砌烤炉](/mods/entries/stonebakeoven) |
 | 玩法分类 | 农业、饮食与卫生 |
 
 ## 使用教程 {#guide}
@@ -18,7 +20,7 @@
 
 ## 聊天指令 {#commands}
 
-此版本未注册独立聊天指令。
+本站暂未收录独立指令。可在游戏内输入 `/help` 或 `.help` 核对。
 
 [返回模组清单](/mods/)
 <!-- generated:end -->

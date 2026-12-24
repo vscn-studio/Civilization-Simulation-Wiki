@@ -180,7 +180,7 @@
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
 | 产物 | 熬炼脂肪小块<br><code>hideracks:fat-chunk</code> | 4 | 未声明附加限制 |
 
@@ -196,7 +196,7 @@ FT
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 T | 变体材料（按代码匹配）<br><code>game:cleaver-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
 | 产物 | 熬炼脂肪小块<br><code>hideracks:fat-chunk</code> | 4 | 未声明附加限制 |
 

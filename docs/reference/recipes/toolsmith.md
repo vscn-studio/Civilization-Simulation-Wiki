@@ -638,7 +638,7 @@ KC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 L | 深蓝皮革<br><code>tailorsdelight:leather-darkblue</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 L | 名称未汉化（见物品代码）<br><code>tailorsdelight:leather-darkblue</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -653,7 +653,7 @@ KL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 L | 深棕皮革<br><code>tailorsdelight:leather-darkbrown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 L | 名称未汉化（见物品代码）<br><code>tailorsdelight:leather-darkbrown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -668,7 +668,7 @@ KL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 L | 深绿皮革<br><code>tailorsdelight:leather-darkgreen</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 L | 名称未汉化（见物品代码）<br><code>tailorsdelight:leather-darkgreen</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -683,7 +683,7 @@ KL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 L | 深红皮革<br><code>tailorsdelight:leather-darkred</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 L | 名称未汉化（见物品代码）<br><code>tailorsdelight:leather-darkred</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -698,7 +698,7 @@ KL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 L | 纳迪安皮革<br><code>tailorsdelight:leather-nadiyan</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 L | 名称未汉化（见物品代码）<br><code>tailorsdelight:leather-nadiyan</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。

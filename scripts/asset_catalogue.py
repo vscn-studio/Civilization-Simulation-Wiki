@@ -5,7 +5,7 @@ import collections, hashlib, html, itertools, json, os, re, subprocess, zipfile
 from functools import lru_cache
 from pathlib import Path
 from wiki_content import write_generated, prune_generated
-from public_content import public_food_data
+from public_content import public_food_data, pack_handbook
 from recipe_presentation import display_name, recipe_summary
 from nutrition_catalogue import build_catalogue, expand_variants, compact_catalogue
 from site_catalogue import GROUPS
@@ -89,6 +89,8 @@ def plain_rich(text):
     return html.unescape(re.sub('<[^>]+>','',text))
 
 def main():
+    from progression import generate
+    generate(MANIFEST, PACK)
     raw=[]
     for f in sorted((GAME/'assets').rglob('*.json')):
         name='assets/'+f.relative_to(GAME/'assets').as_posix()
@@ -139,6 +141,8 @@ def main():
                 if not isinstance(page,dict): continue
                 title=translated(page.get('title',page.get('pageCode',path)),domain,langs)
                 body=translated(page.get('text',''),domain,langs)
+                if slug == 'vsslssmod':
+                    body = pack_handbook(body, {e['slug']: e['version'] for e in MANIFEST})
                 manuals[slug].append(dict(title=title,body=plain_rich(body),file=path,page=page))
         if '/patches/' in path:
             for pointer,value in walk(data):

@@ -6,6 +6,8 @@
 | 模组名称 | Algernons Terrain Sampler |
 | 模组 ID | <code>algernonsterrainsampler</code> |
 | 模组版本 | 1.3.0 |
+| 声明运行端 | 通用 |
+| 声明依赖 | 游戏本体 1.22.0 |
 | 玩法分类 | 依赖、兼容与管理工具 |
 
 ## 使用教程 {#guide}

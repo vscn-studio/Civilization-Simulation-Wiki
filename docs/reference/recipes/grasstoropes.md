@@ -662,7 +662,7 @@ CCC
 
 </details>
 
-<details><summary>马尾草亚麻布膏药、蜂蜜硫磺芦苇膏药 · poultice</summary>
+<details><summary>马尾草芦苇膏药、蜂蜜硫磺芦苇膏药 · poultice</summary>
 
 **方案 1**
 
@@ -670,7 +670,7 @@ CCC
 | --- | --- | --- | --- |
 | 投入 B | 名称未汉化（见物品代码）<br><code>game:flower-horsetail-free</code> | 4 | 未声明附加限制 |
 | 投入 H | 干草捆<br><code>grasstoropes:grassbundle</code> | 2 | 未声明附加限制 |
-| 产物 | 马尾草亚麻布膏药<br><code>game:poultice-reed-horsetail</code> | 4 | 未声明附加限制 |
+| 产物 | 马尾草芦苇膏药<br><code>game:poultice-reed-horsetail</code> | 4 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 

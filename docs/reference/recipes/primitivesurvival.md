@@ -52,7 +52,7 @@
 
 食物加工
 
-在树枝或石块下搜寻（右键）可捕获 [handbook://item-primitivesurvival:earthworm] 蚯蚓。蚯蚓用途多样：直接食用补充蛋白质、作为鱼饵、放置在肥沃土壤上改善耕地，或放入土洞生成 [handbook://item-primitivesurvival:earthwormcastings] 蚯蚓粪作为肥料。
+在树枝或石块下搜寻（右键）可捕获 [handbook://item-primitivesurvival:nightcrawler] 夜行蚯蚓。夜行蚯蚓用途多样：直接食用补充蛋白质、作为鱼饵、放置在肥沃土壤上改善耕地，或放入土洞生成 [handbook://item-primitivesurvival:earthwormcastings] 蚯蚓粪作为肥料。
 
 将红肉或野味切块制成 [handbook://item-primitivesurvival:jerky-redmeat-raw] 生红肉干或 [handbook://item-primitivesurvival:jerky-bushmeat-raw] 生野味干。需等待风干后食用（也可直接烹饪）。
 
@@ -2300,7 +2300,7 @@ S
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 野生藤蔓<br><code>game:wildvine-section-*</code> | 1 | 未声明附加限制 |
+| 投入 W | 藤蔓<br><code>game:wildvine-section-*</code> | 1 | 未声明附加限制 |
 | 产物 | 绳索<br><code>primitivesurvival:cordage</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
@@ -2316,7 +2316,7 @@ W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 野生藤蔓尖<br><code>game:wildvine-end-*</code> | 1 | 未声明附加限制 |
+| 投入 W | 藤蔓尖<br><code>game:wildvine-end-*</code> | 1 | 未声明附加限制 |
 | 产物 | 绳索<br><code>primitivesurvival:cordage</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -2333,7 +2333,7 @@ W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 野生藤蔓（热带）<br><code>game:wildvine-tropical-section-*</code> | 1 | 未声明附加限制 |
+| 投入 W | 野生藤蔓(热带)<br><code>game:wildvine-tropical-section-*</code> | 1 | 未声明附加限制 |
 | 产物 | 绳索<br><code>primitivesurvival:cordage</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
@@ -2349,7 +2349,7 @@ W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 野生藤尖（热带）<br><code>game:wildvine-tropical-end-*</code> | 1 | 未声明附加限制 |
+| 投入 W | 野生藤蔓尖(热带)<br><code>game:wildvine-tropical-end-*</code> | 1 | 未声明附加限制 |
 | 产物 | 绳索<br><code>primitivesurvival:cordage</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -3721,7 +3721,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 H | 生鱼<br><code>game:fish-raw</code> | 4 | 未声明附加限制 |
+| 投入 H | 生鱼片<br><code>game:fish-raw</code> | 4 | 未声明附加限制 |
 | 投入 S | 盐<br><code>game:salt</code> | 1 | 未声明附加限制 |
 | 产物 | 鱼肉干（生）<br><code>primitivesurvival:jerky-fish-raw</code> | 16 | 未声明附加限制 |
 

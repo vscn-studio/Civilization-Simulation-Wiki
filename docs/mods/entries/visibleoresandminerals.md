@@ -6,6 +6,8 @@
 | 模组名称 | Visible Ores and Minerals |
 | 模组 ID | <code>visibleoresandminerals</code> |
 | 模组版本 | 1.4.3 |
+| 声明运行端 | 未单独声明 |
+| 声明依赖 | 未列出 |
 | 玩法分类 | 世界、气候与环境 |
 
 ## 使用教程 {#guide}
@@ -18,7 +20,7 @@
 
 ## 聊天指令 {#commands}
 
-此版本未注册独立聊天指令。
+本站暂未收录独立指令。可在游戏内输入 `/help` 或 `.help` 核对。
 
 [返回模组清单](/mods/)
 <!-- generated:end -->

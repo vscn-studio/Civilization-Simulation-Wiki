@@ -6,13 +6,13 @@
 
 ## 文明模拟
 
-`ModConfig/SeraphCivilizationSimulation.json` 为主配置，`SeraphCivilizationLoreRestrictions.json` 为传说限制。主配置可通过管理员界面或 `/vsscsmod reload config` 应用；传说限制需重启。旧版 `VscnCivilizationSimulation.json` 和 `VscnCivilizationLoreRestrictions.json` 仅在对应新文件不存在时迁移。详细默认样例见[文明配置](/admin/civilization-config)。
+`ModConfig/SeraphCivilizationSimulation.json` 为主配置，`SeraphCivilizationLoreRestrictions.json` 为传说限制。主配置可通过管理员界面或 `/vsscsmod reload config` 应用；传说限制需重启。详细默认样例见[文明配置](/admin/civilization-config)。
 
 出生聚落坐标与分配保存在世界状态中，重载配置不会重新生成；部落、领地和生命也属于世界存档，删除配置不会重置。公告和教程分别保存在 `ModData/vscncs-content/worlds/<世界标识哈希>/` 下。
 
 ## 文明补丁
 
-`ModConfig/vsscpmod-privacy.json` 控制时间、坐标、调试及相关查询限制；修改后运行 `/vsscpmod info reload`。`vsscpmod-quarry-carry.json` 在启用石板兼容时生成，修改后重启。各字段默认值参见[兼容补丁](/guide/patches)。旧 BodyPhys 迁移备份位于 `ModData/vsscpmod-bodyphys-backups/`。
+`ModConfig/vsscpmod-privacy.json` 控制时间、坐标、调试及相关查询限制，修改后运行 `/vsscpmod info reload`。石板由 [Carry On](/mods/entries/carryon#settings) 管理搬运消耗。
 
 ## 生存模拟
 

@@ -13,7 +13,7 @@
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 P | 橡木木材<br><code>game:plank-oak</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 P | 橡木材<br><code>game:plank-oak</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 铁钉子和垫片<br><code>game:metalnailsandstrips-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 马辕<br><code>vsscpmod:carriageshaft</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 

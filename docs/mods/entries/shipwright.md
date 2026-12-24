@@ -6,6 +6,8 @@
 | 模组名称 | Shipwright: Vessels of Distant Shores |
 | 模组 ID | <code>shipwright</code> |
 | 模组版本 | 1.5.1 |
+| 声明运行端 | 通用 |
+| 声明依赖 | 游戏本体 1.22.0 |
 | 玩法分类 | 交通、地图与搬运 |
 
 ## 使用教程 {#guide}

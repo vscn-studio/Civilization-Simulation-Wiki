@@ -20,10 +20,10 @@
 | 目的 | 在现有文件中改哪一项 | 如何生效和验证 |
 | --- | --- | --- |
 | 允许单人创建部落 | `SeraphCivilizationSimulation.json` 中将 `Tribes.AllowSoloCreation` 设为 `true` | 管理员执行 `/vsscsmod reload config`，再用 `/vsscsmod tribe solo status` 查询。 |
-| 调整地图拼接上限 | 同一文件中将 `PaperMaps.MaxSheets` 设为 `25`，允许范围 2～256 | 重载文明主配置，使用纸质地图检查张数限制。 |
+| 调整附近科技补记 | `vssttmod.json` 的 `BlocksPerPlayerPerTick`，范围 0～512 | 重启后走近领地内已有设施，按 N 查看记录。设为 0 只停用走近补记。 |
 | 改变游戏时间的可见性 | `vsscpmod-privacy.json` 的 `HideTime` 控制时间显示 | 管理员在游戏内执行 `/vsscpmod info reload`，用普通玩家窗口检查。 |
 | 允许背箱 | `CarryOnConfig.json` 的 `CarryablesOnBack.Chest` 控制箱子可否背负 | 执行 `/carryon-reload`，用空箱试举、试背。 |
-| 修改离线保鲜或气味规则 | `offlinenospoil.json` 的 `ProtectPlayerInventory`。`SmokeScentConfig.json` 的 `RepelEnabled` | 分别执行 `/offlinenospoil reload` 或 `/smokescent reload`，观察离线食品或篝火旁的动物。 |
+| 修改离线保鲜 | `offlinenospoil.json` 的 `PlayerInventorySpoilMultiplier` 与 `ContainerSpoilMultiplier` | 执行 `/offlinenospoil reload`，比较背包与受保护容器内相同食物的腐败进度。 |
 | 调整饮水份量 | `vsslssmod.Server.json` 中 `DrinkServingL` 的单位为升，允许 0.01～1 | 重启服务端，对水源按住 Shift＋右键，从角色面板检查本次饮水。 |
 | 改变性能面板的位置 | 本机输入 `.komet`，或调整 `komet-hud.json` 的 `Corner` | 在本机设置中保存，显示面板查看位置。 |
 

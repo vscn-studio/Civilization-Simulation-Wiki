@@ -6,6 +6,8 @@
 | 模组名称 | VSInstrumentsRedux |
 | 模组 ID | <code>vsinstrumentsredux</code> |
 | 模组版本 | 2.3.0 |
+| 声明运行端 | 未单独声明 |
+| 声明依赖 | 游戏本体 1.22.0 |
 | 玩法分类 | 交易、社交与创作 |
 
 ## 使用教程 {#guide}

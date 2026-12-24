@@ -5,12 +5,14 @@
 | --- | --- |
 | 模组名称 | Seraph Civilization Patches |
 | 模组 ID | <code>vsscpmod</code> |
-| 模组版本 | 1.0.4 |
+| 模组版本 | 1.0.18 |
+| 声明运行端 | 通用 |
+| 声明依赖 | 游戏本体 1.22.3 |
 | 玩法分类 | 三个核心模组 |
 
 ## 使用教程 {#guide}
 
-给成年马装马辕后可牵引宽车或窄车。搬运石板时先看所含岩石块数，重石板可用铁链捆好后双手空手牵引。具体操作见下方兼容补丁教程。
+石板用 Carry On 搬运，移速和饥饿消耗跟随搬运配置。给成年马装马辕后可挂宽车或窄车。[马辕与晾晒架](/guide/patches)
 
 ## 配置教程 {#settings}
 
@@ -19,7 +21,6 @@
 | 文件 | 使用端 | 修改与验证 |
 | --- | --- | --- |
 | [vsscpmod-privacy.json](/reference/configs/316dfa50d60d) | 服务端 | 编辑 HideTime、HideCoordinates 等开关后由管理员在游戏中执行 /vsscpmod info reload，再用 info status 核对。 |
-| [vsscpmod-quarry-carry.json](/reference/configs/66ce5124cc2e) | 服务端 | 按岩石块数设减速及停止门槛，重启服务端，再背负一块已知容量的石板测试移动。 |
 
 ## 聊天指令 {#commands}
 
@@ -37,6 +38,8 @@
 | <code>.vsscpmod inventory start</code> | 客户端 | 开始记录本机库存交互，最长 30 秒。 | <code>.vsscpmod inventory start</code> |
 | <code>.vsscpmod inventory stop</code> | 客户端 | 提前结束本次库存交互诊断。 | <code>.vsscpmod inventory stop</code> |
 | <code>/vsscpmod info</code> | controlserver，游戏内玩家 | 查看自己当前的信息限制状态。 | <code>/vsscpmod info</code> |
+| <code>/vsscpmod chiselrefresh</code> | controlserver，游戏内玩家 | 刷新玩家周围半径 16 格内已加载的雕刻方块。 | <code>/vsscpmod chiselrefresh</code> |
+| <code>/vsscpmod horseplowcleanup</code> | controlserver | 仅供已移除旧马犁模组的存档维护。先备份世界，执行后删除残留犁实体和牵引绳，后续加载区域也会继续清理。 | <code>/vsscpmod horseplowcleanup</code> |
 
 ## 相关教程
 

@@ -10,19 +10,19 @@
 
 阿基米德螺旋泵
 
-一种用于提升水的动力泵。
+用机械动力把水抽到高处。
 
-阿基米德螺旋泵是一种垂直多方块结构，在进水口抽水，并在出水口产生单个水源方块。只要结构有效、有机械动力且进水口保持在水里，水源就会维持。如果螺旋泵失去动力、结构损坏或进水口离开水面，产生的水源方块就会被移除。
+螺旋泵由多个方块竖直组装而成。它从底部进水口抽水，在顶部出水口生成一个水源方块。只要结构完整、动力充足且进水口浸在水中，水源就会一直存在。停转、结构受损或进水口离水时，这个水源方块就会消失。
 
-组装基础
+组装方法
 
-从下往上建造：在底部放置端盖以形成进水口，在其上方堆叠直螺旋泵段，并在顶部放置端盖以形成出水口。有效的结构需要底部一个进水口、顶部一个出水口，并且它们之间只有直段。进水口可以无水放置，但只有进水口处有水时螺旋泵才会运行。你可以右键点击任何阿基米德螺旋泵部件来查看结构的当前状态。机械动力可以从结构的顶部或底部输入。
+从下往上搭建。先在底部放一个端盖作为进水口，往上叠放直管段，最后在顶部再放一个端盖作为出水口。底部和顶部各需一个端盖，中间只能放直管段。进水口可以先装在干处，等有水后才能抽水。右键点击任一部件即可查看整台泵的运行状态。顶部和底部都能接入机械动力。
 
 ## 配方清单
 
 每个折叠项保留完整配方；`ingredients` 是投入，`output` 是产物，`pattern` 是网格或逐层锻造/陶塑图。
 
-<details><summary>水阿基米德螺旋泵端盖 · waterarchimedesscrew-ported</summary>
+<details><summary>阿基米德螺旋泵端盖（进水口） · waterarchimedesscrew-ported</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
@@ -30,7 +30,7 @@
 | 投入 S | 变体材料（按代码匹配）<br><code>game:shears-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：20 |
 | 投入 X | 铅板<br><code>game:metalplate-lead</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铅管段<br><code>archimedes_screw:chutesection-lead</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 水阿基米德螺旋泵端盖<br><code>archimedes_screw:water-archimedesscrew-ported-north</code> | 1 | 未声明附加限制 |
+| 产物 | 阿基米德螺旋泵端盖（进水口）<br><code>archimedes_screw:water-archimedesscrew-ported-north</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：3。
 
@@ -84,7 +84,7 @@ CS
 
 </details>
 
-<details><summary>水阿基米德螺旋泵 · waterarchimedesscrew-straight</summary>
+<details><summary>阿基米德螺旋泵直管段 · waterarchimedesscrew-straight</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
@@ -92,7 +92,7 @@ CS
 | 投入 S | 变体材料（按代码匹配）<br><code>game:shears-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：20 |
 | 投入 X | 铅板<br><code>game:metalplate-lead</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铅管段<br><code>archimedes_screw:chutesection-lead</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 水阿基米德螺旋泵<br><code>archimedes_screw:water-archimedesscrew-straight</code> | 1 | 未声明附加限制 |
+| 产物 | 阿基米德螺旋泵直管段<br><code>archimedes_screw:water-archimedesscrew-straight</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：3。
 

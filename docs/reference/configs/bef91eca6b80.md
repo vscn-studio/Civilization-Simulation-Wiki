@@ -10,9 +10,9 @@ FlaxInputQuantity、FlaxOutputQuantity 和 FlaxSpinTime 决定亚麻纺制批次
 | 字段路径 | 类型 | 当前值 | 作用 |
 | --- | --- | --- | --- |
 | <code>/RequireClassOrTrait</code> | boolean | <code>false</code> | 若启用，只有允许的职业或特质玩家才能使用纺车和织布机 |
-| <code>/AllowedClasses</code> | null | <code>null</code> | 可以使用纺车和织布机的玩家职业列表 |
+| <code>/AllowedClasses</code> | array | <code>[]</code> | 可以使用纺车和织布机的玩家职业列表 |
 | <code>/AllowedTraits/0</code> | string | <code>"clothier"</code> | 可以使用纺车和织布机的特质列表（例如：裁缝） |
-| <code>/DisableTwineGridRecipes</code> | boolean | <code>false</code> | 启用此选项以禁用线的网格合成配方 |
+| <code>/DisableTwineGridRecipes</code> | boolean | <code>true</code> | 启用此选项以禁用线的网格合成配方 |
 | <code>/ShowDropSpindleProgressMessages</code> | boolean | <code>false</code> | 使用手持纺锤时显示聊天消息 |
 | <code>/FlaxSpinTime</code> | number | <code>4</code> | 将亚麻纤维纺成线所需的秒数 |
 | <code>/FlaxInputQuantity</code> | number | <code>2</code> | 每次纺线所需的亚麻纤维数量 |

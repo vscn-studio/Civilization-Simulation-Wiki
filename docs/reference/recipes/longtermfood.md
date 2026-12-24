@@ -6183,14 +6183,14 @@ K
 
 </details>
 
-<details><summary>包装鱼、盐腌鱼 · fish-pack</summary>
+<details><summary>包装鱼、腌鱼片 · fish-pack</summary>
 
 **方案 1**
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 R | 绳索捆<br><code>game:rope</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 P | 盐腌鱼<br><code>game:fish-cured</code> | 16 | 未声明附加限制 |
+| 投入 P | 腌鱼片<br><code>game:fish-cured</code> | 16 | 未声明附加限制 |
 | 投入 C | 草席<br><code>game:rushmat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 包装鱼<br><code>pemmican:fish-pack</code> | 1 | 未声明附加限制 |
 
@@ -6210,7 +6210,7 @@ C
 | --- | --- | --- | --- |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
 | 投入 P | 包装鱼<br><code>pemmican:fish-pack</code> | 1 | 未声明附加限制 |
-| 产物 | 盐腌鱼<br><code>game:fish-cured</code> | 16 | 未声明附加限制 |
+| 产物 | 腌鱼片<br><code>game:fish-cured</code> | 16 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -7819,7 +7819,7 @@ G_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 S | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
 | 投入 M | 蘑菇泥（干燥）<br><code>pemmican:mushroompate-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 羊皮纸<br><code>game:paper-parchment</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -7840,7 +7840,7 @@ MMM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 S | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
 | 投入 M | 腌蘑菇<br><code>pemmican:mushroomclean-pickled</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 羊皮纸<br><code>game:paper-parchment</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -7861,7 +7861,7 @@ MMM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 S | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
 | 投入 M | 蘑菇泥（干燥）<br><code>pemmican:mushroompate-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 羊皮纸<br><code>game:paper-parchment</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -7882,7 +7882,7 @@ MMM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 S | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
 | 投入 M | 腌蘑菇<br><code>pemmican:mushroomclean-pickled</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 羊皮纸<br><code>game:paper-parchment</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -7903,7 +7903,7 @@ MMM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 S | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
 | 投入 M | 蘑菇泥（干燥）<br><code>pemmican:mushroompate-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 羊皮纸<br><code>game:paper-parchment</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -7924,7 +7924,7 @@ MMM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 S | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
 | 投入 M | 腌蘑菇<br><code>pemmican:mushroomclean-pickled</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 羊皮纸<br><code>game:paper-parchment</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -7945,7 +7945,7 @@ MMM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 S | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
 | 投入 M | 蘑菇泥（干燥）<br><code>pemmican:mushroompate-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 羊皮纸<br><code>game:paper-parchment</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -7966,7 +7966,7 @@ MMM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 S | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:knife-generic-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
 | 投入 M | 腌蘑菇<br><code>pemmican:mushroomclean-pickled</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 羊皮纸<br><code>game:paper-parchment</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -8467,7 +8467,7 @@ BP
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 向日葵种子<br><code>game:grain-sunflower</code> | 2 | 未声明附加限制 |
+| 投入 K | 葵花籽<br><code>game:grain-sunflower</code> | 2 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:grain-*</code> | 2 | 未声明附加限制 |
 | 投入 M | 手提木桶<br><code>game:woodbucket</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 盐<br><code>game:salt</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -8486,7 +8486,7 @@ BP
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 向日葵种子<br><code>game:grain-sunflower</code> | 2 | 未声明附加限制 |
+| 投入 K | 葵花籽<br><code>game:grain-sunflower</code> | 2 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:grain-*</code> | 2 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:bowl-*-fired</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 盐<br><code>game:salt</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -8505,7 +8505,7 @@ BP
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 向日葵种子<br><code>game:grain-sunflower</code> | 2 | 未声明附加限制 |
+| 投入 K | 葵花籽<br><code>game:grain-sunflower</code> | 2 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:grain-*</code> | 2 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:jug-*-fired</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 盐<br><code>game:salt</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -8524,7 +8524,7 @@ BP
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 K | 向日葵种子<br><code>game:grain-sunflower</code> | 2 | 未声明附加限制 |
+| 投入 K | 葵花籽<br><code>game:grain-sunflower</code> | 2 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:grain-*</code> | 2 | 未声明附加限制 |
 | 投入 M | 果泥软糖<br><code>pemmican:caramel-dry</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 盐<br><code>game:salt</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -8960,7 +8960,7 @@ KKK
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生野味<br><code>game:bushmeat-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -8977,10 +8977,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生野味<br><code>game:bushmeat-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -8997,10 +8997,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生红肉<br><code>game:redmeat-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9020,7 +9020,7 @@ MFM
 | 投入 S | 变体材料（按代码匹配）<br><code>game:stone-*</code> | 2 | 工具 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生红肉<br><code>game:redmeat-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9040,7 +9040,7 @@ MFM
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生红肉<br><code>game:redmeat-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9164,7 +9164,7 @@ P
 | 投入 S | 变体材料（按代码匹配）<br><code>game:stone-*</code> | 2 | 工具 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生野味<br><code>game:bushmeat-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9184,7 +9184,7 @@ MFM
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生野味<br><code>game:bushmeat-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9201,10 +9201,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生野味<br><code>game:bushmeat-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9221,10 +9221,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生红肉<br><code>game:redmeat-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9244,7 +9244,7 @@ MFM
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生红肉<br><code>game:redmeat-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9263,8 +9263,8 @@ MFM
 | --- | --- | --- | --- |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 M | 生鱼<br><code>game:fish-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 M | 生鱼片<br><code>game:fish-raw</code> | 2 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9283,8 +9283,8 @@ MFM
 | --- | --- | --- | --- |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 M | 生鱼<br><code>game:fish-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 M | 生鱼片<br><code>game:fish-raw</code> | 2 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9301,10 +9301,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 M | 生鱼<br><code>game:fish-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 M | 生鱼片<br><code>game:fish-raw</code> | 2 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9321,10 +9321,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 M | 生鱼<br><code>game:fish-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 M | 生鱼片<br><code>game:fish-raw</code> | 2 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9341,10 +9341,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 M | 盐腌鱼<br><code>game:fish-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 M | 腌鱼片<br><code>game:fish-cured</code> | 2 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9361,10 +9361,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 M | 盐腌鱼<br><code>game:fish-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 M | 腌鱼片<br><code>game:fish-cured</code> | 2 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9383,8 +9383,8 @@ MFM
 | --- | --- | --- | --- |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 M | 盐腌鱼<br><code>game:fish-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 M | 腌鱼片<br><code>game:fish-cured</code> | 2 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9403,8 +9403,8 @@ MFM
 | --- | --- | --- | --- |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 M | 盐腌鱼<br><code>game:fish-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 M | 腌鱼片<br><code>game:fish-cured</code> | 2 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9421,10 +9421,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 盐腌红肉<br><code>game:redmeat-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9441,10 +9441,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 盐腌红肉<br><code>game:redmeat-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9464,7 +9464,7 @@ MFM
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 盐腌红肉<br><code>game:redmeat-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9484,7 +9484,7 @@ MFM
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 盐腌红肉<br><code>game:redmeat-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9501,10 +9501,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 盐腌野味<br><code>game:bushmeat-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9521,10 +9521,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 盐腌野味<br><code>game:bushmeat-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9544,7 +9544,7 @@ MFM
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 盐腌野味<br><code>game:bushmeat-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9564,7 +9564,7 @@ MFM
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 盐腌野味<br><code>game:bushmeat-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9584,7 +9584,7 @@ MFM
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生禽肉<br><code>game:poultry-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9604,7 +9604,7 @@ MFM
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生禽肉<br><code>game:poultry-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9621,10 +9621,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生禽肉<br><code>game:poultry-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9641,10 +9641,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 生禽肉<br><code>game:poultry-raw</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生肉干饼<br><code>pemmican:pemmican-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9661,10 +9661,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 盐腌禽肉<br><code>game:poultry-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9681,10 +9681,10 @@ MFM
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 S | 棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 S | 木制棒槌<br><code>game:club-generic-wood</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 盐腌禽肉<br><code>game:poultry-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9704,7 +9704,7 @@ MFM
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 盐腌禽肉<br><code>game:poultry-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>game:fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -9724,7 +9724,7 @@ MFM
 | 投入 S | 变体材料（按代码匹配）<br><code>game:hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 盐腌禽肉<br><code>game:poultry-cured</code> | 2 | 未声明附加限制 |
-| 投入 F | 脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 盐渍肉干饼<br><code>pemmican:pemmican-salt</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -11280,7 +11280,7 @@ B
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
-| 投入 B | 向日葵籽面包<br><code>game:bread-sunflower-perfect</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 B | 葵花籽面包<br><code>game:bread-sunflower-perfect</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 切片葵花籽面包<br><code>pemmican:rusks-sunflower-raw</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
@@ -11654,7 +11654,7 @@ B
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
-| 投入 B | 向日葵籽面包（烧焦）<br><code>game:bread-sunflower-charred</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 B | 烤焦的葵花籽面包<br><code>game:bread-sunflower-charred</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 葵花籽面包干<br><code>pemmican:rusks-sunflower-dry</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。

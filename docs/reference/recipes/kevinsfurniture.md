@@ -746,7 +746,7 @@ W_W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 橡木木材<br><code>game:plank-oak</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 橡木材<br><code>game:plank-oak</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 名称未汉化（见物品代码）<br><code>nightstandfancy-east</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -765,7 +765,7 @@ WSW
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 金合欢木木材<br><code>game:plank-acacia</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 金合欢木材<br><code>game:plank-acacia</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 名称未汉化（见物品代码）<br><code>nightstandfancy-east</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -784,7 +784,7 @@ WSW
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 落羽杉木木材<br><code>game:plank-baldcypress</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 落羽杉木材<br><code>game:plank-baldcypress</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 名称未汉化（见物品代码）<br><code>nightstandfancy-east</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -803,7 +803,7 @@ WSW
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 桦木木材<br><code>game:plank-birch</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 桦木材<br><code>game:plank-birch</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 名称未汉化（见物品代码）<br><code>nightstandfancy-east</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -822,7 +822,7 @@ WSW
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 黑檀木木材<br><code>game:plank-ebony</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 黑檀木材<br><code>game:plank-ebony</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 名称未汉化（见物品代码）<br><code>nightstandfancy-east</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -841,7 +841,7 @@ WSW
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 木棉木木材<br><code>game:plank-kapok</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 木棉木材<br><code>game:plank-kapok</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 名称未汉化（见物品代码）<br><code>nightstandfancy-east</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -860,7 +860,7 @@ WSW
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 落叶松木木材<br><code>game:plank-larch</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 落叶松木材<br><code>game:plank-larch</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 名称未汉化（见物品代码）<br><code>nightstandfancy-east</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -879,7 +879,7 @@ WSW
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 枫木木材<br><code>game:plank-maple</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 枫木材<br><code>game:plank-maple</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 名称未汉化（见物品代码）<br><code>nightstandfancy-east</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -898,7 +898,7 @@ WSW
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 松木木材<br><code>game:plank-pine</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 松木材<br><code>game:plank-pine</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 名称未汉化（见物品代码）<br><code>nightstandfancy-east</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -917,7 +917,7 @@ WSW
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 紫心木木材<br><code>game:plank-purpleheart</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 紫心木材<br><code>game:plank-purpleheart</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 名称未汉化（见物品代码）<br><code>nightstandfancy-east</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -936,7 +936,7 @@ WSW
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 红杉木木材<br><code>game:plank-redwood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 红杉木材<br><code>game:plank-redwood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 名称未汉化（见物品代码）<br><code>nightstandfancy-east</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -955,7 +955,7 @@ WSW
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 胡桃木木材<br><code>game:plank-walnut</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 胡桃木材<br><code>game:plank-walnut</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 名称未汉化（见物品代码）<br><code>nightstandfancy-east</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -974,7 +974,7 @@ WSW
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 W | 古木木材<br><code>game:plank-aged</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 古木材<br><code>game:plank-aged</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 名称未汉化（见物品代码）<br><code>nightstandfancy-east</code> | 未声明；按配方类型判定 | 未声明附加限制 |

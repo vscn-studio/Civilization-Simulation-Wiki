@@ -57,7 +57,9 @@ for path in sorted(PACK.iterdir(), key=lambda x: x.name.casefold()):
     ident=clean(d.get('modid')) or path.stem
     slug=re.sub(r'[^a-z0-9-]+','-',ident.lower()).strip('-') or hashlib.sha256(path.name.encode()).hexdigest()[:12]
     name=clean(d.get('name')) or path.stem
-    entries.append({'slug':slug,'name':name,'id':ident,'version':clean(d.get('version')) or '未声明','file':path.name})
+    entries.append({'slug':slug,'name':name,'id':ident,'version':clean(d.get('version')) or '未声明','file':path.name,
+                    'side':{'client':'客户端','server':'服务端','universal':'通用'}.get(clean(d.get('side')).lower(),'未单独声明'),
+                    'dependencies':{k:clean(v) for k,v in d.get('dependencies',{}).items()}})
 # A directory may contain outdated copies with the same mod ID. Publish only
 # the highest declared version, keeping stable links keyed by that ID.
 latest={}
@@ -97,11 +99,12 @@ else:
         handbook=[json.loads(archive.read(n).decode('utf-8-sig')) for n in sorted(archive.namelist()) if n.startswith(prefix) and n.endswith('.json')]
 survival_version=survival['version']
 chapters=['# 生存模拟游戏内手册','', f'生存模拟 {survival_version} 中文游戏内手册。按 H 搜索章节标题或物品名称即可查看配方。','']
+from public_content import pack_handbook
+versions = {e['slug']:e['version'] for e in entries}
 for d in handbook:
     title=langs.get(d['title'].split(':',1)[-1],d['title']); text=langs.get(d['text'].split(':',1)[-1],d['text']); parser=TextHTML(); parser.feed(text)
     body=re.sub(r'\n{3,}','\n\n',''.join(parser.parts)).strip().replace('<','&lt;')
-    chapters += ['## '+title, '', body, '']
+    chapters += ['## '+title, '', pack_handbook(body, versions), '']
 from wiki_content import write_generated
 write_generated(ROOT/'docs/guide/handbook.md','\n'.join(chapters))
 print('Indexed',len(entries),'packages and generated handbook')
-

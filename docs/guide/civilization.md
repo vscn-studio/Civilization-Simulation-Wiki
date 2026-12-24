@@ -2,9 +2,17 @@
 > 实际规则可能受服务器配置影响。
 
 
-Seraph Civilization Simulation（`vsscsmod`），版本 **1.0.2**。
+Seraph Civilization Simulation（`vsscsmod`），版本 **1.0.12**。
 
-适用于 Vintage Story 1.22.3 及以上版本，当前验证版本为 1.22.7。客户端和服务端均需安装。
+客户端和服务端均需安装。模组声明的最低游戏版本为 1.22.3。
+
+## 首次入服与起名 {#naming}
+
+1. 黑色背景下，管理员杰克会在屏幕底部介绍玩法和新手教程。点击文字、按空格或右方向键显示整句，再操作一次进入下一句。左方向键可以回看。需要社区或 Wiki 地址时，可在对应页面复制。
+2. 可以跳过介绍，直接在右上角输入游戏名。名字最多 32 个字符，至少含一个字母或数字，开头和末尾不能有空格。回看、暂停、调整分辨率或校验失败时，已输入的内容仍会保留。
+3. 等服务器确认名字，杰克道别后进入原版角色创建。注意对话中的认证提醒，结束后按 Ctrl + Tab 可查看聊天记录。接下来跟随[新手教程和保护倒计时](/guide/start#protection)。
+
+介绍途中断线，重连后可从本世界的阅读位置继续。客户端只保存阅读进度，不保存未提交的姓名和认证消息。告别后会清除进度。
 
 ## 功能清单
 
@@ -13,7 +21,7 @@ Seraph Civilization Simulation（`vsscsmod`），版本 **1.0.2**。
 - 生命与转生：有限生命、死亡保护、部落归返和转生规则。
 - 部落管理：创建、邀请、成员授权、首领转让；首领离线超过现实 7 天后，转交给最近 7 天在线时长最多的存活成员，无活跃成员时保留。
 - 领地保护：默认固定 16×16 格，向下 10 格、向上不限；无需主厅，不随人数扩张。支持建筑加固、恢复及火灾保护。
-- 纸质地图：兼容 Immersive Maps，支持拼图、自由闭合范围、交叉区域识别、范围命名与颜色、列表编辑删除，以及进入领地时的名称提示。
+- 纸质地图：兼容 Immersive Maps，支持固定标点、地图贴附和拼接、自由闭合范围、交叉区域识别、范围命名与颜色、列表编辑删除，以及进入领地时的名称提示。
 - 自定义领地：首领绘制包含原有 16×16 核心的闭合范围后，可将其设为实际保护范围；普通绘图随当前纸质地图保存、分享。
 - 地图显示：统一调整文字与图标大小，并单独调整标记图标；地图相关界面隐藏坐标等地理信息。
 - 玩家交易：设置报价、实物及混合支付；交易历史仅保存在服务端。
@@ -27,6 +35,7 @@ Seraph Civilization Simulation（`vsscsmod`），版本 **1.0.2**。
 
 | 操作 | 功能 |
 | --- | --- |
+| 部落 → 详情 → 查看领地 | 显示边界，关闭窗口后仍可见。退出世界或部落时隐藏 |
 | 短按 Tab | 打开或关闭文明核心菜单 |
 | 长按 Tab | 查看自己与本部落在线成员，松开隐藏 |
 | Ctrl+Tab | 显示聊天记录 |
@@ -37,107 +46,34 @@ Seraph Civilization Simulation（`vsscsmod`），版本 **1.0.2**。
 
 各窗口的功能与权限规则见[窗口与面板清单](/guide/windows)；领地、生命和聚落计算见[文明机制说明](/guide/civilization-source)。
 
-## 指令
+## 纸质地图 {#maps}
 
-玩家常用操作见上文。需要命令或权限时，查阅[管理员命令参考](/admin/commands-full)，完整原始清单也保留在下面。
+在手册查纸莎草或羊皮纸地图的 3×3 配方。得到的是空白纸，走到要记录的位置再动笔。
 
-<details><summary>技术说明</summary>
+1. **绘制与标点**。主手持空白地图，副手持木炭笔，右键绘制，消耗 1 点耐久。地图窗口中打开标点旁的开关即可固定。图外的固定标点会沿方向显示在纸边。
+2. **贴上第一张**。主手持地图，对方块任意一面按 Ctrl＋右键。准星落点是纸的左上角。纸莎草占 12×12 体素，羊皮纸占 16×16 体素，可以跨格。纸面不能重叠，覆盖区都要有建造权。
+3. **拼接**。手持空白纸，对贴好的空白纸边缘按 Ctrl＋右键。同平面共边的纸自动拼接。摆放前先把手里的地图转好方向。
+4. **复制**。主手拿已画且未锁定的普通地图，副手持笔，瞄准墙上空白纸按 Shift＋右键。准星是图心，每张实际绘到的纸耗 1 点笔耐久。超出纸面的部分会被裁掉，补好纸再复制。直接贴上的原图不会被覆盖。
+5. **取回**。对准纸面按 Ctrl＋左键。复制过的纸保留最近一次完整地图数据，空白纸仍为空白。背包满时物品落在脚边。
 
-`/vscncs` 是 `/vsscsmod` 的兼容别名。下表中“管理员”指拥有 `controlserver` 权限，或从服务器控制台执行。
+## 部落与领地
 
-| 指令 | 权限 | 用途 |
-| --- | --- | --- |
-| `/vsscsmod` | 管理员 | 查看指令帮助 |
-| `/vsscsmod cluster info` | 玩家 | 查看自己的出生聚落 |
-| `/vsscsmod statuscopy` | 玩家 | 导出自己的状态报告用于排查问题 |
-| `/clientlogs` | 玩家 | 打开本人客户端日志上传确认窗口 |
-| `/vsscsmod reload config` | 管理员 | 热重载主配置 |
-| `/vsscsmod reset <玩家名>` | 管理员 | 重置死亡计数；离线玩家下次连接时执行 |
-| `/vsscsmod resetall` | 管理员 | 重置全部玩家死亡计数 |
-| `/vsscsmod reset start <次数>` | 管理员 | 启用登录重置，限制每人可重置次数 |
-| `/vsscsmod reset stop` | 管理员 | 停止登录重置 |
-| `/vsscsmod name reset <账号名、角色名或UID>` | 管理员 | 要求玩家重新填写姓名 |
-| `/vsscsmod sleep on`、`off`、`toggle`、`status` | 管理员 | 开启、关闭、切换或查看睡眠交互限制 |
-| `/vsscsmod tribe list` | 管理员 | 列出部落 |
-| `/vsscsmod tribe delete <部落名>` | 管理员 | 删除指定部落 |
-| `/vsscsmod tribe solo on`、`off`、`toggle`、`status` | 管理员 | 管理单人创建部落开关 |
-| `/vsscsmod territory debug` | 管理员 | 查看领地诊断信息 |
-| `/vsscsmod cluster list`、`cluster infoall` | 管理员 | 查看出生聚落列表或完整信息 |
-| `/vsscsmod cluster who <玩家名>` | 管理员 | 查询玩家的出生聚落 |
-| `/vsscsmod cluster tp <编号>` | 管理员 | 传送至指定出生聚落，编号从 0 开始 |
-| `/vsscsmod cluster assign <玩家名> <好友名>` | 管理员 | 将在线玩家分配到在线好友所在出生聚落并传送 |
-| `/vsscsmod cluster reset <玩家名>` | 管理员 | 重新分配在线玩家的出生聚落并传送 |
-| `/vsscsmod cluster resetall` | 管理员 | 清除出生聚落分配记录，并重新分配在线玩家 |
-| `/vsscsmod cluster reroll` | 管理员 | 重新生成出生聚落布局 |
-| `/vsscsmod content announcements list`、`content tutorials list` | 管理员 | 查看公告或教程及其 ID |
-| `/vsscsmod content announcements add <标题> \| <HTML>` | 管理员 | 新增公告；`tutorials` 同样适用 |
-| `/vsscsmod content announcements edit <ID> <标题> \| <HTML>` | 管理员 | 编辑公告；`tutorials` 同样适用 |
-| `/vsscsmod content announcements delete <ID>`、`content announcements clear` | 管理员 | 删除指定公告或清空公告；`tutorials` 同样适用 |
-| `/vsscsmod reload content [all/announcements/tutorials]` | 管理员 | 从文件重载公告、教程并同步在线玩家 |
+首领可以把包含原有 16×16 核心的闭合范围设为实际保护范围。普通标绘随纸图保存。要验证授权，先显示领地边界，再请成员在边界内试放设施并按 N 查[共享科技](/guide/technology)。
 
-公告的 `add`、`edit` 可在标题前加入 `--notify` 或 `--silent` 控制通知。删除、清空、重置分配和重新生成布局前，请备份世界。
-
-</details>
-
-## 配置与数据文件
-
-世界数据与配置分别保存。具体位置和修改步骤见[管理员入口](/admin/)。
-
-<details><summary>技术说明</summary>
-
-以下路径均相对于对应客户端或服务端的游戏数据目录。配置首次运行时自动生成，可在管理员设置窗口中编辑。
-
-| 文件或目录 | 位置及用途 |
+| 本实例规则 | 设置 |
 | --- | --- |
-| `ModConfig/SeraphCivilizationSimulation.json` | 服务端主配置；配置示例 |
-| `ModConfig/SeraphCivilizationLoreRestrictions.json` | 服务端传说内容限制；配置示例 |
-| `ModConfig/vsscs-map-client.json` | 客户端地图设置，`IconScale`、`FontScale` 默认均为 `1`，范围 `0.5–3` |
-| `ModData/vscncs-content/worlds/<世界标识哈希>/announcements.json` | 服务端按世界独立保存的公告 |
-| `ModData/vscncs-content/worlds/<世界标识哈希>/tutorials.json` | 服务端按世界独立保存的教程 |
-| 世界存档 | 部落、领地、生命、出生聚落分配等状态；不通过删除配置文件重置 |
+| 出生分配 | 10 个聚落，均衡分配，半径 100 格，每个容量 15 人 |
+| 初始生命与重生 | 3 条生命，重生保护 10 秒 |
+| 部落归返 | 至少 4 名存活成员，起始概率 50%，每多一人增加 10 个百分点，最高 100% |
+| 加固与恢复 | 每名存活成员提供 1 点，最多 20 点。受损后等待 600 秒，每名成员每分钟恢复 0.1 点，合计上限 0.2 点 |
+| 中心迁移 | 冷却 36,000 分钟，选址前请确认位置 |
 
-旧的 `VscnCivilizationSimulation.json`、`VscnCivilizationLoreRestrictions.json` 在新配置不存在时自动迁移；新旧文件同时存在时使用新文件。
+## 燃料与照明
 
-### 主配置常用项
+使用 Candela 时，主手拿一盏空灯，快捷栏备蜂蜡蜡烛、油脂蜡烛或炼制动物脂肪，对准空处潜行右键装填。木灯笼、瓷油灯、船灯和车灯等按世界日历消耗燃料，收起后仍计时。
 
-| 配置项 | 默认值 | 用途 |
-| --- | --- | --- |
-| `ModPolicy.Enabled` / `Mode` / `Mods` | `true` / `Whitelist` / `[]` | 模组校验开关、白名单或黑名单、模组 ID 与版本规则；版本 `*` 表示不限 |
-| `Clusters.Enabled` / `TotalClusters` | `true` / `10` | 出生聚落开关与数量 |
-| `Clusters.ClusterRadius` / `MaxPlayersPerCluster` | `250` / `15` | 出生范围半径与每个出生聚落分配容量 |
-| `Clusters.AssignmentMode` | `Sequential` | 分配方式：`Sequential`、`Balanced`、`Random` |
-| `Clusters.ManualClusters` | `[]` | 手动指定出生聚落的绝对世界坐标 `X/Y/Z` |
-| `Respawn.Enabled` / `InitialLives` | `true` / `3` | 生命规则开关与初始生命数，`-1` 表示不限 |
-| `Respawn.ProtectionSeconds` | `10` | 复活保护秒数 |
-| `Respawn.ReincarnationChance` / `ReincarnationLives` | `1.0` / `3` | 转生概率与转生后的生命数 |
-| `Respawn.NewbornMinimumLivingMembers` | `5` | 部落归返所需最低存活成员数 |
-| `Sleep.Enabled` | `true` | 睡眠时的交互限制 |
-| `Tribes.AllowSoloCreation` | `false` | 是否允许单人创建部落 |
-| `Territory.BoundaryDisplayEnabled` / `CenterCooldownMinutes` | `true` / `60` | 边界显示与中心迁移冷却分钟数 |
-| `Territory.ReinforcementPerLivingMember` / `ReinforcementMaximum` | `10` / `200` | 每位存活成员提供的加固量与上限 |
-| `Territory.ReinforcementRecoveryPerMemberPerMinute` / `ReinforcementRecoveryMaximumPerMinute` | `0.2` / `4` | 加固恢复速度与上限 |
-| `Territory.ReinforcementRecoveryDelaySeconds` | `600` | 受损后开始恢复前的等待秒数 |
-| `TribeAuthorization.Enabled` / `ConstructionEnabled` / `BenefitsEnabled` | 均为 `true` | 部落授权、建造授权与权益授权开关 |
-| `BuildingProtection.Enabled` | `true` | 建筑火灾保护；材料燃烧时间等在同节调整 |
-| `PaperMaps.MaxSheets` | `49` | 纸质地图最大拼接张数，范围 `2–256` |
-| `Roster.HeaderSvg` | 内置 SVG | 在线成员列表标题图案，空字符串隐藏 |
-| `DisableVintageCanvasArtistClass` | `true` | 禁用 Vintage Canvas 画家职业，修改后需重启 |
+## 指令与配置
 
-默认领地核心大小和高度固定，不通过旧主厅、人数扩张或哨站参数调整。热重载保留已有出生聚落坐标及分配；改变布局后需按需执行聚落管理指令。
+输入 `/vsscsmod cluster info` 查自己的聚落，`/vsscsmod statuscopy` 导出自己的状态报告。管理命令需要相应权限。重载主配置保留已有聚落布局与分配，修改传说限制需重启。
 
-### 传说限制配置
-
-| 配置项 | 默认值 | 用途 |
-| --- | --- | --- |
-| `Enabled` | `true` | 总开关 |
-| `OnlyWhenLoreDisabled` | `true` | 仅在世界禁用传说时应用限制 |
-| `RemoveExistingRestrictedEntities` | `true` | 清理已存在的受限实体 |
-| 其余实体、掉落、配方及物品开关 | 均为 `true` | `true` 表示启用对应限制，具体字段见配置示例 |
-
-传说限制修改后需重启服务器。管理员设置中的“重置”先载入默认草稿，点击“保存并应用”才生效。
-
-</details>
-
-## 许可
-
-Copyright (c) 2026 HansJack。项目使用 MIT 许可证，第三方组件和图标的完整许可见 THIRD-PARTY-NOTICES.txt。两份许可文件均随发布包分发。
+[完整命令与示例](/mods/entries/vsscsmod#commands) · [配置默认值](/admin/civilization-config) · [本实例实值](/admin/installed-configs) · [生命、聚落与继任规则](/guide/civilization-source)

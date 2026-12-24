@@ -6,6 +6,8 @@
 | 模组名称 | Progressive Bleeding |
 | 模组 ID | <code>progressivebleeding</code> |
 | 模组版本 | 1.7.1 |
+| 声明运行端 | 通用 |
+| 声明依赖 | 游戏本体 1.22.7 |
 | 玩法分类 | 身体、战斗与成长 |
 
 ## 使用教程 {#guide}

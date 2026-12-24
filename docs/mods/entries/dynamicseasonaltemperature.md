@@ -6,6 +6,8 @@
 | 模组名称 | Dynamic Seasonal Temperature |
 | 模组 ID | <code>dynamicseasonaltemperature</code> |
 | 模组版本 | 1.6.0 |
+| 声明运行端 | 通用 |
+| 声明依赖 | 游戏本体 1.22.0 |
 | 玩法分类 | 世界、气候与环境 |
 
 ## 使用教程 {#guide}

@@ -38,7 +38,17 @@ assert.equal(mods.length,JSON.parse(read('scripts/inventory-manifest.json')).len
 assert(mods.every(m=>m.title && m.category!=='待分类的新模组'))
 assert.equal(new Set(mods.map(m=>m.id)).size,mods.length)
 assert(mods.every(m=>Object.keys(m).sort().join(',')==='category,id,name,slug,title,version'))
-assert(read('docs/develop/api.md').includes(mods.find(m=>m.id==='vsslssmod').version))
+const currentGuides = {
+  vsscsmod: ['guide/civilization','admin/civilization-config'],
+  vsscpmod: ['guide/patches'],
+  vsslssmod: ['guide/survival','guide/survival-source','guide/handbook','develop/api']
+}
+for (const [slug, guides] of Object.entries(currentGuides)) {
+  const version = mods.find(m=>m.slug===slug).version
+  for (const file of ['guide/start', ...guides]) {
+    assert(read('docs/'+file+'.md').includes(version), file+' missing '+slug+' '+version)
+  }
+}
 assert(read('docs/develop/api.md').includes('RegisterFoodV1'))
 const commandBook=JSON.parse(read('scripts/mod-commands.json'))
 const settings=JSON.parse(read('scripts/pack-settings.json'))
@@ -48,9 +58,28 @@ const slugs=mods.map(m=>m.slug).sort()
 const pages=dir=>fs.readdirSync(dir).filter(n=>n.endsWith('.md')).map(n=>n.slice(0,-3)).sort()
 assert.deepEqual(pages('docs/mods/entries'),slugs)
 assert.deepEqual(Object.keys(settings).sort(),slugs)
+const selfDeveloped = read('docs/core/index.md')
+for (const id of ['vsscsmod','vsslssmod','vsscpmod','vssttmod','vssamod','seraphguide','seraphguidepackage',
+  'simplevoicechat','vscnlangpack','vscnlangpackupdater','buildwright','vsdirector','seraphstatushud',
+  'offlinenospoil','vscngroundworks','survivalcomplements']) {
+  assert(slugs.includes(id) && selfDeveloped.includes('/mods/entries/'+id+')'), 'Project missing from core index: '+id)
+}
+for (const [page, countPattern, rowPattern] of [
+  ['technology', /共 (\d+) 项技术/, /^\| .*?<br>/gm],
+  ['achievements', /包内 (\d+) 项/, /^\| .*?<br><code>/gm],
+  ['workshops', /筛选了 (\d+) 个实操示范/, /^### /gm]
+]) {
+  const article = read('docs/guide/'+page+'.md')
+  const count = Number(article.match(countPattern)?.[1])
+  assert(count>0 && article.match(rowPattern)?.length===count, page+' row count')
+}
+assert(!settings.vsscpmod.files.includes('vsscpmod-quarry-carry.json'))
+assert(!read('docs/guide/metric-sources.md').includes('石板负重'))
+assert(Object.keys(commandBook).every(id=>slugs.includes(id)))
 const expectedConfigPages=[]
 for(const mod of slugs) {
   const entry=read('docs/mods/entries/'+mod+'.md')
+  assert(entry.includes('| 声明运行端 |') && entry.includes('| 声明依赖 |'), mod+' installation requirements')
   for(const anchor of ['guide','settings','commands']) assert(entry.includes('{#'+anchor+'}'),mod+' '+anchor)
   assert(entriesIndex.includes('/mods/entries/'+mod+'#commands)') && settingsIndex.includes('/mods/entries/'+mod+'#settings)'),mod)
   const commands=commandBook[mod] || []
@@ -72,6 +101,12 @@ for(const mod of slugs) {
     expectedConfigPages.push(slug)
     const page=read('docs/reference/configs/'+slug+'.md')
     const rows=page.split(/\r?\n/).filter(l=>l.startsWith('| <code>'))
+    for (const row of rows) {
+      const key = row.split('</code>')[0]
+      if (/(password|token|credential|privatekey|authkey|websocketurl|audiodevice|microphonedevice|directory|path)$/i.test(key)) {
+        assert(row.includes('<code>已隐藏</code>'), name+' private setting')
+      }
+    }
     assert(rows.length && rows.every(l=>/^\| <code>.*<\/code> \| \w+ \| <code>.*<\/code> \| .+ \|$/.test(l)),name)
   }
 }

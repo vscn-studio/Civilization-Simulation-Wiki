@@ -5,36 +5,30 @@
 
 配方显示安装包原始条件，`*` 和 `{变量}` 需要代入允许的变体；未声明 enabled 不等于最终启用。数量未声明时以游戏配方类型的默认规则为准。
 
-## 手册 1：家庭工坊游戏内手册 1
-
-本章节在当前可读取语言资源中没有中文正文。相关材料和加工条件可在下方中文配方摘要查询；原文保留供核对。
-
-<details><summary>查看手册原文</summary>
+## 手册 1：畜力传动
 
 
-Animal Power
+畜力传动
 
-Beasts of burden
+役畜的力量
 
-An  [handbook://item-cottageindustry:millsweep] animal-powered sweep lets animals power your mechanical systems. Animals are harnessed to the sweep and walk around in a circle, driving the central axle. The sweep needs a clear 7x7 block area around its center for the animals to walk in.
+把役畜套在 [handbook://item-cottageindustry:millsweep] 畜力转杆上，动物绕圈行走时就会带动中央转轴，为机械供能。以转轴为中心，需留出 7×7 格的空地供役畜通行。
 
-Fitting the sweep
+安装转杆
 
-rightmouse a  [handbook://block-cottageindustry:stonemill-granite] stone cider mill while holding a sweep to convert the mill to animal power. The mill becomes 3 blocks tall instead of 2, and still needs the 7x7 area. A sweep can also be placed onto an axle with rightmouse. Fitted to an axle, the sweep turns both the top and the bottom of the central axle. Further axles carry this rotation on, the same as with a windmill or water wheel. ctrl + rightmouse with an empty hand takes the sweep off.
+手持转杆，对 [handbook://block-cottageindustry:stonemill-granite] 石制水果碾磨机按 rightmouse，即可改用畜力驱动。碾磨机会从两格高变为三格高，四周同样需要 7×7 格空地。也可以对着传动轴按 rightmouse 安装转杆。这样中央转轴的上下两端都会转动，接上更多传动轴便能像风车或水车一样把动力送出去。空手按 ctrl + rightmouse 可拆下转杆。
 
-Animals
+选择役畜
 
-The sweep needs animals, so you must go out and find some to harness to it. Wild animals are of no use, as they are skittish and will not let you lead them. A sufficiently tamed animal, usually generation 2 or later, can be led to the sweep on a rope and tied to it with rightmouse. Not every animal can work the sweep; some are too small and others too big. Elk, sheep, goats, or anything around the height of a person that eats dry grass are a good choice. Some animals, such as sheep and goats, are a little too small but can still be used. Two of them are needed, and even then they are not nearly as strong as one of the larger beasts.
+野生动物受惊后不会跟着你走。找一只已经足够驯服的动物，通常需要第二代或更晚的后代，用绳子牵到转杆旁，按 rightmouse 套上。动物体型不能过大或过小。驼鹿、绵羊、山羊，以及其他身高与人相近、吃干草的动物都是可选的役畜。绵羊和山羊体型偏小，要两只同种动物配对才拉得动，即便如此也不如一只大型役畜有力。
 
-Work
+干活
 
-Animals walk around the ring, pulling the sweep along with them. They start on their own when their needs are met and there is work to do. They stop when there is nothing left in the trough to crush, or when the mechanical system is not in use. They also stop when they are too hungry, or when something blocks their path. Animals walk at their own natural pace, which saves their strength so they last far longer. As a rule, one large beast of burden is always better than two smaller animals. An animal hurt while working will panic. The more panicked it becomes, the more likely it is to break free and fight back.
+有活要干、吃得够饱且道路畅通时，役畜会自行绕圈拉动转杆。磨槽里没有东西可碾，或连接的机械停用时，它们会停下。饥饿或前路受阻也会让它们停步。役畜按自己的步速行走，能保存体力，工作得更久。通常一只大型役畜胜过两只小型役畜。役畜工作时受伤会惊慌，越惊慌就越有可能挣脱绳索并反击。
 
-Feeding
+喂养
 
-Animals are living beings and need to eat. As an animal works, the food it has eaten is turned into mechanical force, and in time it must be replenished. You can feed it by hand with food from its diet, or place troughs near its path so it feeds itself. If it runs out of food with none nearby, it stops in place and shows [Hungry]. It will not move until it is fed, so you will have to bring food to it.  [handbook://block-cottageindustry:haystack] Haystacks,  [handbook://block-cottageindustry:haybale] hay bales and troughs fed by a  [handbook://craftinginfo-grainsilo] grain silo are good ways to keep animals fed for long periods. An apple will also motivate an animal.
-
-</details>
+役畜靠食物补充做工消耗的体力。你可以手持它爱吃的食物喂它，也可以在行走路线上放饲料槽让它自行进食。食物耗尽而附近又找不到吃的时，它会停在原地并显示[饥饿]。这时要把食物送到它面前，它才会继续前进。 [handbook://block-cottageindustry:haystack] 干草堆、 [handbook://block-cottageindustry:haybale] 干草捆和由 [handbook://craftinginfo-grainsilo] 谷物筒仓供料的饲料槽都适合长期喂养。喂个苹果还能让役畜更有干劲。
 
 ## 手册 2：滚动木桶
 
@@ -71,6 +65,10 @@ Animals are living beings and need to eat. As an animal works, the food it has e
 
 木桶从一格或更高处坠落，或高速撞上坚硬物体时，会碎裂并损失桶内物品。挡在失控木桶前面的人也会受伤。
 
+木桶道岔
+
+[handbook://block-cottageindustry:barrelswitch-north-flat-hand-legs] 木桶道岔可以给木桶分流，改变木桶滚动的路线。空手按shift + rightmouse可切换两种模式。在手动分流模式下，空手按rightmouse便可在坡道与平轨之间扳动道岔，适合需要手动换线的固定轨道。按重量分流时，只要桶内装有物品或液体，木桶就会滚下坡道；空桶则沿平轨继续前进。这样即使无人照看，两类木桶也会分别滚入各自的储存区。
+
 木桶门
 
 [handbook://block-cottageindustry:barreldoor-north-closed] 木桶门盖在通往地窖的滑道上端。关闭时能封住地窖，使其保持凉爽。按rightmouse打开后，木桶即可通过。
@@ -105,6 +103,8 @@ Animals are living beings and need to eat. As an animal works, the food it has e
 向堆肥中加入 [handbook://item-powder-charcoal] 木炭粉和 [handbook://item-bonemeal] 骨粉。每 16 份堆肥、8 份木炭粉和 8 份骨粉可腐熟为 2 块 [handbook://block-soil-high-none] 黑土。也可以使用整块木炭和骨头，但需要多等 10 天。
 
 提示：食物残渣会引来浣熊和熊。如果野生动物让你头疼，就尽量多用褐色材料。
+
+提示：正在充分腐熟的堆肥槽还会冒出蒸汽！
 
 ## 手册 4：晾晒架
 
@@ -181,46 +181,40 @@ Animals are living beings and need to eat. As an animal works, the food it has e
 
 提示：最早存入的粮食会优先排出。
 
-## 手册 7：家庭工坊游戏内手册 7
-
-本章节在当前可读取语言资源中没有中文正文。相关材料和加工条件可在下方中文配方摘要查询；原文保留供核对。
-
-<details><summary>查看手册原文</summary>
+## 手册 7：高式锻铁炉
 
 
-High Bloomery
+高式锻铁炉
 
-Bricks, rust, ash
+炉砖、铁锈与炉灰
 
-A high bloomery smelts everything a bloomery can, in bulk. The high bloomery is a tall stone furnace that is 5 blocks wide, 5 blocks deep, and can be upwards of 7 blocks tall.
+普通锻铁炉能冶炼的材料，高式锻铁炉都能成批处理。它是一座宽 5 格、深 5 格的石炉，可达 7 格高或更高。
 
-Building
+搭建
 
-Place the  [handbook://block-cottageindustry:highbloomery-hearth-granite-north] High bloomery hearth in a clear 5x5 space. Next, you will need to add  [handbook://block-cottageindustry:highbloomery-section1-granite-north] High bloomery shaft sections. Each section adds 16 blooms of capacity. Each high bloomery needs at least one shaft section, but can take as many as 4 sections. To finish the main structure, you must place a  [handbook://block-cottageindustry:highbloomery-throat1-granite-north] High bloomery capstone over the final section. Each piece is crafted from stone bricks and refractory bricks; better bricks are needed in much smaller amounts. Tier 3 bricks are not required, but they take far fewer than tier 2, and tier 2 far fewer than tier 1. To complete the structure, you will need to place an  [handbook://block-cokeovendoor-closed-north] iron hatch door at the High Bloomery entrance niche.
+在 5×5 格空地上放置 [handbook://block-cottageindustry:highbloomery-hearth-granite-north] 高式锻铁炉炉座，然后叠上 [handbook://block-cottageindustry:highbloomery-section1-granite-north] 炉身节。每加一节，炉内就能多装相当于 16 个铁坯的炉料。至少需要 1 节，最多可以叠 4 节。最后在最上方的炉身上装好 [handbook://block-cottageindustry:highbloomery-throat1-granite-north] 顶石。各部件均由石砖和耐火砖制成，耐火砖等级越高，用量越少。并非一定要用三级砖，但三级砖用量远少于二级砖，二级砖又远少于一级砖。最后在炉座入口的凹槽装上 [handbook://block-cokeovendoor-closed-north] 铁舱门。
 
-Great bellows
+巨型风箱
 
-The  [handbook://block-cottageindustry:highbloomerybellows-east] Great bellows are required to reach high smelting temperatures in the high bloomery. They are 3 blocks wide, 3 blocks deep, and 3 blocks tall. Place great bellows against the side or back wall of the hearth. Connect the structure to any mechanical power, such as a  [handbook://block-cottageindustry:largewaterwheel-clean-north] large water wheel, windmill or  [handbook://craftinginfo-animalpower] animal sweep. The faster the axle turns, the stronger the air blast and thus hotter. Only one great bellows is needed.
+高式锻铁炉需要 [handbook://block-cottageindustry:highbloomerybellows-east] 巨型风箱鼓风才能达到冶炼高温。风箱长、宽、高各 3 格，紧贴炉座的侧壁或后壁安装，一个就够。将它接上 [handbook://block-cottageindustry:largewaterwheel-clean-north] 大型水车、风车或 [handbook://craftinginfo-animalpower] 畜力转杆等机械动力源。传动轴转得越快，风就越强，炉温也越高。
 
-Charging
+装料
 
-Climb to the top of the high bloomery and use rightmouse on the mouth to add smeltables, and ctrl + rightmouse to add many. Fuel goes in the same way.
+爬上炉顶，对炉口按 rightmouse 添加炉料，按 ctrl + rightmouse 可批量添加。燃料的添加方式相同。
 
-Only one kind of smeltable can be in the furnace at a time. While the furnace is not lit, using shift + rightmouse with an empty hand takes things back out. Items can be added while the high bloomery is actively running.
+一次只能熔炼一种材料。炉火未点燃时，空手按 shift + rightmouse 可以取回材料。开炉后仍可继续加料。
 
-Firing
+开炉
 
-To start the process, a good practice is to preheat the high bloomery using firewood, though it is not mandatory to do this. To light the high bloomery, use shift + rightmouse using a torch. Once up to temperature, you may switch to other fuel sources, such as charcoal, or simply using charcoal for the entire duration. The fuel you choose is determined by what temperature you need. Without the bellows installed the fire still burns and eats fuel, but high temperature items, such as iron, will not smelt. Lime is the exception.
+手持火把按 shift + rightmouse 点火。可以先烧柴火预热，升温后再换成木炭等燃料，也可以从一开始就用木炭。应按所需温度选择燃料。没有风箱时炉火仍会消耗燃料，但无法冶炼铁等需要高温的材料。石灰是个例外。
 
-An open hatch lets heat out. The furnace still works, but heats and smelts more slowly and burns more fuel. It is also worth noting the furnace itself takes a while to cool off. Using the furnace around the clock greatly reduces fuel costs.
+敞开炉门会散热。炉子仍可工作，但升温和冶炼都会变慢，耗费更多燃料。炉体冷却也需要时间，连续使用能省下不少燃料。
 
-Harvesting
+出炉
 
-Once the raw resources are processed, you may take them out of the high bloomery through the front iron hatch door, be careful, the items may be hot. Nothing can be taken out of the bloomery until all the ore is smelted. Iron comes out as one large iron bloom; other products come out as they are. The large bloom is too large to work by hand. Place a  [handbook://item-cottageindustry:ironbloom-large] large iron bloom on an anvil under a helve hammer to break it into  [handbook://item-ironbloom] iron blooms.
+等全部炉料冶炼完毕，即可从正面的铁舱门取出产物。小心烫手。只要还有矿石没炼完，就无法出炉。铁会结成一个大型铁坯，其他产物则可直接使用。大型铁坯无法手工锻打，需要把 [handbook://item-cottageindustry:ironbloom-large] 大型铁坯放在柄锤下的砧上，敲成普通 [handbook://item-ironbloom] 铁坯。
 
-Tip: The bloomery looks hungry, maybe you should push your friends into it? Maybe not. That's probably a bad idea come to think of it.
-
-</details>
+提示： 炉子看起来饿坏了。要不推个朋友进去？……仔细想想，还是算了。
 
 ## 手册 8：杠杆压榨机
 
@@ -297,6 +291,12 @@ Tip: The bloomery looks hungry, maybe you should push your friends into it? Mayb
 
 空手按shift + rightmouse取出富含果汁的果泥，再放入 [handbook://block-fruitpress-ns] 榨汁机或 [handbook://block-cottageindustry:leverpress-north] 杠杆压榨机压榨。碾磨后的果泥比完整水果能多榨出一些果汁。
 
+动力
+
+石制水果碾磨机也能用其他动力驱动。手持 [handbook://item-cottageindustry:millsweep] 畜力转杆按rightmouse装上转杆，就能让役畜替你拉磨。详见 [handbook://craftinginfo-animalpower] 畜力传动。
+
+要从机械动力系统取力，可在碾磨机中心的正上方或正下方接入传动轴。石制水果碾磨机很重，驱动它所需的力矩与磨盘相同。
+
 ## 手册 11：货物储存容器
 
 
@@ -304,7 +304,7 @@ Tip: The bloomery looks hungry, maybe you should push your friends into it? Mayb
 
 后勤充足，胜券在握
 
-这类储存容器只有半格高，便于搬运货物。每种容器都只能存放适合它的物品，例如苹果放进 [handbook://block-cottageindustry:producecrate] 农产品箱，面粉装进 [handbook://block-cottageindustry:sack] 麻袋。空容器无论放在世界中还是物品栏里，都能整齐堆叠。
+这类储存容器只有半格高，便于搬运货物。每种容器都只能存放适合它的物品，例如苹果放进 [handbook://block-cottageindustry:producecrate] 农产品箱，浆果和蛋放进 [handbook://block-cottageindustry:wickerbasket] 柳条篮，面粉装进 [handbook://block-cottageindustry:sack] 麻袋。空容器无论放在世界中还是物品栏里，都能整齐堆叠。
 
 保鲜
 
@@ -313,6 +313,12 @@ Tip: The bloomery looks hungry, maybe you should push your friends into it? Mayb
 自动化
 
 利用机器并合理布置设施，可以自动装填或倒空许多此类容器。它们可以沿 [handbook://block-cottageindustry:cellarskid-north-legs] 地窖滑道滑下，在失去足够速度的位置停下并堆积。如果 [handbook://block-cottageindustry:sack] 麻袋滑过 [handbook://item-cottageindustry:millhopper] 磨坊漏斗，袋中物品会倒入漏斗，之后需要处理留下的空袋。由机器直接装填的容器，如果正下方有滑道，装满后就会从机器落到滑道上。
+
+干草捆
+
+用两根绳子把 64 份干草扎成一个 [handbook://block-cottageindustry:haybale] 干草捆。干草捆和农产品箱一样，可以堆叠，也能沿滑道滑下。手持干草捆对大型饲料槽按rightmouse，就能用干草填满饲料槽。在合成栏里用刀割开草捆，即可取回干草。
+
+提示：手持货物储存容器，对地面按ctrl + rightmouse，即可按特殊外观放置。
 
 ## 手册 12：木槽与踩果池
 
@@ -337,36 +343,30 @@ Tip: The bloomery looks hungry, maybe you should push your friends into it? Mayb
 
 提示：露天的木槽或踩果池会积存雨水，可能稀释甚至毁掉正在浸泡的材料。使用时请在上方搭好屋顶。
 
-## 手册 13：家庭工坊游戏内手册 13
-
-本章节在当前可读取语言资源中没有中文正文。相关材料和加工条件可在下方中文配方摘要查询；原文保留供核对。
-
-<details><summary>查看手册原文</summary>
+## 手册 13：风化架
 
 
-Weathering Rack
+风化架
 
-Left out in the rain
+留给风雨打磨
 
-A  [handbook://block-cottageindustry:weatheringrack-ns] Weathering rack "ages" building materials in bulk. Items placed on the 1x1 rack will weather through different block variants over time when exposed to rain. A simple way to visualize the chain is as follows: Oak log -&gt; aged log -&gt; debarked aged log -&gt; very aged debarked log -&gt; rotten debarked log -&gt; very rotten debarked log -&gt; rot.
+[handbook://block-cottageindustry:weatheringrack-ns] 风化架能批量做旧建筑材料。放在这个占一格地面的架子上，材料会在雨水作用下逐步变成不同的方块。例如：橡木原木 → 陈旧原木 → 去皮陈旧原木 → 去皮老朽原木 → 去皮腐朽原木 → 去皮重度腐朽原木 → 腐烂物。
 
-Loading
+装卸
 
-Use rightmouse to add one item and ctrl + rightmouse to add a stack. A rack holds one kind of item at a time, up to 2 full stacks. Using an empty hand, rightmouse removes one item and ctrl + rightmouse removes a stack. Breaking the rack drops everything on it.
+手持材料按 rightmouse 可放入一件，按 ctrl + rightmouse 可放入一组。架上一次只能放一种材料，最多两整组。空手按 rightmouse 取一件，按 ctrl + rightmouse 取一组。打掉架子时，材料会全部掉落。
 
-Block variants
+方块变体
 
-Only the base materials can be aged. Things made from aged materials, such as ladders or bookshelves, cannot go on the rack. Each material follows its own aging steps and turns to rot after its last step.
+只有基础材料能在架上风化。用陈旧木料做成的梯子、书架等成品不能放上去。每种材料的风化阶段各不相同，走完最后一个阶段都会变成腐烂物。
 
-Rain
+雨水
 
-The rack needs open sky above it; snow does not count. Each step needs its rain first, then the rain has to stop for the step to cure. Rain during the cure sets it back to waiting for the rain to stop. Once cured, the material stays as it is until the next rain and cure. The further along the chain, the more rain each step needs: the first step takes about a day of steady rain, the rotten steps several days. Light rain takes longer. A roof over the rack keeps the rain off, but what has already had its rain still cures. Rain that falls while you are away still counts when you come back.
+风化架上方需要露天，降雪不算雨水。每个阶段都得先淋够雨，再等雨停晾干。晾干时再下雨，就要重新等雨停。材料干透后会保持当前状态，直到再次淋雨并晾干。风化越深，需要的雨水越多：第一阶段约需持续淋一天雨，腐朽阶段则需要好几天，小雨还会更慢。加盖屋顶可以挡雨，已经淋够雨的材料在屋檐下也能晾干。离开期间下的雨在回来后同样会计入。
 
-While it is raining, the rack shows how many more hours of rain are needed. When it is dry, it shows how many more days of rain are needed, or how long until the cure is done.
+下雨时，架子会显示还需淋雨几小时。天晴时，会显示还需几天的雨量，或距离干透还有多久。
 
-Tip: Take your materials off once they look right. Anything left on the rack keeps aging until it becomes rot, which you can put in a  [handbook://craftinginfo-compostbay] compost bay.
-
-</details>
+提示： 材料达到想要的外观后就取下来。一直留在架上会继续风化，最终变成可以放进 [handbook://craftinginfo-compostbay] 堆肥槽的腐烂物。
 
 ## 配方清单
 
@@ -1622,7 +1622,7 @@ GMG	G_G	GMG
 
 </details>
 
-<details><summary>名称未汉化（见物品代码）、干草 · haybale</summary>
+<details><summary>干草捆、干草 · haybale</summary>
 
 **方案 1**
 
@@ -1630,7 +1630,7 @@ GMG	G_G	GMG
 | --- | --- | --- | --- |
 | 投入 G | 干草<br><code>game:drygrass</code> | 16 | 未声明附加限制 |
 | 投入 R | 绳索捆<br><code>game:rope</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 名称未汉化（见物品代码）<br><code>cottageindustry:haybale</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 干草捆<br><code>cottageindustry:haybale</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -1646,7 +1646,7 @@ GRG
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 B | 名称未汉化（见物品代码）<br><code>cottageindustry:haybale</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 B | 干草捆<br><code>cottageindustry:haybale</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 干草<br><code>game:drygrass</code> | 64 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -1714,12 +1714,12 @@ BK
 
 </details>
 
-<details><summary>名称未汉化（见物品代码） · haystack</summary>
+<details><summary>干草堆 · haystack</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 F | 木柴<br><code>game:firewood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 名称未汉化（见物品代码）<br><code>cottageindustry:haystack</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 干草堆<br><code>cottageindustry:haystack</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：3。
 
@@ -2937,14 +2937,14 @@ RRH	RRC	_N_
 
 </details>
 
-<details><summary>名称未汉化（见物品代码） · millsweep</summary>
+<details><summary>畜力转杆 · millsweep</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 F | 木柴<br><code>game:firewood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 排除变体：['copper'] |
 | 投入 R | 绳索捆<br><code>game:rope</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 名称未汉化（见物品代码）<br><code>cottageindustry:millsweep</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 畜力转杆<br><code>cottageindustry:millsweep</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
 
@@ -3141,13 +3141,13 @@ SSS	PNP	PPP
 
 </details>
 
-<details><summary>名称未汉化（见物品代码） · pushbeam</summary>
+<details><summary>人力推杆 · pushbeam</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 F | 木柴<br><code>game:firewood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 排除变体：['copper'] |
-| 产物 | 名称未汉化（见物品代码）<br><code>cottageindustry:pushbeam</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 人力推杆<br><code>cottageindustry:pushbeam</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
 
@@ -3456,7 +3456,7 @@ S_S	SFS	PPP
 
 </details>
 
-<details><summary>名称未汉化（见物品代码） · wickerbasket</summary>
+<details><summary>柳条篮 · wickerbasket</summary>
 
 **方案 1**
 
@@ -3464,7 +3464,7 @@ S_S	SFS	PPP
 | --- | --- | --- | --- |
 | 投入 L | 香蒲<br><code>game:cattailtops</code> | 2 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 名称未汉化（见物品代码）<br><code>cottageindustry:wickerbasket</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 柳条篮<br><code>cottageindustry:wickerbasket</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -3480,7 +3480,7 @@ LSL	L_L	LLL
 | --- | --- | --- | --- |
 | 投入 L | 纸莎草<br><code>game:papyrustops</code> | 2 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 名称未汉化（见物品代码）<br><code>cottageindustry:wickerbasket</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 柳条篮<br><code>cottageindustry:wickerbasket</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 

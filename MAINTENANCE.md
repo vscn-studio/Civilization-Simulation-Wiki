@@ -12,18 +12,21 @@
 | SERAPH_MODS_DIR | 整合包 Mods 目录 |
 | SERAPH_MODCONFIG_DIR | 当前实例的 ModConfig 目录 |
 | SERAPH_SURVIVAL_SOURCE | 生存模拟项目目录 |
+| SERAPH_ACHIEVEMENTS_SOURCE | 成就项目目录，默认使用 Wiki 同级的 Seraph Achievements |
 
 未设置生存模拟目录时，使用 Wiki 同级的 Seraph Living Survival Simulation 项目。其他输入按命令需要提供；缺失时脚本会明确退出。
 
 | 命令 | 更新内容 |
 | --- | --- |
 | npm run inventory | 模组名称、ID、版本、分类与条目 |
-| npm run asset-catalogue | 营养查询数据、配方与游戏内手册 |
+| npm run asset-catalogue | 营养查询数据、配方、游戏内手册、科技树、成就与实操教程 |
 | npm run source-details | 疾病、属性与身体异常说明 |
 | npm run source-feature-pages | 生存配置含义、当前值与校验 |
 | npm run config-inventory 或 npm run config-tables | 从安装包及 ModConfig 重建逐字段说明、当前值、配置教程总表、模组条目和指令索引 |
 
 更换整合包后依次运行 inventory、asset-catalogue、config-tables、source-details、source-feature-pages。模组按包内 modinfo 的 ID 和版本识别。清理整页均由生成器维护的退役条目时，保留有人工正文的页面。
+
+`scripts/progression.py` 按安装包内的科技树、教学章节和中文翻译生成进度资料。实操教程按已安装模组筛选。成就目录会与安装包内嵌的文本逐行比对，若不一致，应选择对应发布版本的成就项目再生成。
 
 逐项配置释义保存在 `scripts/field-help.json`。模组自带的字段帮助也会参与匹配，未收录的字段会使配置生成报错。实例文件归属、使用端、验证步骤与可选文件结构见 `scripts/mod_settings.py`。包内资源的逐字段释义见 `scripts/resource-field-help.json`，同结构文件共用一张表。先核对读取程序再关联文件，避免收录已卸载版本的状态。过滤私有值后只发布字段表，模组的世界参数和资源清单保存在 `scripts/pack-settings.json`。
 

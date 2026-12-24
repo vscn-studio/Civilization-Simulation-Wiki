@@ -6,6 +6,8 @@
 | 模组名称 | Immersive Maps |
 | 模组 ID | <code>immersivemaps</code> |
 | 模组版本 | 1.2.1 |
+| 声明运行端 | 通用 |
+| 声明依赖 | 游戏本体 1.22.7 |
 | 玩法分类 | 交通、地图与搬运 |
 
 ## 使用教程 {#guide}
@@ -18,7 +20,7 @@
 
 ## 聊天指令 {#commands}
 
-此版本未注册独立聊天指令。
+本站暂未收录独立指令。可在游戏内输入 `/help` 或 `.help` 核对。
 
 [配方与游戏内手册](/reference/recipes/immersivemaps)
 

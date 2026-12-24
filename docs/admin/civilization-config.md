@@ -1,6 +1,6 @@
 # 文明模组默认配置
 
-以下是文明模拟 1.0.2 的发布配置示例。实例使用值和操作步骤见[配置教程](/mods/entries/vsscsmod#settings)。主配置支持热重载，传说限制修改后需重启。
+以下是文明模拟 1.0.12 的发布配置示例。实例使用值和操作步骤见[配置教程](/mods/entries/vsscsmod#settings)。主配置支持热重载，传说限制修改后需重启。
 
 ## SeraphCivilizationLoreRestrictions.example.json
 
@@ -39,9 +39,6 @@
 ```json
 {
   "DisableVintageCanvasArtistClass": true,
-  "PaperMaps": {
-    "MaxSheets": 49
-  },
   "ModPolicy": {
     "Enabled": true,
     "Mode": "Whitelist",

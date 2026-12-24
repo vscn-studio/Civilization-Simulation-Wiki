@@ -10,126 +10,144 @@
 
 新手生存指南
 
-生存：不死的艺术
+生存是一门不让自己丢掉小命的艺术。
 
-注意：本指南有意保持简短。其他指南位于左侧的“指南”选项卡中， [https://wiki.vintagestory.at/index.php?title=Survival_Guide_-_Your_first_day] Wiki上还提供了更全面的生存指南。
+这里只介绍最基本的生存技巧。左侧的“指南”选项卡里还有其他教程，也可以到 [https://wiki.vintagestory.at/index.php?title=Survival_Guide_-_Your_first_day] 维基查看完整的生存指南。
 
-初始工具
+第一件工具
 
-寻找 [handbook://item-flint] 燧石或坚硬的 [handbook://item-stone-granite] 石块，它们经常散落在地面上。收集到2块后，按shift+rightmouse将其中1块放在地上，开始 [handbook://craftinginfo-knapping] 打制石器。
+留意地上散落的 [handbook://item-flint] 燧石或其他坚硬的 [handbook://item-stone-granite] 石块。捡到两块后，对准地面按 shift + rightmouse，放下一块，开始 [handbook://craftinginfo-knapping] 打制石器。
 
 扩充物品栏
 
-初始物品栏有10个槽位，你还可以携带最多4个手提篮或其他容器。最基础的容器是 [handbooksearch://手提篮] 手提篮，制作它需要10份香蒲。
-
-收割芦苇或纸莎草以取得所需材料，然后按E打开物品栏进行制作。制作配方可以在 [handbooksearch://手提篮] 手提篮页面中查看。
+初始物品栏有 10 格，此外还能装备最多 4 个篮子或其他容器。最简单的容器是 [handbooksearch://hand basket] 手提篮，用 10 份香蒲就能做一个。收割香蒲或纸莎草后，按 E 打开物品栏制作。配方见 [handbooksearch://hand basket] 手提篮条目。
 
 寻找食物
 
-浆果灌木上的浆果是一种容易获得的食物。想冒险的话，也可以尝试狩猎动物。烤熟的香蒲根是很好的应急食物。留意野生作物，从长远来看，它们会成为重要的食物来源。找到粘土后，务必开始 [handbook://craftinginfo-mealcooking] 烹饪饭菜，
+从浆果丛上摘些浆果最省事。想冒点险，也可以试着打猎。烤熟的香蒲根很适合应急。沿途多留意野生作物，日后它们会成为重要的食物来源。找到粘土后，记得学会 [handbook://craftinginfo-mealcooking] 烹饪菜肴，这样能摄取更多营养。
 
-这样可以大幅提高营养摄入量。
+生火与照明
 
-火种与照明
-
-[handbook://craftinginfo-knapping] 打制一把小刀，用它收集 [handbook://item-drygrass] 干草。将干草放在地上，再放入4份 [handbook://item-firewood] 木柴，
-
-并用 [handbook://item-firestarter] 起火器将其点燃。现在可以用篝火烤制根茎和肉类，也可以点燃由 [handbook://item-stick] 木棍和 [handbook://item-drygrass] 干草制成的 [handbook://block-torch-basic-extinct-up] 火把。
+[handbook://craftinginfo-knapping] 打制一把小刀，用它收集 [handbook://item-drygrass] 干草。把干草铺在地上，添上 4 根 [handbook://item-firewood] 木柴，再用 [handbook://item-firestarter] 起火器点燃。有了篝火，就能烤根茎和肉，还能点燃 [handbook://block-torch-basic-extinct-up] 火把。制作火把需要 [handbook://item-stick] 木棍和 [handbook://item-drygrass] 干草。
 
 战斗
 
-在石器时代进行狩猎和战斗时，可以制作一支 [handbook://item-spear-generic-flint] 长矛或一根 [handbook://item-club-generic-wood] 棒槌。再制作一些 [handbook://item-armor-body-improvised-wood] 简易护甲，获得最基本的防护。
+石器时代可以用 [handbook://item-spear-generic-flint] 长矛或 [handbook://item-club-generic-wood] 棒槌狩猎和战斗。再做一套 [handbook://item-armor-body-improvised-wood] 简易护甲，给自己添点防护。
 
 庇护所
 
-最好在入夜前建造一座小型庇护所。石器时代常用的建筑材料包括 [handbook://block-cob-none] 含草泥土、 [handbook://block-soil-low-none] 泥土、 [handbook://block-packeddirt] 夯实泥土、从遗迹中取得的 [handbook://block-cobblestone-granite] 圆石，以及 [handbook://block-log-placed-oak-ud] 原木。
+最好赶在天黑前搭个小窝。石器时代就能用的建材有 [handbook://block-cob-none] 含草泥土、 [handbook://block-soil-low-none] 泥土、 [handbook://block-packeddirt] 夯实泥土、从遗迹拆下来的 [handbook://block-cobblestone-granite] 圆石和 [handbook://block-log-placed-oak-ud] 原木。
 
 准备过冬
 
-在标准世界中，你大约有70个游戏日为寒冷季节做准备。届时作物将无法生长，野生动物提供的肉类也会减少，同时你还会受到低温的影响。建议通过 [handbook://gamemechanicinfo-foodpreservation] 保存食物和 [handbook://gamemechanicinfo-animalhusbandry] 饲养动物来储备食物。
+在标准世界中，你大约有 70 个游戏日准备过冬。天冷后作物无法生长，野兽身上的肉也会减少，你自己还可能受冻。建议提前学会 [handbook://gamemechanicinfo-foodpreservation] 保存食物和 [handbook://gamemechanicinfo-animalhusbandry] 饲养动物，备足口粮。
 
-有关后续发展，请参阅 [handbook://craftinginfo-progressionguide] 进阶指南。
+想知道接下来该做什么，请看 [handbook://craftinginfo-progressionguide] 进阶指南。
 
 ## 手册 2：进阶指南
 
 
 进阶指南
 
-求知欲是人类一切进步的基础
+学习的欲望是人类进步的基础
 
 石器时代
 
-通过 [handbook://craftinginfo-knapping] 打制石器制作石制工具，学会生火、采集食物并建造住所。
+通过 [handbook://craftinginfo-knapping] 打制石器获得武器和工具，生火，觅食和建造庇护所。
 
 另请参阅： [handbook://craftinginfo-starterguide] 新手生存指南
 
 陶器时代
 
-学习并掌握 [handbook://craftinginfo-clayforming] 粘土塑形。寻找并挖掘一些 [handbook://block-rawclay-red-verysparse] 粘土，
+学习并掌握 [handbook://craftinginfo-clayforming] 粘土塑形。寻找并挖掘一些 [handbook://block-rawclay-red-verysparse] 粘土来制作 [handbook://block-storagevessel-blue-raw] 陶罐，用于存储；
 
-制作可用于储存物品的粘土 [handbook://block-storagevessel-blue-raw] 储物陶罐、用于烹饪和进食的 [handbook://block-claypot-blue-raw] 烹饪锅与 [handbook://block-bowl-blue-raw] 碗，以及为进入铜器时代做准备的 [handbook://block-crucible-blue-raw] 坩埚和 [handbook://block-toolmold-blue-raw-pickaxe] 工具模具。现在也是开始 [handbook://gamemechanicinfo-farming] 耕作的好时机。
+制作 [handbook://block-claypot-blue-raw] 烹饪锅和 [handbook://block-claypot-blue-raw] 碗，用于烹饪和进食；以及 [handbook://block-crucible-blue-raw] 坩埚和 [handbook://block-toolmold-blue-raw-pickaxe] 工具模具，准备进入
 
-一套木制札甲（ [handbook://item-armor-head-lamellar-wood] 头盔、 [handbook://item-armor-body-lamellar-wood] 胸甲、 [handbook://item-armor-legs-lamellar-wood] 腿甲）
+铜器时代。同时也是开始 [handbook://gamemechanicinfo-farming] 耕作的好时机。
 
-能够在面对低等级敌人时提供一些额外防护。如果拥有大量亚麻， [handbooksearch://软甲] 软甲也是极佳的选择。
+准备一套木制 [handbook://craftinginfo-armor] 扎甲（   [handbook://item-armor-head-lamellar-wood] 头盔、 [handbook://item-armor-body-lamellar-wood] 护胸和 [handbook://item-armor-legs-lamellar-wood] 护腿）在面对低威胁敌人时提供了
 
-铜器时代早期
+一些额外防护。或者如果你有很多亚麻，可制作效果不错的 [handbooksearch://软甲] 布甲。
 
-是时候制作铜镐和铜锤了！使用粘土塑形制作镐模具和锤模具，然后将其烧制。收集40个 [handbook://item-nugget-nativecopper] 铜金属粒。你可以找到 [handbook://block-looseores-nativecopper-granite-free] 散落在地表的铜金属粒，它们也表示地下可能存在铜矿床。铜金属粒还可以从 [handbook://block-lootvessel-ore] 破裂矿物陶罐中获得，也可以通过 [handbook://gamemechanicinfo-panning] 淘沙处理沙子和砂砾获得，或向商人购买。准备 [handbook://craftinginfo-charcoalburning] 木炭，在篝火中熔炼铜。另请参阅： [handbook://craftinginfo-smelting] 冶炼指南。
+前铜器时代
 
-将熔化的铜倒入镐模具和锤模具中。锤子可以敲碎你使用崭新的铜镐开采到的铜矿石。
+是时候制作铜镐和锤子了！用粘土制作镐头和锤头模具并烧制。寻找
 
-铜器时代后期
+到40个 [handbook://item-nugget-nativecopper] 铜金属粒。你可以在地面上发现 [handbook://block-looseores-nativecopper-granite-free] 散落的矿物石子(这也表明地下
 
-开采足够多的铜矿，并制作一个 [handbook://block-toolmold-blue-fired-anvil] 砧模具。
+有矿脉！)，你还可以打破 [handbook://block-lootvessel-ore] 破裂的矿物陶罐时掉落，也可以 [handbook://gamemechanicinfo-panning] 淘洗沙子
 
-铸造出砧后，便可以制作 [handbook://item-saw-copper] 锯等精良工具，锯可以用来制作木板。
+和沙砾获得，或者从商人处购买。获取 [handbook://craftinginfo-charcoalburning] 木炭并在篝火上熔炼铜矿粒。
 
-木板除了其他用途外，还能用来制作 [handbooksearch://盾牌] 盾牌和木桶。
+另请参阅： [handbook://craftinginfo-smelting] 冶炼指南。将熔化的铜倒入镐头和锤头的模具中。锤子可以
 
-木桶可以保存蔬菜，并将生皮加工成制作皮革 [handbook://craftinginfo-armor] 盔甲所需的 [handbook://item-leather-normal-plain] 皮革。
+让你粉碎铜矿石，你可以使用崭新的铜镐采集铜矿石。
+
+后铜器时代
+
+开采足够多的铜矿并铸造一个 [handbook://block-toolmold-blue-fired-anvil] 砧模具。铸造出砧后，你将能够制作出
+
+更好的工具，例如 [handbook://item-saw-copper] 锯子，可以让你制作木板。
+
+你可以使用木板来制作
+
+[handbooksearch://盾] 盾牌和木桶，可储存蔬菜并生产制作 [handbook://craftinginfo-armor] 盔甲的 [handbook://item-leather-normal-plain] 皮革。
 
 青铜时代
 
-获得以下3种青铜中的一种：
+获得青三类青铜的其中之一：
 
-- [handbook://item-ingot-tinbronze] 锡铜：寻找锡矿，并将其与铜混合
+-  [handbook://item-ingot-tinbronze] 锡铜：找到锡矿石，将它们与铜按比例混合熔融
 
-- [handbook://item-ingot-bismuthbronze] 铋铜：寻找锌矿和铋矿，并将其与铜混合
+-  [handbook://item-ingot-bismuthbronze] 铋铜：找到锌和铋矿石，将它们与铜按比例混合熔融
 
-- [handbook://item-ingot-blackbronze] 黑铜：寻找金矿和银矿，并将其与铜混合
+-  [handbook://item-ingot-blackbronze] 黑铜：找到金和银矿石，将它们与铜按比例混合熔融
 
-寻找这些矿石的方法：
+找到这些矿石的方法：
 
--锡：可在地下找到，极少出现在地表；也可向商人购买，或极少从破裂矿物陶罐和 [handbook://block-pan-wooden] 淘沙中获得。
+- 锡：地下矿脉；稀有生成在地表；商人交易；破裂的矿石陶罐
 
--锌和铋：可在地下找到，也可极少从破裂矿物陶罐或商人处获得。
+少量掉落或通过 [handbook://block-pan-wooden] 淘沙获取。
 
--金和银：存在于石英矿床中，但需要使用炸弹或青铜镐才能开采；也可极少从破裂矿物陶罐中获得。
+- 锌和铋：地下矿脉；破裂的矿石陶罐少量掉落或商人交易获得。
 
-寻找地下矿石时，可以使用 [handbook://gamemechanicinfo-prospecting] 探矿镐帮助缩小搜索范围。
+- 金和银：伴生在石英矿脉中，但需要炸弹炸开或青铜镐才能开采；
+
+破裂的矿石陶罐少量掉落。
+
+在寻找地下矿脉时，请使用 [handbook://gamemechanicinfo-prospecting] 探矿镐来帮助缩小范围。
 
 铁器时代
 
-寻找铁矿并开采含铁矿石，然后使用 [handbook://item-burnedbrick-fire] 烧制好的耐火砖建造 [handbook://block-bloomerybase-north] 锻铁炉基座和 [handbook://block-bloomerychimney] 锻铁炉烟囱。确保准备了足够的煤或木炭。
+寻找铁矿，开采含铁矿石并使用烧制好的 [handbook://item-burnedbrick-fire] 耐火粘土砖建造 [handbook://block-bloomerybase-north] 锻铁炉基座
 
-将铁矿粒和煤放入锻铁炉中，然后将其点燃。大约1个游戏日后，锻铁炉会停止燃烧，此时可以将其破坏并取得 [handbook://item-ironbloom] 铁坯。
+和 [handbook://block-bloomerychimney] 锻铁炉烟囱。确保你有足够的煤炭或木炭。将铁矿金属块和煤放入
 
-铁坯必须在砧上锻打成铁锭，铁锭随后可以继续锻造成工具。使用的砧必须达到青铜级或更高等级。铁类金属需要更高的温度才能加工，因此还应准备一个 [handbooksearch://风箱] 风箱来提高温度。
+锻铁炉里并点燃。大约一天后锻铁炉停止燃烧，打破它来获得 [handbook://item-ironbloom] 铁坯。
 
-精炼铁坯的过程可以 [handbook://gamemechanicinfo-mechanicalpower] 使用柄锤实现机械化。
+必须在砧上锻打铁坯得到铁锭，而锻打铁锭又可以加工成铁制工具。
 
-锻铁炉还可以将石英熔炼成玻璃。 [handbook://block-glass-plain] 玻璃可用于装饰和制作提灯，
+砧必须是青铜级或更高。
 
-还能用于建造温室，从而扩大可以种植的作物种类。
+锻打铁坯可以用 [handbook://gamemechanicinfo-mechanicalpower] 机械柄锤来自动化。
 
-铁器时代后期
+锻铁炉也可以将石英熔炼成玻璃。  [handbook://block-glass-plain] 玻璃用于装饰，也可用于制作提灯，
 
-如果你在旅途中发现了陨铁，并且已经熟练掌握铁器加工，便可以考虑通过锻造制作一个铁砧。铁砧能够用于加工陨铁，使制成工具的耐久度提高约20%。
+你还可以建造温室来扩大你可以种植的作物种类。
+
+后铁器时代
+
+如果你在旅途中遇到陨铁，并且对铁器加工有一定的把握，那么锻造
+
+一个铁砧可能是明智之举，它能让你锻打陨铁工具，耐久度比铁工具
+
+提高大约20%。
 
 钢铁时代
 
-钢制工具的耐久度是铁制工具的2.5倍，但炼钢是一个复杂且耗时的过程。准备好迎接这项挑战后，请查阅 [handbook://gamemechanicinfo-steelmaking] 炼钢指南。
+与铁相比，钢工具的耐久度提高了2.5倍，但制造钢铁是一个复杂且
+
+耗时的过程。一旦你准备好实现这一壮举，请前往 [handbook://gamemechanicinfo-steelmaking] 炼钢指南。
 
 ## 手册 3：制作机制：打制石器
 
@@ -192,32 +210,26 @@
 
 可以从碗中进食。如果你想倒掉而不是吃掉碗或烹饪锅的东西，可以直接把它倒进水里。
 
-查阅 [handbooksearch://配方] 菜谱来获得更具体的说明和配料清单。简单的熟食，例如烤肉
+查阅 [handbooksearch://meal recipe] 菜谱来获得更具体的说明和配料清单。简单的熟食，例如烤肉
 
 或 [handbook://item-vegetable-cookedcattailroot] 烤芦苇根，可以轻松地在篝火上烤制，不需要烹饪锅。其他烹饪
 
-另请参阅 [handbooksearch://面团] 面包，以及 [handbooksearch://馅饼] 馅饼制作！
+另请参阅 [handbooksearch://dough] 面包，以及 [handbooksearch://pie recipe] 馅饼制作！
 
 ## 手册 6：制作机制：烧制木炭
 
 
 烧制木炭
 
-煤炭，工业革命的代名词。
+说起工业革命，哪能少得了煤炭。
 
-[handbook://item-charcoal] 木炭是最早能够提供足够高温、用于熔炼金属矿石的燃料。
+在你最早能获得的燃料中， [handbook://item-charcoal] 木炭的火力足以熔炼金属矿石。烧炭要用大量木柴，没准得砍光一两片林子才够。
 
-制作木炭需要消耗大量木柴，你可能得砍掉一两片森林才能备齐材料。
+备足木柴后，挖一个炭坑。尺寸可以自定，最大为 11×11×11 格，起步时有 2×2×2 格就够了。坑壁和坑底必须全部用不透气、不可燃的方块砌成。将木柴整堆码满炭坑，一格都别空着。留出空隙会让木柴起火，烧成灰烬。最后用不可燃方块封住坑顶，只露出一堆木柴的顶面。
 
-收集到足够的木柴后，挖一个炭坑。炭坑可以采用任意尺寸，但最大不能超过11×11×11个方块；刚开始时，2×2×2的大小就足够了。炭坑必须完全由气密且不可燃的方块建成。用整堆木柴填满炭坑，确保内部没有任何空方块。任何空气空隙都会起火，使木柴烧成灰烬。用不可燃方块将填满的炭坑完全封住，但要留下其中一堆木柴的顶部，使其暴露在空气中。
+在露出的木柴堆上用干草和另外 4 根木柴搭起 [handbook://block-firepit-lit] 篝火。点火后，务必在游戏内 30 分钟内用实心方块封住坑口。要是炭坑开始平稳地冒烟，不到一个游戏日就能收炭了！要是听见燃烧声，赶紧打开炭坑灭火。多半是哪里漏了气，或是坑壁里混入了易燃方块。
 
-使用干草和另外4份木柴，在暴露的木柴堆顶部搭建一个 [handbook://block-firepit-lit] 篝火并将其点燃。
-
-随后迅速用实心方块将其盖住并密封炭坑——你必须在游戏内30分钟内完成这一步。如果炭坑开始平稳地冒烟，那么不到一个游戏日，你就能收获木炭！如果听到燃烧声，应立即打开炭坑并迅速灭火——这说明你可能漏封了某处，或者使用了可燃方块建造墙体。
-
-获得所需材料后，也可以使用 [handbooksearch://窑门] 窑门和 [handbook://block-trapdoor-plate-iron-1] 铁活板门。
-
-它们在关闭时同样可以充当实心墙体，让你建造便于进出且可以长期使用的木炭烧制设施。只需记住，整个设施都必须使用不会燃烧的材料建造！
+等材料齐了，还可以装上 [handbooksearch://kiln door] 窑门和 [handbook://block-trapdoor-plate-iron-1] 铁活板门。关上后，它们和实心墙一样能密封炭坑。这样既方便进出，又能反复使用。记得整座炭窑都得用不怕火的材料建造！
 
 ## 手册 7：游戏机制：耕作
 
@@ -234,7 +246,7 @@
 
 湿度
 
-作物需要湿度才能生长。在距离水源三格以内种植作物，有助于维持良好的土壤湿度。不过，即使周围没有水源，也可以通过使用 [handbooksearch://洒水壶] 洒水壶或依靠自然降雨来增加土壤湿度。
+作物需要湿度才能生长。在距离水源三格以内种植作物，有助于维持良好的土壤湿度。不过，即使周围没有水源，也可以通过使用 [handbooksearch://watering can] 洒水壶或依靠自然降雨来增加土壤湿度。
 
 播种
 
@@ -242,7 +254,7 @@
 
 土壤养分
 
-翻耕后的农田提示会显示该格土壤的三种养分状态（N、P、K）。不同作物需要不同的养分，并会在生长过程中消耗土壤中的养分。如果所需养分不足，作物会生长得更慢。合理的做法是轮作，让每次种植的作物消耗不同的养分。让农田休耕一段时间会自然恢复养分。世界中还有多种 [handbooksearch://肥料] 肥料，可更快地补充养分。
+翻耕后的农田提示会显示该格土壤的三种养分状态（N、P、K）。不同作物需要不同的养分，并会在生长过程中消耗土壤中的养分。如果所需养分不足，作物会生长得更慢。合理的做法是轮作，让每次种植的作物消耗不同的养分。让农田休耕一段时间会自然恢复养分。世界中还有多种 [handbooksearch://fertilizer] 肥料，可更快地补充养分。
 
 温度
 
@@ -250,77 +262,61 @@
 
 收获
 
-作物成熟后，可以用手收获，也可以用 [handbooksearch://镰刀] 镰刀收获。
+作物成熟后，可以用手收获，也可以用 [handbooksearch://scythe] 镰刀收获。
 
 害虫
 
-某些动物（如野兔）会试图吃掉你的作物。建议用 [handbook://block-roughhewnfence-oak-ew-free] 粗木栅栏或其他障碍物来保护农田。
+某些动物（如野兔）会试图吃掉你的作物。建议用 [handbooksearch://rough-hewn fence] 粗木栅栏或其他障碍物来保护农田。
 
 ## 手册 8：游戏机制：食物保存
 
 
 食物保存
 
-罐子里的夏天！
+把夏日滋味装进罐子里！
 
-保存食物可以大幅延长其保质期。在炎热气候或夏季，食物会因高温而更快腐坏；在食物较为匮乏的漫长冬季，保存食物也尤为重要。食物有多种保存方法，同时采用多种方法可以使保鲜效果成倍提升。
+天气越热，食物坏得越快。无论是应对炎热的夏季，还是熬过食物短缺的漫长冬季，学会储存食物都很重要。多种保鲜方法配合使用，效果还能相乘。
 
 地窖
 
-任何完全封闭的空间都可视为地窖，并且全年都能保持较低且稳定的温度。最简单的地窖是在地面挖出一个1×2×1的空间，在其中放入容器，再用泥土将其盖住。更完善的地窖最大可达到7×7×7个方块，并可安装一扇门。要确认地窖是否正常发挥作用，请查看其中任意容器的方块信息。应尽量使食物腐坏速度降至最低。地窖的墙壁应使用泥土、砖块或石质材料建造。
+完全封闭的空间都可作为地窖，常年保持稳定的低温。最简单的办法是挖一个 1×2×1 格的坑，放入容器，再盖上泥土。大些的地窖可以装门，最大尺寸为 7×7×7 格。墙壁宜用泥土、砖块或石材砌成。想确认地窖是否有效，查看里面任一容器的方块信息即可，食物腐坏速度越低越好。
 
 瓦罐
 
-将 [handbook://craftinginfo-mealcooking] 饭菜放入 [handbooksearch://陶瓷瓦罐] 瓦罐中，可以略微延长保存时间；使用 [handbook://item-beeswax] 蜂蜡或 [handbook://item-fat] 脂肪密封瓦罐，则能进一步将腐坏速度降低至原来的1/10。
-
-要密封瓦罐，只需将其放在地上，再对其使用密封材料。在地窖中放置一个 [handbook://block-shelf-normal-east] 架子，可以方便地整理和存放瓦罐。
+把 [handbook://craftinginfo-mealcooking] 菜肴装进 [handbooksearch://ceramic crock] 瓦罐能稍微延长保质期。再用 [handbook://item-beeswax] 蜂蜡或 [handbook://item-fat] 脂肪封口，腐坏速度就能降到封口前的十分之一。将瓦罐放在地上，对它使用封口材料即可。在地窖里放个 [handbook://block-shelf-normal-east] 架子，收纳瓦罐更方便。
 
 储物陶罐
 
-[handbook://block-storagevessel-blue-raw] 储物陶罐非常适合存放谷物、面包等谷物制品以及生蔬菜。
+[handbook://block-storagevessel-blue-raw] 储物陶罐适合存放谷物、面包等谷物制品和生蔬菜。
 
 腌制
 
-获得盐后，可以在木桶中腌制肉类和蔬菜；具体配方可在手册中查询。
+有了盐，就能用木桶腌制肉类和蔬菜。具体配方可在手册中查询。
 
 ## 手册 9：游戏机制：动物养殖
 
 
 畜牧业
 
-开始农业革命！
+掀起农业革命吧！
 
-绵羊、山羊、猪、鸡和野兔都可以被饲养成能稳定提供资源的牲畜。遇到它们时，可以用围栏将其圈住、将其赶到合适的位置，或者在条件允许时使用 [handbooksearch://篮筐陷阱] 篮筐陷阱或 [handbooksearch://板条箱陷阱] 板条箱陷阱将其捕获。
+绵羊、山羊、猪、鸡和野兔都能圈养，稳定地提供物资。遇到它们时，可以就地围上栅栏，也可以把它们赶到选好的地方。条件合适时，还能用 [handbooksearch://basket trap] 篮筐陷阱或 [handbooksearch://crate trap] 板条箱陷阱捕捉。装有食物的饲料槽也能引来动物。鸡、野兔等小动物用 [handbook://block-trough-genericwood-small-ns] 小饲料槽，猪、绵羊、山羊等大动物用 [handbook://block-trough-genericwood-large-head-north] 大饲料槽。
 
-动物也会被装有食物的饲料槽吸引。鸡、野兔和其他小型动物应使用 [handbook://block-trough-genericwood-small-ns] 小型饲料槽，猪、绵羊、山羊和其他大型动物则应使用 [handbook://block-trough-genericwood-large-head-north] 大型饲料槽。
+饲养与繁殖
 
-饲养牲畜
-
-给动物喂食可以使其繁殖后代，并防止它们在冬季体重下降。大多数动物只需让一对可繁殖的个体获得足够的食物，并等待一段时间即可繁殖；但家禽（鸡）还需要 [handbook://block-henbox] 鸡窝，以便产蛋和孵化鸡蛋。
-
-如果鸡窝数量不足，母鸡就会把蛋产在地面上。这些蛋不会孵化，但仍然可以食用。
+喂食能让动物繁殖，还能防止它们在冬天掉膘。大多数动物只要凑成能繁殖的一对，喂饱后等上一段时间，就会有后代。鸡还需要 [handbook://block-henbox] 鸡窝来下蛋和孵蛋。鸡窝不够时，母鸡会把蛋下在地上。这些蛋孵不出小鸡，但可以吃。
 
 驯化
 
-以这种方式繁殖的动物会在数代之后逐渐降低对玩家的恐惧和攻击性。动物达到第3代后，还可以使用 [handbooksearch://屠宰刀] 屠宰刀将其立即宰杀。
+经过几代繁育，动物会逐渐不再怕人，也不再那么容易攻击玩家。从第 3 代起，用 [handbooksearch://cleaver] 屠宰刀就能一刀宰杀。
 
-乳畜养殖
+挤奶
 
-母羊和母山羊在近期生产后可以挤奶。它们的驯化程度越高，愿意产奶的概率就越高。牛奶会很快腐坏，因此应及时饮用，或将其用于 [handbook://craftinginfo-cheese] 制作奶酪，否则就会白白浪费！
+母绵羊和母山羊刚产下幼崽后就可以挤奶。驯化程度越高，挤奶成功的几率越大。奶很容易变质，记得趁新鲜喝掉，或用来 [handbook://craftinginfo-cheese] 制作奶酪！
 
 养蜂
 
-要获得蜂蜡和蜂蜜，需要制作 [handbooksearch://蜂箱] 蜂箱，供野生蜜蜂分群入住。
-
-务必在周围种植一些花。对已有蜂群的蜂箱按rightmouse，可以将其放入一个空闲的背包槽位。把蜂箱带到所需位置后，
-
-使用Ctrl+鼠标滚轮选中对应的背包槽位，即可重新放下蜂箱。
-
-蜜蜂会采集附近花朵的花粉，并缓慢生产蜂蜜。蜂群繁盛的蜂箱还会进行分群，在附近的空蜂箱中建立新的蜂群。蜂群成熟后，破坏蜂箱即可取得 [handbook://item-honeycomb] 蜜脾，但这很可能会激怒蜜蜂。如果附近恰好有
-
-[handbook://item-strawdummy] 可能被误认为是你的东西，愤怒的蜜蜂就可能被其吸引。
-
-可以在敞口容器上方挤压蜜脾，或使用 [handbooksearch://榨汁机] 榨汁机将蜂蜜榨出，并留下蜂蜡。蜂蜜可以使用任何液体容器储存和搬运。
+要获取蜂蜡和蜂蜜，先制作 [handbooksearch://skep] 蜂箱，等野蜂分蜂时迁入。别忘了在周围种些花。对准已有蜂群的蜂箱按 rightmouse，就能把它放进空的背包槽位。带到目的地后，按住 Ctrl 并滚动鼠标滚轮，选中那个背包槽位，再放下蜂箱。蜜蜂会到附近的花上采蜜，慢慢酿成蜂蜜。蜂群壮大后，还会分出一群入住附近的空蜂箱。等蜂群成熟，打破蜂箱就能取得 [handbook://item-honeycomb] 蜜脾，不过这很可能会激怒蜜蜂。要是附近正好有个 [handbook://item-strawdummy] 长得像你的家伙，蜂群也许就冲它去了。把蜜脾放在敞口容器上方挤压，或用 [handbooksearch://fruitpress] 榨汁机压榨，就能取出蜂蜜，留下蜂蜡。任何能装液体的容器都可以用来储存和运送蜂蜜。
 
 ## 手册 10：游戏机制：淘沙
 
@@ -358,13 +354,13 @@
 
 制作金属工具需要冶炼出铜或铜合金。在此之前需要准备木炭、粘土
 
-和铜矿金属粒和一对 [handbooksearch://木钳] 木钳。通过 [handbook://craftinginfo-clayforming] 塑造泥胚制作坩埚并在 [handbook://block-pitkiln] 坑窑中烧制。
+和铜矿金属粒和一对 [handbooksearch://tongs] 木钳。通过 [handbook://craftinginfo-clayforming] 塑造泥胚制作坩埚并在 [handbook://block-pitkiln] 坑窑中烧制。
 
-木炭可以通过 [handbook://craftinginfo-charcoalburning] 烧制木炭获得。在开始前还要有至少一个已烧制完成的 [handbooksearch://模具] 工具模具。建议最先制作镐和锤模具。也不要忘记制作一个 [handbooksearch://木钳] 木钳（放在副手位）来夹持灼热的熔融铁水。
+木炭可以通过 [handbook://craftinginfo-charcoalburning] 烧制木炭获得。在开始前还要有至少一个已烧制完成的 [handbooksearch://mold] 工具模具。建议最先制作镐和锤模具。也不要忘记制作一个 [handbooksearch://tongs] 木钳（放在副手位）来夹持灼热的熔融铁水。
 
 准备完成后，将坩埚放入篝火并右键篝火，在坩埚的4格栏位中放入金属矿粒，然后在篝火中放入木炭并点燃。每个栏位最多可以放入128个金属矿粒，共四个栏位。但是加入的金属量越多，融化所需要的时间越长。均匀地填充栏位时效率更高。
 
-在金属完全融化后，副手用 [handbooksearch://木钳] 木钳将坩埚从篝火中取出，对准模具按住
+在金属完全融化后，副手用 [handbooksearch://tongs] 木钳将坩埚从篝火中取出，对准模具按住
 
 rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入100单位
 
@@ -383,19 +379,11 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 锻造
 
-砧准备好了吗？该动真格了。
+砧备好了？该动真格了。
 
-锻造是迈入铜器时代后期及更高阶段的关键。如果还没有砧，可以通过
+想迈入铜器时代后期并继续发展，就得学会锻造。还没有砧的话，先通过 [handbook://craftinginfo-clayforming] 粘土塑形制作砧模具。烧好模具后，浇入 900 单位的铜或青铜。你还需要一把 [handbook://item-hammer-copper] 锤。先 [handbook://craftinginfo-smelting] 熔炼几块要锻打的 [handbook://item-ingot-copper] 金属锭。建一座 [handbook://block-forge] 熔炉，装入 [handbook://craftinginfo-charcoalburning] 木炭。按 rightmouse 放入一两块金属锭，再手持火把点燃熔炉，把金属锭加热到白炽。温度足够高时，取出金属锭放到砧上，从出现的配方中选好要锻造的物品。按 toolmodeselect 切换锤子的工具模式，把金属敲到所需的体素位置，再去掉多余的部分。金属不够时，可以用同样的方法再加几块锭。
 
-[handbook://craftinginfo-clayforming] 粘土塑形制作砧模具，将其烧制后倒入900单位的铜或青铜。
-
-你还需要一把 [handbook://item-hammer-copper] 锤子。先 [handbook://craftinginfo-smelting] 熔炼一些准备用于锻造的 [handbook://item-ingot-copper] 金属锭。建造一个 [handbook://block-forge] 锻炉，并在其中放入 [handbook://craftinginfo-charcoalburning] 木炭。按rightmouse将1至2个金属锭放入锻炉，
-
-再手持火把将其点燃，把金属锭加热至白热温度。金属锭达到足够温度后，将其从锻炉中取出并放在砧上。此时会显示可用的锻造配方，请仔细选择要制作的物品。使用锤子的不同工具模式（按toolmodeselect切换），
-
-将金属敲入所需的体素位置，并去除多余的金属。如果金属量不足，可以用相同的方法继续加入金属锭。
-
-恭喜！你现在已经是一名锻造大师了\o/
+恭喜，你现在是锻造大师了！\o/
 
 ## 手册 13：游戏机制：矿物勘探
 
@@ -444,9 +432,9 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 锡石通常仅少量发现 - 此区域万分之三，这意味着如果要开采整个
 
-区域，大约 10000 个岩石方块中有 3 个含有这种矿石。数值显示为
+区域，大大约每 10000 个岩石方块中有 3 个含有这种矿石。数值显示为
 
-超高意味着你在这里找到这种矿石的机会最大。在这里发现铬铁矿比
+“极其富集”意味着你在这里找到这种矿石的机会最大。在这里发现铬铁矿比
 
 锡石更常见 - 万分之五，虽然数值很低，但可以找到数量更高的区域。
 
@@ -510,67 +498,69 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 ## 手册 15：制作机制：盔甲
 
 
-盔甲
+护甲
 
-你变得更加抗打了。
+挨打时更能扛。
 
-选择合适的盔甲能决定你的输赢。低等级的盔甲在对抗高等级的攻击
+选对护甲，往往就是胜负之差。低级护甲遇到高级攻击很快就会损坏，高级护甲则造价高昂，各有取舍。下面介绍几种护甲。
 
-时会很快损坏，而高级盔甲也非常昂贵——每一种都有其优点和缺点。
+（想了解自定义护甲，请 [handbook://craftinginfo-customarmor] 查看这里。）
 
-以下是不同种类防护：
+[handbooksearch://shield] 盾牌
 
-[handbooksearch://盾] 盾牌
+最便宜的防护是盾牌，例如 [handbook://item-shield-crude] 粗制护盾。
 
-最便宜的防护形式是盾牌，例如 [handbook://item-shield-crude] 粗制护盾。
+[handbook://item-armor-body-improvised-wood] 简易护甲
 
-[handbook://item-armor-body-improvised-wood] 简易盔甲
+最早能做的护甲，只保护躯干，头部和腿部仍然暴露。它挨不了几下，但危急时刻能救命。
 
-你可以制作最早的盔甲类型。仅保护你的躯体，同时让你的头部和
+[handbooksearch://lamellar] 札甲
 
-腿部暴露在外。它在损坏前只能承受几下攻击，但在危急时刻仍然
+需要毛皮，制作费些工夫，却能以较低成本提供更好的防护。可以用木头、铜或青铜制作札甲。
 
-可以挽救你的生命。
+[handbooksearch://leather] 皮甲
 
-[handbooksearch://札甲] 札甲
+在灵活性和防护之间取得良好平衡。
 
-由于需要毛皮，需要付出更多功夫，但提供更好的防护，而且还是
+[handbooksearch://gamb] 绗缝亚麻甲
 
-相对较低的制造成本。你可以用木头、铜或青铜制作扎甲。
+由大量亚麻布层层制成，虽然耗布很多，却能提供很好的防护，同时保留相当的灵活性。
 
-[handbooksearch://皮革] 皮甲
+[handbooksearch://brigandine] 锁甲
 
-在防护与机动性之间实现良好的平衡。
+厚重的金属护甲，防护很强，但会牺牲灵活性。可以用铜、青铜或铁制作。
 
-[handbooksearch://软甲] 布甲
+[handbooksearch://chain] 链甲
 
-由大量亚麻布制成。制作需要大量的亚麻布，因此可以提供很好的
+锻造链甲很费工，却能提供很好的防护，而且相当轻便。可以用铜、青铜或铁制作。
 
-防护而不会失去太多的机动性。
+[handbooksearch://scale] 鳞甲
 
-[handbooksearch://板条甲] 板条甲
+重型护甲，防护近乎无懈可击，但耗材多、行动也不灵活。可以用铜、青铜或铁制作。
 
-重型盔甲。以降低机动性为代价来提供强大的防护。你可以用铜、
+[handbooksearch://plate] 板甲
 
-青铜或铁制作板条甲。
+穿上它，你就是一辆人形坦克。最高等级的钢板甲几乎能让你刀枪不入，但记得多带食物，别指望穿着它还能逃离战场。
 
-[handbooksearch://链甲] 链甲
+防护等级与伤害抗性
 
-虽然链子要花很多功夫才能锻造，它提供了很好的防护，同时仍然
+每套护甲都有三种防护等级，分别对应钝击、穿刺和劈砍。等级越高，抗性越强。攻击等级高于对应防护等级时会造成全额伤害。防护等级达到或超过攻击等级时，伤害会降低，等级差越大，减伤越多。
 
-非常轻巧。你可以用铜、青铜或铁制作链甲。
+属性减益
 
-[handbooksearch://鳞甲] 鳞甲
+部分护甲还会带来属性减益，可能影响以下一项或多项机制。
 
-重型盔甲。几乎无法穿刺，但材料也很昂贵并且机动性差。你可以
+—饥饿惩罚：更容易饿。
 
-用铜、青铜或铁制作鳞甲。
+—治疗惩罚：使用膏药等治疗物品需要更久。
 
-[handbooksearch://板甲] 板甲
+—移动速度惩罚：移动速度降低。
 
-把你变成一个步行坦克。最高等级的钢板盔甲，让你几乎无懈可击。
+—精准度惩罚：远程武器散布更大，更难命中。
 
-但一定要随身携带大量食物，不要指望穿着它就能逃脱战斗。
+—装填速度惩罚：远程武器装填弹药需要更久。
+
+护甲越重，通常带来的惩罚也越多、越重。
 
 ## 手册 16：游戏机制：机械动力
 
@@ -579,68 +569,80 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 机械动力是通往繁荣之路。
 
-机械动力目前可用于机械化研磨、自动加工 [handbook://item-ironbloom] 铁坯或锻造各种金属板，还可驱动 [handbook://block-archimedesscrew-straight] 阿基米德螺旋输送机来运输物品。你需要制作一个 [handbook://block-windmillrotor-wood-north] 木制风车轴、至少4块 [handbook://item-sail] 翼板，以及若干 [handbook://block-woodenaxle-ud] 木制传动轴和 [handbook://block-angledgears-s] 正角齿轮。风车至少需要5格垂直空间，
+机械动力能带动石磨研磨谷物，驱动柄锤加工 [handbook://item-ironbloom] 铁坯、锻造各种金属板，还能驱动 [handbook://block-archimedesscrew-straight] 阿基米德螺旋泵运送物品。先做一个 [handbook://block-windmillrotor-wood-north] 木制风车轴、至少四块 [handbook://item-sail] 翼板，以及一些 [handbook://block-woodenaxle-ud] 木制传动轴和 [handbook://block-angledgears-s] 正角齿轮。风车需要至少五格高的空间，而且通常装得越高，风力越强。将风车轴装在塔楼或高层建筑的侧面，从背面接上传动轴和齿轮，将动力引向机器。
 
-而且通常架设得越高，获得的风力越强，因此可以先将风车轴安装在塔顶或高大建筑的侧面。风车轴背面可连接传动轴和齿轮，将动力传递给机器。
+其他动力来源：在湍急的溪流上可以建造 [handbook://block-waterwheel-3m-north] 水车，这种溪流多见于丘陵和山区。进入铁器时代后，还能制作 [handbook://block-windmillrotor-metal-north] 金属风车轴，风轮直径最大可达普通风车的两倍。无论风车大小，与其他风车的距离都要至少达到自身直径的一倍半，以免乱流降低输出功率。
 
-其他动力来源：除了普通风车外，还可在湍急溪流上建造 [handbook://block-waterwheel-3m-north] 小型水车，这类溪流通常出现在丘陵和山地。进入铁器时代后，还可以建造 [handbook://block-windmillrotor-metal-north] 金属风车轴，其直径最多可达普通风车的2倍。无论风车大小，
+自动化研磨　用任一种火成岩制作 [handbooksearch://quern] 石磨，再用传动轴和齿轮把风车轴接到石磨的顶部或底部。石磨出料槽已满或被占用时，产物会从四周掉出。在某一侧放置方块可以挡住那一侧的出料，但会降低研磨效率。你可以利用这一点，在出料侧的下方放置漏斗和箱子收集产物。在石磨上方放一个漏斗，就能连续研磨多组原料。
 
-都要与其他风车保持至少相当于自身直径1.5倍的距离，以免湍流降低功率输出！
+自动化锻造　锻造或铸造 [handbook://block-toolmold-blue-fired-helvehammer] 柄锤头，再做出 [handbooksearch://helve hammer] 柄锤、 [handbooksearch://helve hammer base] 柄锤座和 [handbook://block-woodentoggle-ns] 木制栓扣。用齿轮和传动轴把动力引到栓扣的左侧或右侧，将柄锤座紧挨着栓扣放置。把青铜级或更高等级的砧放在离柄锤座三格远的位置，再把柄锤装到座上。若要加装 [handbook://block-brakeframe-north] 制动器，需将它装在柄锤座空闲的一侧，正对着输入动力的传动轴。柄锤只能锻造金属板、精炼铁坯，或将渗碳钢锻成钢锭，无法锻造工具和武器。
 
-机械化研磨：使用任意火成岩制作一个 [handbooksearch://石磨] 石磨，
+磨利武器　制作 [handbook://block-grindingwheel-wood-north] 砂轮架，装入木制传动轴和磨石，再接入动力。动力可以穿过砂轮继续传输，因此砂轮也能装在传动轴中段。
 
-再用传动轴和齿轮将风车轴连接到石磨顶部或底部，使其自动运转。如果石磨的输出槽已满或被占用，石磨就会从4个侧面掉出物品。在石磨旁放置方块可以阻止物品从被遮挡的一侧掉出，但会降低研磨效率。可以利用这一点，在石磨各侧下方放置漏斗和箱子来收集产物。在石磨上方放置一个漏斗，则可以自动连续研磨多组材料。
+启动机器　手持翼板，对着风车轴按 rightmouse 安装。每组四块翼板可增加 20% 的输出功率。风力足够时，风车便会转动并带动机器。石磨和柄锤都需要一定的功率才能运转，因此翼板越多，能带动机器的最低风速就越低。
 
-机械化锻造：锻造或铸造一个 [handbook://block-toolmold-blue-fired-helvehammer] 柄锤头，并制作 [handbook://item-helvehammer-tinbronze] 柄锤、 [handbook://block-helvehammerbase-north] 柄锤座和 [handbook://block-woodentoggle-ns] 木制栓扣。用齿轮和传动轴将风车轴的动力输出连接到木制栓扣的左侧或右侧。
+大型传动系统　将 [handbook://block-largegear3-u] 大型木齿轮与 [handbook://block-angledgears-s] 正角齿轮配合，可以提高转速、减小扭矩，也可以降低转速、增大扭矩。大型齿轮还可以汇集多个风车或其他动力源的扭矩。在同一格内水平相向安装两个正角齿轮，再在旁边放置 [handbook://block-clutch-north] 离合器，就可以暂时断开传动。 [handbook://block-brakeframe-north] 制动器可以让整条传动线停转。也可用 [handbook://block-spurgear-s] 直齿轮传递和分配动力。
 
-将柄锤座紧邻木制栓扣放置。在距柄锤座3格处放置一个砧，砧必须为青铜级或更高，然后把柄锤安装到柄锤座上。如果要安装可选的 [handbook://block-brake-north] 制动器，必须将其放在柄锤座空闲的一侧，也就是输入动力的传动轴对面。
+齿轮与传动轴的安装
 
-注意！柄锤只能锻造金属板、精炼铁坯，以及将渗碳钢锤打成钢锭。不能使用柄锤锻造工具和武器。
+[handbook://block-angledgears-s] 正角齿轮可以改变传动方向，也能与 [handbook://block-largegear3-u] 大型木齿轮的轮缘啮合。在同一根水平直轴的两端相向安装正角齿轮后，可以用 [handbook://block-clutch-north] 离合器控制它们接合或分离。
 
-磨利武器：制作一个 [handbook://block-grindingwheel-wood-north] 砂轮，并将其安装在已接入动力的传动轴末端。
-
-动力可以穿过砂轮继续传递，因此也可以将砂轮安装在继续通向其他机器的传动轴中段。
-
-为建造好的机器提供动力：对风车轴按rightmouse添加翼板。每组4块翼板会使风车的功率输出提高20%。风力充足时，
-
-风车会开始转动，机器也会随之运转。翼板越多，风车越能在较低风速下开始转动，因为石磨和柄锤需要达到一定功率才能启动。
-
-可以使用 [handbook://block-largegear3] 大型木齿轮建造更大型、更复杂的机械结构。与 [handbook://block-angledgears-s] 正角齿轮配合使用时，可以提高转速但减弱扭矩，
-
-也可以降低转速但显著增强扭矩。大型木齿轮还可以汇集多座风车或其他动力源提供的扭矩。也可以使用 [handbook://block-transmission-ns] 传动器，并在旁边安装 [handbook://block-clutch-north] 离合器，
-
-以暂时中断动力传动系统。 [handbook://block-brake-north] 制动器可以完全停止动力传动系统。 [handbook://block-spurgear-s] 直齿轮则是传递和分流动力的另一种选择。
+[handbook://block-spurgear-s] 直齿轮用于在相邻的平行传动轴之间传递动力。两个 16 齿齿轮的传动比是 1:1， [handbook://block-spurgear12-s] 12 齿齿轮与 [handbook://block-spurgear24-s] 24 齿齿轮啮合时为 2:1。手持直齿轮，对准轴端按 rightmouse 可将它装在轴端，按 ctrl + rightmouse 则可将它直接套在轴上。也可以先放置直齿轮，再插入木制传动轴。要取下套在轴上的直齿轮，需要拆掉传动轴。
 
 ## 手册 17：游戏机制：炼钢
 
 
 炼钢
 
-炽热炉火遍地，昭示着工业的兴起
+灼热的烤箱比比皆是，这是工业化的明显迹象
 
-制作最早期的钢材——渗碳钢，需要先建造一座渗碳炉。这种结构可以缓慢提高铁的含碳量，这一过程称为渗碳。
+渗碳是炼钢的第一步，先需要建造一个渗碳炉。这种结构用于缓慢地
 
-建造
+使铁锭富含碳素(渗碳)。
 
-建造渗碳炉大约需要65块耐火砖。耐火砖分为3种等级： [handbook://block-refractorybricks-good-tier1] 一级、 [handbook://block-refractorybricks-good-tier2] 二级和 [handbook://block-refractorybricks-good-tier3] 三级。等级越高，抵抗高温损坏的能力越强。你还需要6个 [handbooksearch://耐火砖格栅] 耐火砖格栅
+建造渗碳炉
 
-以及一扇实心或带窗的 [handbooksearch://铁门] 铁门。
+建造一个渗碳炉大约需要65格耐火的结构方块，其中需要53块耐火砖，
 
-使用花岗岩、安山岩、玄武岩或橄榄岩制作2个 [handbooksearch://石棺] 石棺和2个 [handbooksearch://石棺盖] 石棺盖
+耐火砖有三种耐火等级：  [handbook://block-refractorybricks-good-tier1] 一级 、  [handbook://block-refractorybricks-good-tier2] 二级和 [handbook://block-refractorybricks-good-tier3] 三级。每一级都比上一级更能
 
-先铺设一层3×2的耐火砖格栅地板，再将2个石棺开口相对地放在格栅中央，使其组成一个大型容器。对石棺按shift+rightmouse，
+抵抗高温损伤。你还需要6个 [handbooksearch://refractory brick grating] 耐火砖格栅和一扇 [handbooksearch://iron door] 铁门。制作两个 [handbooksearch://stone coffin section] 石棺和
 
-便会显示轮廓预览，标示剩余耐火砖和铁门的放置位置。也可以在结构外侧添加额外的耐火砖，但必须保持结构内部的通风道畅通。
+[handbooksearch://stone coffin lid] 石棺盖，岩石材料可以是花岗岩或安山岩。先放置3x2的耐火砖格栅。
 
-点火
+在格栅的中间两格上方，放置两个开口相对的石棺，形成一个大容器。
 
-建造完成后，在石棺中放入16个铁锭，再用木炭或焦炭填满剩余空间。然后分别在2个石棺正下方2格处挖出空位，并在其中各放置1堆煤或木炭，共2堆，用于为渗碳炉供热。可以使用凿子雕凿出小型挡墙，防止堆放燃料时煤块向两侧滑落。准备完成后，点燃煤堆。
+对着石棺按 shift + rightmouse，你将看到一个投影，显示你必须放置剩余的
 
-可以透过炉门观察内部，确认渗碳炉是否正在工作，但不建议你亲自进去，里面非常热！燃烧的煤堆应冒出火焰粒子，烟雾也应从烟囱排出。大约每天需要补充并重新点燃一次煤堆，但在此期间必须保持石棺封闭。整个渗碳过程大约需要1周，完成后破坏石棺即可取得 [handbook://item-ingot-blistersteel] 渗碳钢。
+耐火砖和铁门的位置。如果你愿意，可以在渗碳炉结构外部添加额外
 
-精炼
+的耐火砖，但要保持结构内部空间流畅。
 
-渗碳钢需要在铁砧上锻打，才能加工成钢。可以在青铜砧上分别锻造铁砧基座和铁砧台面。将两部分上下叠放在地面上，在连接处放入一些助焊剂，再用锤子敲打数次，即可将其焊接成完整的铁砧。
+点火渗碳
+
+一旦建造完成，用16个铁锭和木炭或焦炭将石棺填满。然后在石棺
+
+下方挖出两格空间——这必须要放置两堆煤(或木炭)并点燃才能使
+
+渗碳炉工作。你可以用凿子凿一个小侧挡板，这样煤在堆积时不会
+
+塌到一边。一切准备就绪后，点燃煤堆。
+
+你可以通过铁门查看渗碳炉来验证炉子是否正在工作(但我们不建议
+
+进去，里面超高温！)点燃的煤堆会发出火焰粒子、烟囱会排出烟雾。
+
+你将大约需要每天补充一次并重新点燃煤堆，但是石棺要保持封闭。
+
+渗碳总共需要一周左右，之后你可以打破石棺获得 [handbook://item-ingot-blistersteel] 渗碳钢。
+
+锻造钢铁
+
+渗碳钢需要在铁砧上锻打才能加工成钢。你可以通过在青铜砧上锻造
+
+铁砧基座和铁砧台面。将铁砧基座放在地上，在接口处放一些助焊剂
+
+硼砂粉，然后用锤子敲击几次以焊接成铁砧。
 
 ## 手册 18：制作机制：焦炉
 
@@ -670,9 +672,9 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 - 使农田变得湿润；
 
-- 浇灭篝火、火把和锻炉；
+- 浇灭篝火、火把和熔炉；
 
-- 使锻炉和砧上的锭和工件的温度降低。
+- 使熔炉和砧上的锭和工件的温度降低。
 
 被降水浇灭的方块可以再次用火把点燃。
 
@@ -726,54 +728,38 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 奶酪制作
 
-制作奶酪的过程漫长但回报丰厚，可以分为以下4个步骤：
+制作奶酪费时却值得，整个过程分为四步。
 
-步骤1：向木桶中装入25或50升牛奶，再加入任意种类的 [handbooksearch://腌制] 腌制蔬菜。
+第一步　往木桶里倒入 25 或 50 升奶。每 25 升奶加入一个任意种类的 [handbooksearch://pickled] 腌菜。密封木桶，等待奶凝结。
 
-密封木桶，等待一段时间后，牛奶便会凝结。
+第二步　将 [handbook://item-salt] 盐加进 [handbook://item-curdledmilkportion] 凝乳中，再次密封木桶。等上一段时间就能得到 [handbook://item-cottagecheeseportion] 干酪，这时已经可以用碗舀出来吃了。
 
-步骤2：向 [handbook://item-curdledmilkportion] 凝乳中加入 [handbook://item-salt] 盐，然后密封木桶。
+第三步　用一块 [handbook://block-linen-normal-down] 亚麻布从桶中包出干酪。把布包放在地上，插入一根木棍，转动木棍绞紧布包，直到挤尽乳清。打开布包，往露出的整轮奶酪上撒 5 份 [handbook://item-salt] 盐。
 
-等待一段时间后，凝乳会变成 [handbook://item-cottagecheeseportion] 干酪。你可以用碗盛取并食用干酪。
+第四步　可以直接把 [handbook://item-rawcheese-salted] 盐渍生奶酪放到架子上熟成，也可以在合成栏里加一块 [handbook://item-beeswax] 蜂蜡，做成更耐放的 [handbook://item-rawcheese-waxed] 蜡封生奶酪。两种生奶酪都要在架子上熟成多日，才能变成 [handbook://item-cheese-cheddar-4slice] 切达奶酪！
 
-步骤3：使用一块 [handbook://block-linen-normal-down] 亚麻布将干酪从木桶中取出。
-
-把凝乳包裹放在地上，再插入一根木棍。不断拧紧凝乳包裹，直至所有乳清都被挤出。打开凝乳包裹，向露出的奶酪轮加入5份 [handbook://item-salt] 盐。
-
-步骤4：此时可以直接将 [handbook://item-rawcheese-salted] 盐渍生奶酪轮放在架子上熟成，
-
-也可以在合成栏中将其与一块 [handbook://item-beeswax] 蜂蜡合成，制成保存时间更长的 [handbook://item-rawcheese-waxed] 上蜡生奶酪轮。
-
-将盐渍或上蜡的奶酪轮放在架子上熟成。等待许多天后，你就能得到 [handbook://item-cheese-cheddar-4slice] 切达奶酪！
-
-蓝纹奶酪：要制作 [handbook://item-cheese-blue-4slice] 蓝纹奶酪，必须将生奶酪存放在封闭的洞穴中。
-
-洞穴必须非常寒冷、光照极低，并且至少有1个方块与外界相通。
+蓝纹奶酪　要做 [handbook://item-cheese-blue-4slice] 蓝纹奶酪，需将生奶酪存放在非常寒冷、几乎没有光照的洞穴中。封闭洞穴时，至少留出一格与外界相通。
 
 ## 手册 22：制作机制：淬火与回火
 
 
-铁类金属（铁、陨铁和钢）制成的工具头和武器头，在正确淬火和／或回火后可以获得额外属性。有色金属不会通过这些工艺获得加成或惩罚
+铁、陨铁和钢制成的工具头和武器头，经过适当的淬火或回火处理可以获得额外属性。有色金属经过这些处理既不会获得加成，也不会受到惩罚。
 
 淬火
 
-淬火时，可以选择是否先在物品表面覆盖一层 [handbook://item-clay-fire] 耐火粘土。
+淬火前可以给工件裹一层 [handbook://item-clay-fire] 耐火粘土。裹上粘土能提高耐久度，不裹则能提高威力等级。
 
-覆盖粘土可以提高耐久度，不覆盖粘土则可以提高威力等级。
+工件必须先达到物品提示中标明的温度范围，才能成功淬火。温度合适时，将工件扔进液体方块中，或对准水方块或装有淬火液的木桶按 rightmouse。截至 1.22 版，只有水能用作淬火液。必须迅速将工件冷却到 100°C 以下。
 
-只有物品温度达到其提示信息中显示的特定范围时，才能成功淬火。温度达到该范围后，可以将物品扔进一格液体中，也可以对准水方块或装有淬火液的木桶按rightmouse。截至1.22版本，只有水可以用作淬火液。
+淬火会在金属内部产生应力，再次淬火时就有可能碎裂。淬火次数没有上限，但每淬火一次，碎裂的风险都会增加，获得的加成也会越来越少。只有淬火才有碎裂风险，回火时不会碎裂。
 
-必须迅速将物品温度降至100°C以下。
-
-淬火会使金属产生应力，表现为物品再次淬火时有一定概率碎裂。物品可以淬火任意次数，但每次淬火后，碎裂概率都会持续提高，而获得的加成则会逐次降低。碎裂风险只适用于淬火，不适用于回火。
-
-淬火完成后，物品提示信息中会显示获得的加成，以及该物品成功淬火的次数。如果物品在淬火过程中碎裂，物品及其所含的全部金属都会损失。
+淬火后，物品提示中会列出获得的加成和成功淬火的次数。一旦工件在淬火时碎裂，工件和其中的金属就全没了。
 
 回火
 
-回火用于降低淬火为物品增加的碎裂概率。与淬火类似，回火也需要将工件加热至特定温度范围，然后再将其冷却。不同之处在于，回火温度更低，而且冷却速度必须远慢于淬火。只需手持或放置物品，让其在空气中自然冷却即可。
+回火能降低淬火带来的碎裂风险。和淬火一样，回火也要先将工件加热到指定温度范围，再冷却。回火所需的温度更低，冷却速度也要慢得多。拿在手里或放在地上，让工件在空气中自然冷却即可。
 
-成功回火会略微降低碎裂概率。如果淬火提高了物品的耐久度，回火不会降低这项耐久度加成；但如果淬火提高了威力，回火也会使威力略微下降。不过按总数的百分比计算，碎裂概率的降幅会更大。物品的回火次数不能超过其淬火次数。
+成功回火会略微降低碎裂概率，淬火获得的耐久度加成会保留。若淬火提高了威力，回火后威力也会略有下降，但按比例算，碎裂概率的降幅更大。回火次数不能超过淬火次数。
 
 ## 手册 23：游戏机制：果树
 
@@ -799,7 +785,7 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 制作酒精的第一步是在 [handbook://block-barrel] 木桶中放入原材料进行发酵。你可以将果汁
 
-(需要 [handbook://block-fruitpress-ns] 榨汁机)、  [handbook://item-honeyportion] 蜂蜜或面粉(需要 [handbooksearch://石磨] 石磨) 加水发酵。发酵产物将是果醋、
+(需要 [handbook://block-fruitpress-ns] 榨汁机)、  [handbook://item-honeyportion] 蜂蜜或面粉(需要 [handbooksearch://quern] 石磨) 加水发酵。发酵产物将是果醋、
 
 果酒、麦酒或蜜酒，具体取决于所使用的原材料。
 
@@ -820,7 +806,7 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 为了长久保持染色效果， [handbook://item-cloth-plain] 布料需要在染色之前使用称为媒染剂的化学
 
-溶液进行处理。媒染剂可以由不同的 [handbooksearch://媒染剂] 材料制成。一旦你找到了合适
+溶液进行处理。媒染剂可以由不同的 [handbooksearch://mordant to prepare cloth for dyeing] 材料制成。一旦你找到了合适
 
 的材料(通过勘探或交易)，你需要用 [handbook://block-pulverizerframe-north] 粉碎机粉碎成粉末并和水按比例
 
@@ -830,7 +816,7 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 染料：
 
-[handbooksearch://染料] 染料可以由许多不同的植物和矿物制成。其中有一些很容易找得到。
+[handbooksearch://dye] 染料可以由许多不同的植物和矿物制成。其中有一些很容易找得到。
 
 找到所需的材料后，可以添加到木桶中和水按比例混合成染料。有些
 
@@ -840,7 +826,7 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 直接染色：
 
-有些材料，例如 [handbooksearch://菘蓝] 菘蓝或 [handbook://item-strongtanninportion] 单宁可与纤维自然结合，因此不需要媒染剂。
+有些材料，例如 [handbooksearch://woad] 菘蓝或 [handbook://item-strongtanninportion] 单宁可与纤维自然结合，因此不需要媒染剂。
 
 如果你的发展进度不足以找到媒染剂或制造粉碎机，请尝试使用其中
 
@@ -870,13 +856,13 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 就会更快一些。如下文所述，你将需要一些能够提前准备的额外材料。
 
-步骤1 - 将一些 [handbooksearch://生皮] 生皮将它们封装在一桶 [handbook://item-limewaterportion] 石灰水或 [handbook://item-dilutedboraxportion] 稀释硼砂中24小时。
+步骤1 - 将一些 [handbooksearch://raw hide] 生皮将它们封装在一桶 [handbook://item-limewaterportion] 石灰水或 [handbook://item-dilutedboraxportion] 稀释硼砂中24小时。
 
-步骤2 - 移除当前的 [handbooksearch://浸渍] 浸渍兽皮并在制作栏中与刀合成，获得 [handbooksearch://刮制兽皮] 刮制兽皮。
+步骤2 - 移除当前的 [handbooksearch://soaked hide] 浸渍兽皮并在制作栏中与刀合成，获得 [handbooksearch://scraped hide] 刮制兽皮。
 
-步骤3 - 密封 [handbooksearch://刮制兽皮] 刮制兽皮在一桶 [handbook://item-weaktanninportion] 弱单宁中4天。
+步骤3 - 密封 [handbooksearch://scraped hide] 刮制兽皮在一桶 [handbook://item-weaktanninportion] 弱单宁中4天。
 
-步骤4 - 拿出 [handbooksearch://鞣制兽皮] 鞣制兽皮并将它们放在一桶 [handbook://item-strongtanninportion] 强单宁中4.5天。 这段时间后，鞣制兽皮将会变成 [handbook://item-leather-normal-plain] 皮革，更大的生皮可生产更多的皮革。
+步骤4 - 拿出 [handbooksearch://prepared hide] 鞣制兽皮并将它们放在一桶 [handbook://item-strongtanninportion] 强单宁中4.5天。 这段时间后，鞣制兽皮将会变成 [handbook://item-leather-normal-plain] 皮革，更大的生皮可生产更多的皮革。
 
 ## 手册 28：游戏机制：温室
 
@@ -894,15 +880,15 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 蜂窝窑允许你一次性烧制大量粘土制品。与渗碳炉类似，蜂窝窑也需要
 
-[handbooksearch://窑门] 窑门。放置好窑门后，Ctrl + rightmouse点击它，将出现‘蓝图’虚影方块。
+[handbooksearch://kiln door] 窑门。放置好窑门后，Ctrl + rightmouse点击它，将出现‘蓝图’虚影方块。
 
-窑有三种必需的方块类型： [handbooksearch://耐火砖块] 耐火砖块、 [handbooksearch://耐火砖格栅] 耐火砖格栅和 [handbooksearch://铁舱门] 铁舱门。也可以使用
+窑有三种必需的方块类型： [handbooksearch://refractory brick] 耐火砖块、 [handbooksearch://refractory brick grating] 耐火砖格栅和 [handbooksearch://iron hatch door] 铁舱门。也可以使用
 
-普通 [handbooksearch://耐火砖块] 耐火砖块版本的砖块、格栅和窑门，但它们的损坏速度会更快。
+普通 [handbooksearch://fireclay brick] 耐火砖块版本的砖块、格栅和窑门，但它们的损坏速度会更快。
 
 窑的内部空间为3x3x3个方块。这空间的底部必须由九个耐火格栅组成。你也可以选择在中间层放置耐火格栅，这样可作为第二层粘土制品的货架。需要三个铁舱门，必须在没有窑门的其他墙体上各放置一个。
 
-九个耐火格栅正下方，九格空间至少有一格放置一堆燃料。你可以使用任何可堆叠的燃料，从木材到煤炭均可。这些燃料室的墙壁和底部可以使用任何材料。一旦放满粘土制品，点燃燃料堆并关闭窑门。在经过几个周期后，耐火砖可能会受到损坏并需要更换，这与渗碳炉类似。只要九格燃料位置中还有在燃烧，这种损耗就会累积周期结束后，因此最好只使用完成当前这批烧制所需的最低燃料量。粘土制品将会很热，需要用 [handbooksearch://钳] 钳子来处理。
+九个耐火格栅正下方，九格空间至少有一格放置一堆燃料。你可以使用任何可堆叠的燃料，从木材到煤炭均可。这些燃料室的墙壁和底部可以使用任何材料。一旦放满粘土制品，点燃燃料堆并关闭窑门。在经过几个周期后，耐火砖可能会受到损坏并需要更换，这与渗碳炉类似。只要九格燃料位置中还有在燃烧，这种损耗就会累积周期结束后，因此最好只使用完成当前这批烧制所需的最低燃料量。粘土制品将会很热，需要用 [handbooksearch://tongs] 钳子来处理。
 
 生产彩色陶瓷
 
@@ -913,25 +899,11 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 帆船建造
 
-建造一艘 [handbooksearch://帆船] 帆船需要大量材料，并经过许多步骤，但一切都从简单的
+建造一艘 [handbooksearch://sailboat] 帆船用料多、工序也多，但第一步只要几根 [handbook://item-roller] 滚木。制作 5 根滚木，在快捷栏中选中它们，眼前就会出现造船示意图。按 toolmodeselect 可以调整朝向。找一块平地放下滚木，确保示意图中蓝色高亮的条带落在水里。
 
-[handbook://item-roller] 滚木开始。制作5根滚木并将其放入快捷栏中选中，
+开启方块交互提示后（按 blockinteractionhelp 切换），看向建造中的船体就能知道下一步需要哪些材料。原木和木板必须来自同一树种。此外还要准备更多 [handbook://item-firewood] 木柴、两把 [handbook://item-plumbandsquare] 直角铅锤和 [handbook://item-rope] 绳索。造好船并下水后，可以装上 [handbook://item-ratlines] 绳梯，方便爬到桅杆顶端。更多配件的安装方法请看 [handbooksearch://sailboat] 帆船条目。
 
-游戏世界中便会出现建造蓝图。按toolmodeselect可以改变蓝图的朝向。
-
-将滚木放置在平坦的区域，确保蓝色高亮的蓝图区域位于水中。
-
-随后，如果已开启方块交互帮助（按blockinteractionhelp切换），
-
-对准正在建造的船体时便会显示下一步所需的材料。你需要同一树种的原木和木板，此外还需要更多 [handbook://item-firewood] 木柴、2个 [handbook://item-plumbandsquare] 直角铅垂和 [handbook://item-rope] 绳索。
-
-帆船建造完成并下水后，还可以安装 [handbook://item-ratlines] 绳梯，以便攀爬至桅杆顶端。
-
-有关如何为新帆船安装配件的更多信息，请参阅 [handbooksearch://帆船] 帆船手册条目。
-
-手持 [handbooksearch://锯] 锯对帆船按住rightmouse，可以将其拆解并回收一部分材料。
-
-需要持续按住鼠标按键一段时间，才能完成拆解。
+对准帆船按住 rightmouse 一段时间，即可用 [handbooksearch://saw] 锯拆解帆船，回收部分材料。
 
 ## 手册 31：游戏机制：驯服坐骑
 
@@ -942,23 +914,23 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 [handbook://item-hoovedwearables-middleback-saddle1] 鞍具 - 想要骑上坐骑，需要鞍具。把它放置在坐骑背部上方的位置。
 
-[handbooksearch://鞍毯] 鞍毯 - 鞍毯是可选配件，放置在背部上方、鞍具位置的下方。
+[handbooksearch://saddle blanket] 鞍毯 - 鞍毯是可选配件，放置在背部上方、鞍具位置的下方。
 
-[handbooksearch://缰绳] 缰绳 - 有两种缰绳选择：轻马衔和扣脖口衔。
+[handbooksearch://bridle] 缰绳 - 有两种缰绳选择：轻马衔和扣脖口衔。
 
 轻马衔可以让你像控制角色一样控制坐骑；
 
 扣脖口衔采用另一种控制方式，只需按一次前进键，坐骑就会持续移动而无需一直按住。
 
-[handbooksearch://鞍袋] 鞍袋 - 鞍袋可放置在坐骑的后腿上方、臀部的位置，为你提供额外的
+[handbooksearch://saddlebag] 鞍袋 - 鞍袋可放置在坐骑的后腿上方、臀部的位置，为你提供额外的
 
 物品存储空间。
 
-[handbooksearch://干草床] 干草床 - 干草床可以放在坐骑的臀部上方，紧挨着鞍具的后方。
+[handbooksearch://hay bed] 干草床 - 干草床可以放在坐骑的臀部上方，紧挨着鞍具的后方。
 
-[handbooksearch://提灯] 提灯 - 提灯可以挂在坐骑的脖子下。
+[handbooksearch://lantern] 提灯 - 提灯可以挂在坐骑的脖子下。
 
-实用装备位 - 在坐骑的前肩左右两侧各有一个位置，可以放置 [handbooksearch://烹饪锅] 烹饪锅。
+实用装备位 - 在坐骑的前肩左右两侧各有一个位置，可以放置 [handbooksearch://cooking pot] 烹饪锅。
 
 [handbook://item-gear-temporal] 时空齿轮储存 - 在鞍袋后方的右侧，有三个位置可以存放时空齿轮。
 
@@ -970,7 +942,7 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 你可以（使用 [handbook://block-trapcrate-wood] 陷阱箱）诱捕野生马鹿幼崽并驯服它来获得驯化的马鹿。
 
-或者你可以从宝藏猎人那里购买一只（在完成第一章故事剧情后），如果你捕获了一头马鹿幼崽，你必须饲养它并精心喂养一整年，到那时它就会长成一头“半驯化”的可驯服动物。在这个阶段，你须要循环执行操作：将一个 [handbooksearch://鞍具] 鞍具放在它身上，骑上它，然后它直到它挣脱把你甩下来。
+或者你可以从宝藏猎人那里购买一只（在完成第一章故事剧情后），如果你捕获了一头马鹿幼崽，你必须饲养它并精心喂养一整年，到那时它就会长成一头“半驯化”的可驯服动物。在这个阶段，你须要循环执行操作：将一个 [handbooksearch://saddle] 鞍具放在它身上，骑上它，然后它直到它挣脱把你甩下来。
 
 经过多次这样的操作循环之后，这头动物将会被驯服成功。
 
@@ -1569,7 +1541,7 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 </details>
 
-<details><summary>变体材料（按代码匹配）、蜂蜜酒、斯佩尔特啤酒、清酒、黑麦啤酒、千穗谷啤酒、木薯啤酒 · cider</summary>
+<details><summary>变体材料（按代码匹配）、蜂蜜酒、斯佩尔特啤酒、米酒、黑麦啤酒、千穗谷啤酒、木薯啤酒 · cider</summary>
 
 **方案 1**
 
@@ -1611,7 +1583,7 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 | --- | --- | --- | --- |
 | 投入 1 | 水<br><code>waterportion</code> | 1 升 | 未声明附加限制 |
 | 投入 2 | 稻米面粉<br><code>flour-rice</code> | 1 | 未声明附加限制 |
-| 产物 | 清酒<br><code>ciderportion-rice</code> | 0.2 升 | 未声明附加限制 |
+| 产物 | 米酒<br><code>ciderportion-rice</code> | 0.2 升 | 未声明附加限制 |
 
 **加工条件：** 密封时间（游戏小时）：336。
 
@@ -9878,7 +9850,7 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 | 脂肪块<br><code>fat</code> | 未声明；按配方类型判定 | 最少数量：1；最多数量：1 |
+| 投入 1 | 生脂肪块<br><code>fat</code> | 未声明；按配方类型判定 | 最少数量：1；最多数量：1 |
 
 **操作顺序：** 准备上表投入，核对所属加工设备及条件，再检查产物。此文件未提供通用工作台摆放图；锻造、陶塑或特殊加工的形状见原始定义。
 
@@ -9886,7 +9858,7 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 | 脂肪块<br><code>fat</code> | 未声明；按配方类型判定 | 最少数量：2；最多数量：2 |
+| 投入 1 | 生脂肪块<br><code>fat</code> | 未声明；按配方类型判定 | 最少数量：2；最多数量：2 |
 
 **操作顺序：** 准备上表投入，核对所属加工设备及条件，再检查产物。此文件未提供通用工作台摆放图；锻造、陶塑或特殊加工的形状见原始定义。
 
@@ -9894,7 +9866,7 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 | 脂肪块<br><code>fat</code> | 未声明；按配方类型判定 | 最少数量：3；最多数量：3 |
+| 投入 1 | 生脂肪块<br><code>fat</code> | 未声明；按配方类型判定 | 最少数量：3；最多数量：3 |
 
 **操作顺序：** 准备上表投入，核对所属加工设备及条件，再检查产物。此文件未提供通用工作台摆放图；锻造、陶塑或特殊加工的形状见原始定义。
 
@@ -9902,7 +9874,7 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 1 | 脂肪块<br><code>fat</code> | 未声明；按配方类型判定 | 最少数量：4；最多数量：4 |
+| 投入 1 | 生脂肪块<br><code>fat</code> | 未声明；按配方类型判定 | 最少数量：4；最多数量：4 |
 
 **操作顺序：** 准备上表投入，核对所属加工设备及条件，再检查产物。此文件未提供通用工作台摆放图；锻造、陶塑或特殊加工的形状见原始定义。
 
@@ -20177,7 +20149,7 @@ S__
 
 </details>
 
-<details><summary>名称未汉化（见物品代码）、封闭储物柜门、玻璃镶框储物柜门 · cabinet</summary>
+<details><summary>名称未汉化（见物品代码）、实心储物柜门、玻璃镶框储物柜门 · cabinet</summary>
 
 **方案 1**
 
@@ -20267,7 +20239,7 @@ PPS
 | 投入 H | 变体材料（按代码匹配）<br><code>hammer-*</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
 | 投入 N | 变体材料（按代码匹配）<br><code>metalnailsandstrips-{metal}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>plank-{wood}</code> | 1 | 未声明附加限制 |
-| 产物 | 封闭储物柜门<br><code>cabinetdoor-1block-solid</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 实心储物柜门<br><code>cabinetdoor-1block-solid</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -22956,7 +22928,7 @@ LS
 
 </details>
 
-<details><summary>变体材料（按代码匹配）、竹苗手链、香蒲根手链、纸莎草根手链、水三棱草根手链、挪威枫树种子手链、珊瑚手链、柏树种子手链、皮革护腕 · arm</summary>
+<details><summary>变体材料（按代码匹配）、竹苗手链、香蒲根手链、纸莎草根手链、蓑衣草根手链、红枫种子手链、珊瑚手链、柏树种子手链、皮革护腕 · arm</summary>
 
 **方案 1**
 
@@ -23032,7 +23004,7 @@ S
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>*</code> | 1 | 未声明附加限制 |
 | 投入 S | 水三棱草块茎<br><code>tuleroot</code> | 1 | 未声明附加限制 |
-| 产物 | 水三棱草根手链<br><code>clothes-arm-tule</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 蓑衣草根手链<br><code>clothes-arm-tule</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -23049,7 +23021,7 @@ S
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>*</code> | 1 | 未声明附加限制 |
 | 投入 S | 挪威枫树种子<br><code>treeseed-crimsonkingmaple</code> | 1 | 未声明附加限制 |
-| 产物 | 挪威枫树种子手链<br><code>clothes-arm-maplered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 红枫种子手链<br><code>clothes-arm-maplered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -23860,7 +23832,7 @@ _S_
 
 </details>
 
-<details><summary>眼罩、北极面具、眼部绷带、左眼绷带、右眼绷带、左眼皮革眼罩、右眼皮革眼罩、左眼铆钉眼罩、右眼铆钉眼罩、亚麻头带、亚麻面纱、贝壳头带、熊牙头带、藤蔓头带、皮革强化面罩 · face</summary>
+<details><summary>眼罩、北极面罩、眼部绷带、左眼绷带、右眼绷带、皮质左眼罩、皮质右眼罩、镶钉左眼罩、镶钉右眼罩、亚麻头带、亚麻面纱、贝壳头带、熊牙头带、藤蔓头带、皮革强化面罩 · face</summary>
 
 **方案 1**
 
@@ -23883,7 +23855,7 @@ C
 | --- | --- | --- | --- |
 | 投入 B | 名称未汉化（见物品代码）<br><code>log-placed-birch-ud</code> | 1 | 未声明附加限制 |
 | 投入 C | 红色布料<br><code>cloth-red</code> | 1 | 未声明附加限制 |
-| 产物 | 北极面具<br><code>clothes-face-arctic</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极面罩<br><code>clothes-face-arctic</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
 
@@ -23946,7 +23918,7 @@ _C
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>*</code> | 1 | 未声明附加限制 |
 | 投入 R | 绳索捆<br><code>rope</code> | 1 | 未声明附加限制 |
-| 产物 | 左眼皮革眼罩<br><code>clothes-face-eyepatchleatherleft</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 皮质左眼罩<br><code>clothes-face-eyepatchleatherleft</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。
 
@@ -23963,7 +23935,7 @@ L_
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>*</code> | 1 | 未声明附加限制 |
 | 投入 R | 绳索捆<br><code>rope</code> | 1 | 未声明附加限制 |
-| 产物 | 右眼皮革眼罩<br><code>clothes-face-eyepatchleatherright</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 皮质右眼罩<br><code>clothes-face-eyepatchleatherright</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。
 
@@ -23981,7 +23953,7 @@ _L
 | 投入 L | 皮革<br><code>leather-normal-plain</code> | 1 | 未声明附加限制 |
 | 投入 R | 绳索捆<br><code>rope</code> | 1 | 未声明附加限制 |
 | 投入 B | 黑铜金属粒<br><code>metalbit-blackbronze</code> | 1 | 未声明附加限制 |
-| 产物 | 左眼铆钉眼罩<br><code>clothes-face-eyepatchstuddedleft</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 镶钉左眼罩<br><code>clothes-face-eyepatchstuddedleft</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -24000,7 +23972,7 @@ B__
 | 投入 L | 皮革<br><code>leather-normal-plain</code> | 1 | 未声明附加限制 |
 | 投入 R | 绳索捆<br><code>rope</code> | 1 | 未声明附加限制 |
 | 投入 B | 黑铜金属粒<br><code>metalbit-blackbronze</code> | 1 | 未声明附加限制 |
-| 产物 | 右眼铆钉眼罩<br><code>clothes-face-eyepatchstuddedright</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 镶钉右眼罩<br><code>clothes-face-eyepatchstuddedright</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -24414,7 +24386,7 @@ LL
 
 </details>
 
-<details><summary>草鞋、北极猎人靴、北极渔民雪地靴、刺绣毛皮靴、农民便鞋、吟游诗人靴、游牧靴、过膝毛皮靴、磨损皮靴、高筒皮靴、高筒靴、驯鹿牧民毛皮里衬鞋子 · foot</summary>
+<details><summary>草鞋、北极猎人靴、北极渔夫雪鞋、绣花皮毛靴、农民便鞋、吟游诗人靴、游牧靴、过膝毛皮靴、磨损皮靴、高筒皮靴、高筒靴、驯鹿牧民毛皮里衬鞋子 · foot</summary>
 
 **方案 1**
 
@@ -24491,7 +24463,7 @@ C
 | 投入 C | 蓝色布料<br><code>cloth-blue</code> | 1 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>stick</code> | 1 | 未声明附加限制 |
 | 投入 V | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民雪地靴<br><code>clothes-foot-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫雪鞋<br><code>clothes-foot-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -24511,7 +24483,7 @@ SVS
 | 投入 C | 蓝色布料<br><code>cloth-blue</code> | 1 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>stick</code> | 1 | 未声明附加限制 |
 | 投入 V | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民雪地靴<br><code>clothes-foot-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫雪鞋<br><code>clothes-foot-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -24531,7 +24503,7 @@ SVS
 | 投入 C | 蓝色布料<br><code>cloth-blue</code> | 1 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>stick</code> | 1 | 未声明附加限制 |
 | 投入 V | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民雪地靴<br><code>clothes-foot-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫雪鞋<br><code>clothes-foot-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -24550,7 +24522,7 @@ SVS
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 棕色布料<br><code>cloth-brown</code> | 1 | 未声明附加限制 |
 | 投入 V | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮靴<br><code>clothes-foot-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花皮毛靴<br><code>clothes-foot-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -24569,7 +24541,7 @@ _V_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 棕色布料<br><code>cloth-brown</code> | 1 | 未声明附加限制 |
 | 投入 V | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮靴<br><code>clothes-foot-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花皮毛靴<br><code>clothes-foot-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -24588,7 +24560,7 @@ _V_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 棕色布料<br><code>cloth-brown</code> | 1 | 未声明附加限制 |
 | 投入 V | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮靴<br><code>clothes-foot-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花皮毛靴<br><code>clothes-foot-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -25475,7 +25447,7 @@ CSC
 
 </details>
 
-<details><summary>北极猎人连指手套、北极渔民连指手套、刺绣毛皮连指手套、变体材料（按代码匹配）、毛皮手套、厚皮手套、吟游诗人手套 · hand</summary>
+<details><summary>北极猎人手套、北极渔夫手套、绣花毛皮手套、变体材料（按代码匹配）、毛皮手套、厚皮手套、吟游诗人手套 · hand</summary>
 
 **方案 1**
 
@@ -25483,7 +25455,7 @@ CSC
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 2 | 未声明附加限制 |
 | 投入 C | 红色布料<br><code>cloth-red</code> | 1 | 未声明附加限制 |
-| 产物 | 北极猎人连指手套<br><code>clothes-hand-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极猎人手套<br><code>clothes-hand-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
 
@@ -25500,7 +25472,7 @@ _C_
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 红色布料<br><code>cloth-red</code> | 1 | 未声明附加限制 |
-| 产物 | 北极猎人连指手套<br><code>clothes-hand-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极猎人手套<br><code>clothes-hand-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
 
@@ -25517,7 +25489,7 @@ _C_
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 红色布料<br><code>cloth-red</code> | 1 | 未声明附加限制 |
-| 产物 | 北极猎人连指手套<br><code>clothes-hand-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极猎人手套<br><code>clothes-hand-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
 
@@ -25533,7 +25505,7 @@ HKC
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 红色布料<br><code>cloth-red</code> | 1 | 未声明附加限制 |
-| 产物 | 北极猎人连指手套<br><code>clothes-hand-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极猎人手套<br><code>clothes-hand-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
 
@@ -25550,7 +25522,7 @@ HKC
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 2 | 未声明附加限制 |
 | 投入 C | 蓝色布料<br><code>cloth-blue</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民连指手套<br><code>clothes-hand-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫手套<br><code>clothes-hand-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -25569,7 +25541,7 @@ _S_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 蓝色布料<br><code>cloth-blue</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民连指手套<br><code>clothes-hand-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫手套<br><code>clothes-hand-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -25588,7 +25560,7 @@ _S_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 蓝色布料<br><code>cloth-blue</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民连指手套<br><code>clothes-hand-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫手套<br><code>clothes-hand-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：2。
 
@@ -25606,7 +25578,7 @@ _S_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 蓝色布料<br><code>cloth-blue</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民连指手套<br><code>clothes-hand-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫手套<br><code>clothes-hand-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：2。
 
@@ -25624,7 +25596,7 @@ _S_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 2 | 未声明附加限制 |
 | 投入 C | 棕色布料<br><code>cloth-brown</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮连指手套<br><code>clothes-hand-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花毛皮手套<br><code>clothes-hand-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -25643,7 +25615,7 @@ _S_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 棕色布料<br><code>cloth-brown</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮连指手套<br><code>clothes-hand-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花毛皮手套<br><code>clothes-hand-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -25662,7 +25634,7 @@ _S_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 棕色布料<br><code>cloth-brown</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮连指手套<br><code>clothes-hand-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花毛皮手套<br><code>clothes-hand-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：2。
 
@@ -25680,7 +25652,7 @@ _S_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 棕色布料<br><code>cloth-brown</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮连指手套<br><code>clothes-hand-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花毛皮手套<br><code>clothes-hand-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：2。
 
@@ -26431,14 +26403,14 @@ RSR
 
 </details>
 
-<details><summary>生皮帽、花环、温帕尔帽、弗里吉亚帽、变体材料（按代码匹配）、农民头巾、浣熊毛皮猎人帽、极狐毛皮猎人帽、吟游诗人帽、占卜师头巾、竹斗笠、大竹斗笠、草帽、礼帽 · head</summary>
+<details><summary>兽皮帽、花环、头巾帽、弗里吉亚帽、变体材料（按代码匹配）、农民头巾、浣熊毛皮猎人帽、极狐毛皮猎人帽、吟游诗人帽、占卜师头巾、竹斗笠、大竹斗笠、草帽、礼帽 · head</summary>
 
 **方案 1**
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 2 | 未声明附加限制 |
-| 产物 | 生皮帽<br><code>clothes-head-hide</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 兽皮帽<br><code>clothes-head-hide</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -26454,7 +26426,7 @@ K
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 1 | 未声明附加限制 |
-| 产物 | 生皮帽<br><code>clothes-head-hide</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 兽皮帽<br><code>clothes-head-hide</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -26470,7 +26442,7 @@ K
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 1 | 未声明附加限制 |
-| 产物 | 生皮帽<br><code>clothes-head-hide</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 兽皮帽<br><code>clothes-head-hide</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -26486,7 +26458,7 @@ K
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 1 | 未声明附加限制 |
-| 产物 | 生皮帽<br><code>clothes-head-hide</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 兽皮帽<br><code>clothes-head-hide</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -26517,7 +26489,7 @@ FFF
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 C | 布料<br><code>cloth-plain</code> | 1 | 未声明附加限制 |
-| 产物 | 温帕尔帽<br><code>clothes-head-wimple</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 头巾帽<br><code>clothes-head-wimple</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。
 
@@ -27240,7 +27212,7 @@ BSB
 
 </details>
 
-<details><summary>北极猎人裤、北极渔民裤、刺绣毛皮裤、变体材料（按代码匹配）、黄黑条纹紧身裤、橙白条纹紧身裤、红白条纹紧身裤、粉紫条纹紧身裤、蓝橙条纹紧身裤、黄绿条纹紧身裤、紫灰条纹紧身裤、灰棕条纹紧身裤、粉蓝条纹紧身裤、红黑条纹紧身裤、草裤、驯鹿牧民长裤、精品长裤、破旧的农民长袍、工装裤、游牧长裤、生皮长裤、朴素裤、田园裤、城堡裤、吟游诗人裤 · lowerbody</summary>
+<details><summary>北极猎人长裤、北极渔夫长裤、绣花皮毛长裤、变体材料（按代码匹配）、黄黑条纹紧身裤、橙白条纹紧身裤、红白条纹紧身裤、粉紫条纹紧身裤、蓝橙条纹紧身裤、黄绿条纹紧身裤、紫灰条纹紧身裤、灰棕条纹紧身裤、粉蓝条纹紧身裤、红黑条纹紧身裤、草裙裤、驯鹿牧民长裤、精品长裤、破旧的农民长袍、工装裤、游牧长裤、生皮长裤、朴素裤、田园裤、城堡裤、吟游诗人裤 · lowerbody</summary>
 
 **方案 1**
 
@@ -27249,7 +27221,7 @@ BSB
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 2 | 未声明附加限制 |
 | 投入 C | 红色布料<br><code>cloth-red</code> | 1 | 未声明附加限制 |
 | 投入 T | 亚麻线<br><code>flaxtwine</code> | 1 | 未声明附加限制 |
-| 产物 | 北极猎人裤<br><code>clothes-lowerbody-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极猎人长裤<br><code>clothes-lowerbody-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -27268,7 +27240,7 @@ T_T
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 红色布料<br><code>cloth-red</code> | 1 | 未声明附加限制 |
 | 投入 T | 亚麻线<br><code>flaxtwine</code> | 1 | 未声明附加限制 |
-| 产物 | 北极猎人裤<br><code>clothes-lowerbody-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极猎人长裤<br><code>clothes-lowerbody-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -27287,7 +27259,7 @@ T_T
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 红色布料<br><code>cloth-red</code> | 1 | 未声明附加限制 |
 | 投入 T | 亚麻线<br><code>flaxtwine</code> | 1 | 未声明附加限制 |
-| 产物 | 北极猎人裤<br><code>clothes-lowerbody-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极猎人长裤<br><code>clothes-lowerbody-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -27306,7 +27278,7 @@ T_T
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 红色布料<br><code>cloth-red</code> | 1 | 未声明附加限制 |
 | 投入 T | 亚麻线<br><code>flaxtwine</code> | 1 | 未声明附加限制 |
-| 产物 | 北极猎人裤<br><code>clothes-lowerbody-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极猎人长裤<br><code>clothes-lowerbody-arctichunter</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -27325,7 +27297,7 @@ T_T
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 2 | 未声明附加限制 |
 | 投入 C | 蓝色布料<br><code>cloth-blue</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民裤<br><code>clothes-lowerbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫长裤<br><code>clothes-lowerbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -27344,7 +27316,7 @@ _S_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 蓝色布料<br><code>cloth-blue</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民裤<br><code>clothes-lowerbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫长裤<br><code>clothes-lowerbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -27363,7 +27335,7 @@ _S_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 蓝色布料<br><code>cloth-blue</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民裤<br><code>clothes-lowerbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫长裤<br><code>clothes-lowerbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -27382,7 +27354,7 @@ _S_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 蓝色布料<br><code>cloth-blue</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民裤<br><code>clothes-lowerbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫长裤<br><code>clothes-lowerbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -27401,7 +27373,7 @@ _S_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 2 | 未声明附加限制 |
 | 投入 C | 白色布料<br><code>cloth-white</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮裤<br><code>clothes-lowerbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花皮毛长裤<br><code>clothes-lowerbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -27420,7 +27392,7 @@ _S_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 白色布料<br><code>cloth-white</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮裤<br><code>clothes-lowerbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花皮毛长裤<br><code>clothes-lowerbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -27439,7 +27411,7 @@ _S_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 白色布料<br><code>cloth-white</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮裤<br><code>clothes-lowerbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花皮毛长裤<br><code>clothes-lowerbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -27458,7 +27430,7 @@ _S_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 白色布料<br><code>cloth-white</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮裤<br><code>clothes-lowerbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花皮毛长裤<br><code>clothes-lowerbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -27682,7 +27654,7 @@ T_T
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 G | 干草<br><code>drygrass</code> | 2 | 未声明附加限制 |
-| 产物 | 草裤<br><code>clothes-lowerbody-grass</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 草裙裤<br><code>clothes-lowerbody-grass</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
 
@@ -30980,7 +30952,7 @@ _R_
 
 </details>
 
-<details><summary>北极猎人衬衫、北极渔民衬衫、刺绣毛皮衬衫、变体材料（按代码匹配）、草衬衫、无袖衬衣、短衬衣、露肩短衬衣、长衬衣、挖领衬衣、露肩长衬衣、吟游诗人衬衫、天蓝色刺绣衬衫、土色长袍、朴素衬衫、农民衬衫、田园衬衫、城堡衬衫、华丽亚麻外套、驯鹿牧民衬衫、生皮斗篷 · upperbody</summary>
+<details><summary>北极猎人衬衫、北极渔夫衬衫、绣花皮毛衬衫、变体材料（按代码匹配）、草衬衫、无袖衬衣、短衬衣、露肩短衬衣、长衬衣、圆领衬衣、露肩长衬衣、吟游诗人衬衫、天蓝色刺绣衬衫、土色长袍、朴素衬衫、农民衬衫、田园衬衫、城堡衬衫、华丽猩红色亚麻短袍、驯鹿牧民衬衫、生皮斗篷 · upperbody</summary>
 
 **方案 1**
 
@@ -31057,7 +31029,7 @@ HHK
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 2 | 未声明附加限制 |
 | 投入 C | 红色布料<br><code>cloth-red</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民衬衫<br><code>clothes-upperbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫衬衫<br><code>clothes-upperbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：2。
 
@@ -31075,7 +31047,7 @@ HHK
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 红色布料<br><code>cloth-red</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民衬衫<br><code>clothes-upperbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫衬衫<br><code>clothes-upperbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：2。
 
@@ -31093,7 +31065,7 @@ HHK
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 红色布料<br><code>cloth-red</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民衬衫<br><code>clothes-upperbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫衬衫<br><code>clothes-upperbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：2。
 
@@ -31111,7 +31083,7 @@ HHK
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 红色布料<br><code>cloth-red</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民衬衫<br><code>clothes-upperbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫衬衫<br><code>clothes-upperbody-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：2。
 
@@ -31129,7 +31101,7 @@ HHK
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 2 | 未声明附加限制 |
 | 投入 C | 白色布料<br><code>cloth-white</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮衬衫<br><code>clothes-upperbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花皮毛衬衫<br><code>clothes-upperbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：2。
 
@@ -31147,7 +31119,7 @@ CCK
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 白色布料<br><code>cloth-white</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮衬衫<br><code>clothes-upperbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花皮毛衬衫<br><code>clothes-upperbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：2。
 
@@ -31165,7 +31137,7 @@ CCK
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 白色布料<br><code>cloth-white</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮衬衫<br><code>clothes-upperbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花皮毛衬衫<br><code>clothes-upperbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：2。
 
@@ -31183,7 +31155,7 @@ CCK
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 白色布料<br><code>cloth-white</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮衬衫<br><code>clothes-upperbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花皮毛衬衫<br><code>clothes-upperbody-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：2。
 
@@ -31306,7 +31278,7 @@ _S_
 | 投入 C | 白色布料<br><code>cloth-white</code> | 1 | 未声明附加限制 |
 | 投入 T | 亚麻线<br><code>flaxtwine</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 挖领衬衣<br><code>clothes-upperbody-chemisescoop</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 圆领衬衣<br><code>clothes-upperbody-chemisescoop</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -31479,7 +31451,7 @@ _CT
 | --- | --- | --- | --- |
 | 投入 P | 布料<br><code>cloth-plain</code> | 1 | 未声明附加限制 |
 | 投入 R | 红色布料<br><code>cloth-red</code> | 1 | 未声明附加限制 |
-| 产物 | 华丽亚麻外套<br><code>clothes-upperbody-scarlet-ornate-linen-tunic</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 华丽猩红色亚麻短袍<br><code>clothes-upperbody-scarlet-ornate-linen-tunic</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
 
@@ -32568,7 +32540,7 @@ KH
 
 </details>
 
-<details><summary>北极猎人派克大衣、北极渔民派克大衣、刺绣毛皮派克大衣、钴蓝色披风、保暖长袍、游牧斗篷、香料商人大衣、毛皮外套、旅行者土袍、驯鹿牧民毛皮外套、毛皮衬里背心、生皮短袍 · upperbodyover</summary>
+<details><summary>北极猎人派克大衣、北极渔夫派克大衣、绣花皮毛派克大衣、钴蓝色披风、保暖长袍、游牧斗篷、香料商人大衣、毛皮外套、旅行者土袍、驯鹿牧民毛皮外套、毛皮衬里马甲、生皮外衣 · upperbodyover</summary>
 
 **方案 1**
 
@@ -32647,7 +32619,7 @@ KHC
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 蓝色布料<br><code>cloth-blue</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民派克大衣<br><code>clothes-upperbodyover-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫派克大衣<br><code>clothes-upperbodyover-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -32666,7 +32638,7 @@ HSH
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 蓝色布料<br><code>cloth-blue</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民派克大衣<br><code>clothes-upperbodyover-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫派克大衣<br><code>clothes-upperbodyover-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -32685,7 +32657,7 @@ _C_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 蓝色布料<br><code>cloth-blue</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民派克大衣<br><code>clothes-upperbodyover-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫派克大衣<br><code>clothes-upperbodyover-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -32704,7 +32676,7 @@ _C_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 蓝色布料<br><code>cloth-blue</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 北极渔民派克大衣<br><code>clothes-upperbodyover-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 北极渔夫派克大衣<br><code>clothes-upperbodyover-arcticfisher</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：2。
 
@@ -32721,7 +32693,7 @@ KHC_S_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 白色布料<br><code>cloth-white</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮派克大衣<br><code>clothes-upperbodyover-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花皮毛派克大衣<br><code>clothes-upperbodyover-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -32740,7 +32712,7 @@ HSH
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 白色布料<br><code>cloth-white</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮派克大衣<br><code>clothes-upperbodyover-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花皮毛派克大衣<br><code>clothes-upperbodyover-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -32759,7 +32731,7 @@ _C_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 白色布料<br><code>cloth-white</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮派克大衣<br><code>clothes-upperbodyover-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花皮毛派克大衣<br><code>clothes-upperbodyover-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：3。
 
@@ -32778,7 +32750,7 @@ _C_
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 C | 白色布料<br><code>cloth-white</code> | 1 | 未声明附加限制 |
 | 投入 S | 针线包<br><code>sewingkit</code> | 1 | 未声明附加限制 |
-| 产物 | 刺绣毛皮派克大衣<br><code>clothes-upperbodyover-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 绣花皮毛派克大衣<br><code>clothes-upperbodyover-embroideredfur</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 所需特性：clothier；网格宽度：3；网格高度：2。
 
@@ -33026,7 +32998,7 @@ PSP
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 2 | 未声明附加限制 |
 | 投入 L | 皮革<br><code>leather-normal-plain</code> | 3 | 未声明附加限制 |
-| 产物 | 毛皮衬里背心<br><code>clothes-upperbodyover-furlinedvest</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 毛皮衬里马甲<br><code>clothes-upperbodyover-furlinedvest</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。
 
@@ -33043,7 +33015,7 @@ L_
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 L | 皮革<br><code>leather-normal-plain</code> | 3 | 未声明附加限制 |
-| 产物 | 毛皮衬里背心<br><code>clothes-upperbodyover-furlinedvest</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 毛皮衬里马甲<br><code>clothes-upperbodyover-furlinedvest</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。
 
@@ -33060,7 +33032,7 @@ L_
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 L | 皮革<br><code>leather-normal-plain</code> | 3 | 未声明附加限制 |
-| 产物 | 毛皮衬里背心<br><code>clothes-upperbodyover-furlinedvest</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 毛皮衬里马甲<br><code>clothes-upperbodyover-furlinedvest</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。
 
@@ -33077,7 +33049,7 @@ L_
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-pelt-*</code> | 1 | 未声明附加限制 |
 | 投入 L | 皮革<br><code>leather-normal-plain</code> | 3 | 未声明附加限制 |
-| 产物 | 毛皮衬里背心<br><code>clothes-upperbodyover-furlinedvest</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 毛皮衬里马甲<br><code>clothes-upperbodyover-furlinedvest</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。
 
@@ -33093,7 +33065,7 @@ L_
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 2 | 未声明附加限制 |
-| 产物 | 生皮短袍<br><code>clothes-upperbodyover-hidetunic</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 生皮外衣<br><code>clothes-upperbodyover-hidetunic</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。
 
@@ -33109,7 +33081,7 @@ H_
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 1 | 未声明附加限制 |
-| 产物 | 生皮短袍<br><code>clothes-upperbodyover-hidetunic</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 生皮外衣<br><code>clothes-upperbodyover-hidetunic</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。
 
@@ -33125,7 +33097,7 @@ H_
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 1 | 未声明附加限制 |
-| 产物 | 生皮短袍<br><code>clothes-upperbodyover-hidetunic</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 生皮外衣<br><code>clothes-upperbodyover-hidetunic</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。
 
@@ -33141,7 +33113,7 @@ H_
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 1 | 未声明附加限制 |
-| 产物 | 生皮短袍<br><code>clothes-upperbodyover-hidetunic</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 生皮外衣<br><code>clothes-upperbodyover-hidetunic</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。
 
@@ -40907,12 +40879,12 @@ B
 
 </details>
 
-<details><summary>锻炉 · forge</summary>
+<details><summary>熔炉 · forge</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 C | 变体材料（按代码匹配）<br><code>cobblestone-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 锻炉<br><code>forge</code> | 1 | 未声明附加限制 |
+| 产物 | 熔炉<br><code>forge</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -40955,7 +40927,7 @@ C_C	C_C	CCC
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 R | 树脂<br><code>resin</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>plank-*</code> | 3 | 未声明附加限制 |
 | 投入 I | 变体材料（按代码匹配）<br><code>rod-*</code> | 未声明；按配方类型判定 | 允许变体：['copper', 'tinbronze', 'bismuthbronze', 'blackbronze', 'iron', 'meteoriciron', 'steel'] |
 | 产物 | 名称未汉化（见物品代码）<br><code>fruitpress-ns</code> | 1 | 未声明附加限制 |
@@ -41477,7 +41449,7 @@ PHP	PPP
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 4 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 4 | 未声明附加限制 |
 
@@ -41494,7 +41466,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 3 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 3 | 未声明附加限制 |
 
@@ -41511,7 +41483,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 2 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 2 | 未声明附加限制 |
 
@@ -41528,7 +41500,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 1 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 1 | 未声明附加限制 |
 
@@ -41545,7 +41517,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 2 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 2 | 未声明附加限制 |
 
@@ -41562,7 +41534,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 1 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 1 | 未声明附加限制 |
 
@@ -41579,7 +41551,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 1 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 1 | 未声明附加限制 |
 
@@ -41596,7 +41568,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 2 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 2 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-raw-*</code> | 1 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -41613,7 +41585,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-salted-*</code> | 4 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 4 | 未声明附加限制 |
 
@@ -41630,7 +41602,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-salted-*</code> | 3 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 3 | 未声明附加限制 |
 
@@ -41647,7 +41619,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-salted-*</code> | 2 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 2 | 未声明附加限制 |
 
@@ -41664,7 +41636,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-salted-*</code> | 1 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 1 | 未声明附加限制 |
 
@@ -41681,7 +41653,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-salted-*</code> | 2 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 2 | 未声明附加限制 |
 
@@ -41698,7 +41670,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-salted-*</code> | 1 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 1 | 未声明附加限制 |
 
@@ -41715,7 +41687,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 1 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-salted-*</code> | 1 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 1 | 未声明附加限制 |
 
@@ -41732,7 +41704,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 2 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 2 | 未声明附加限制 |
 | 投入 H | 变体材料（按代码匹配）<br><code>hide-salted-*</code> | 1 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>hide-oiled-{species}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -46641,7 +46613,7 @@ _L_
 
 </details>
 
-<details><summary>名称未汉化（见物品代码）、翼板、大型风车翼板、制动器、柄锤座、木制栓扣、大型木齿轮、大型齿轮节、离合器、传动器、阿基米德螺旋泵 · mechpowerblocks</summary>
+<details><summary>名称未汉化（见物品代码）、翼板、大型风车翼板、制动器、柄锤座、木制摆杆支架、大型木齿轮、大型齿轮节、离合器、传动器、阿基米德螺旋泵 · mechpowerblocks</summary>
 
 **方案 1**
 
@@ -46649,7 +46621,7 @@ _L_
 | --- | --- | --- | --- |
 | 投入 R | 树脂<br><code>resin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>log-placed-*-ud</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>windmillrotor-wood-north</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -46668,7 +46640,7 @@ RSF
 | --- | --- | --- | --- |
 | 投入 R | 树脂<br><code>resin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>logsection-placed-*-ud</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>windmillrotor-wood-north</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -46705,7 +46677,7 @@ RBR
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 S | 变体材料（按代码匹配）<br><code>log-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>woodenaxle-ud</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：3。
@@ -46723,7 +46695,7 @@ SF
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 S | 变体材料（按代码匹配）<br><code>logsection-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>woodenaxle-ud</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：3。
@@ -46743,7 +46715,7 @@ SF
 | 投入 S | 变体材料（按代码匹配）<br><code>log-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 R | 树脂<br><code>resin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 木棍<br><code>stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>angledgears-s</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -46763,7 +46735,7 @@ RSF
 | 投入 L | 变体材料（按代码匹配）<br><code>log-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>stick</code> | 8 | 未声明附加限制 |
 | 投入 R | 树脂<br><code>resin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>spurgear-s</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -46783,7 +46755,7 @@ R_F
 | 投入 S | 变体材料（按代码匹配）<br><code>logsection-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 R | 树脂<br><code>resin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 木棍<br><code>stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>angledgears-s</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -46896,9 +46868,9 @@ PR_
 | --- | --- | --- | --- |
 | 投入 R | 树脂<br><code>resin</code> | 4 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>plank-*</code> | 4 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 A | 名称未汉化（见物品代码）<br><code>woodenaxle-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 木制栓扣<br><code>woodentoggle-ns</code> | 1 | 未声明附加限制 |
+| 产物 | 木制摆杆支架<br><code>woodentoggle-ns</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -46957,7 +46929,7 @@ AAA
 | 投入 A | 变体材料（按代码匹配）<br><code>log-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>stick</code> | 8 | 未声明附加限制 |
 | 投入 R | 树脂<br><code>resin</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 2 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 2 | 未声明附加限制 |
 | 产物 | 离合器<br><code>clutch-north</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -46978,7 +46950,7 @@ RF_
 | 投入 A | 变体材料（按代码匹配）<br><code>logsection-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>stick</code> | 8 | 未声明附加限制 |
 | 投入 R | 树脂<br><code>resin</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 2 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 2 | 未声明附加限制 |
 | 产物 | 离合器<br><code>clutch-north</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -46998,7 +46970,7 @@ RF_
 | 投入 G | 名称未汉化（见物品代码）<br><code>angledgears-s</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>plank-*</code> | 8 | 未声明附加限制 |
 | 投入 R | 树脂<br><code>resin</code> | 2 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 传动器<br><code>transmission-ns</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -49416,7 +49388,7 @@ C	R
 
 </details>
 
-<details><summary>采矿背包、坚固采矿包 · miningbag</summary>
+<details><summary>采矿背包、坚固采矿背包 · miningbag</summary>
 
 **方案 1**
 
@@ -49460,7 +49432,7 @@ PLP
 | 投入 L | 变体材料（按代码匹配）<br><code>linen-*</code> | 2 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>metalplate-*</code> | 未声明；按配方类型判定 | 允许变体：['iron', 'meteoriciron', 'steel'] |
 | 投入 S | 坚固皮革<br><code>leather-sturdy-plain</code> | 3 | 未声明附加限制 |
-| 产物 | 坚固采矿包<br><code>miningbagsturdy</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 坚固采矿背包<br><code>miningbagsturdy</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -49625,7 +49597,7 @@ S_S	S_S	PPP
 
 </details>
 
-<details><summary>浅色泥砖、深色泥砖 · mudbricks</summary>
+<details><summary>浅色耐火泥砖、深色耐火泥砖 · mudbricks</summary>
 
 **方案 1**
 
@@ -49635,7 +49607,7 @@ S_S	S_S	PPP
 | 投入 S | 变体材料（按代码匹配）<br><code>sand-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 变体材料（按代码匹配）<br><code>clay-*</code> | 4 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>soil-*-none</code> | 未声明；按配方类型判定 | 允许变体：['low', 'medium'] |
-| 产物 | 浅色泥砖<br><code>mudbrick-light</code> | 4 | 未声明附加限制 |
+| 产物 | 浅色耐火泥砖<br><code>mudbrick-light</code> | 4 | 未声明附加限制 |
 
 **加工条件：** 配方开关：True；网格宽度：3；网格高度：3。
 
@@ -49652,7 +49624,7 @@ G_G	CSC	GLG
 | 投入 G | 干草<br><code>drygrass</code> | 2 | 未声明附加限制 |
 | 投入 C | 变体材料（按代码匹配）<br><code>clay-*</code> | 2 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>soil-*-none</code> | 未声明；按配方类型判定 | 允许变体：['low', 'medium'] |
-| 产物 | 深色泥砖<br><code>mudbrick-dark</code> | 4 | 未声明附加限制 |
+| 产物 | 深色耐火泥砖<br><code>mudbrick-dark</code> | 4 | 未声明附加限制 |
 
 **加工条件：** 配方开关：True；网格宽度：3；网格高度：3。
 
@@ -50429,7 +50401,7 @@ H	S
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 变体材料（按代码匹配）<br><code>oillamp-genie-*-fired</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 熬制的脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>oillamp-{color}-up</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -50864,7 +50836,7 @@ S
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 脂肪块<br><code>fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>*-cooked</code> | 未声明；按配方类型判定 | 允许变体：['redmeat', 'poultry', 'fish'] |
 | 投入 B | 变体材料（按代码匹配）<br><code>fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 D | 变体材料（按代码匹配）<br><code>fruit-*</code> | 2 | 未声明附加限制 |
@@ -50882,7 +50854,7 @@ DBM	BFB	MBD
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 F | 脂肪块<br><code>fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 生脂肪块<br><code>fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>*-cured</code> | 未声明；按配方类型判定 | 允许变体：['redmeat', 'poultry', 'fish'] |
 | 投入 B | 变体材料（按代码匹配）<br><code>fruit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 D | 变体材料（按代码匹配）<br><code>fruit-*</code> | 2 | 未声明附加限制 |
@@ -51757,7 +51729,7 @@ S
 
 </details>
 
-<details><summary>蜂蜜硫磺亚麻布膏药、马尾草芦苇膏药、马尾草亚麻布膏药、蜂蜜硫磺芦苇膏药 · poultice</summary>
+<details><summary>蜂蜜硫磺亚麻布膏药、马尾草亚麻布膏药、马尾草芦苇膏药、蜂蜜硫磺芦苇膏药 · poultice</summary>
 
 **方案 1**
 
@@ -51782,7 +51754,7 @@ SBS	_L_
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>linen-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 H | 名称未汉化（见物品代码）<br><code>flower-horsetail-free</code> | 4 | 未声明附加限制 |
-| 产物 | 马尾草芦苇膏药<br><code>poultice-linen-horsetail</code> | 4 | 未声明附加限制 |
+| 产物 | 马尾草亚麻布膏药<br><code>poultice-linen-horsetail</code> | 4 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -51798,7 +51770,7 @@ H	L
 | --- | --- | --- | --- |
 | 投入 C | 香蒲<br><code>cattailtops</code> | 2 | 未声明附加限制 |
 | 投入 H | 名称未汉化（见物品代码）<br><code>flower-horsetail-free</code> | 4 | 未声明附加限制 |
-| 产物 | 马尾草亚麻布膏药<br><code>poultice-reed-horsetail</code> | 4 | 未声明附加限制 |
+| 产物 | 马尾草芦苇膏药<br><code>poultice-reed-horsetail</code> | 4 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -51831,7 +51803,7 @@ SBS	_C_
 | --- | --- | --- | --- |
 | 投入 P | 纸莎草<br><code>papyrustops</code> | 2 | 未声明附加限制 |
 | 投入 H | 名称未汉化（见物品代码）<br><code>flower-horsetail-free</code> | 4 | 未声明附加限制 |
-| 产物 | 马尾草亚麻布膏药<br><code>poultice-reed-horsetail</code> | 4 | 未声明附加限制 |
+| 产物 | 马尾草芦苇膏药<br><code>poultice-reed-horsetail</code> | 4 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -58894,7 +58866,7 @@ BBB
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 C | 砂浆<br><code>mortar</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 B | 石灰华地砖<br><code>tile-stone-travertine</code> | 1 | 未声明附加限制 |
+| 投入 B | 石灰华岩地砖<br><code>tile-stone-travertine</code> | 1 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>tileslab-2x2-plain-travertine-down-free</code> | 4 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
@@ -60352,13 +60324,13 @@ L	S
 
 </details>
 
-<details><summary>铺散的稻草 · strawbedding</summary>
+<details><summary>铺草泥土 · strawbedding</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 G | 变体材料（按代码匹配）<br><code>soil-*</code> | 未声明；按配方类型判定 | 允许变体：['verylow-none', 'low-none', 'medium-none'] |
 | 投入 S | 干草<br><code>drygrass</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 铺散的稻草<br><code>strawbedding</code> | 4 | 未声明附加限制 |
+| 产物 | 铺草泥土<br><code>strawbedding</code> | 4 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -61213,7 +61185,7 @@ __M	LLL
 
 </details>
 
-<details><summary>变体材料（按代码匹配）、石灰华地砖块 · tile-block</summary>
+<details><summary>变体材料（按代码匹配）、石灰华岩地砖块 · tile-block</summary>
 
 **方案 1**
 
@@ -61256,8 +61228,8 @@ BBB
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 C | 砂浆<br><code>mortar</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 B | 石灰华地砖<br><code>tile-stone-travertine</code> | 1 | 未声明附加限制 |
-| 产物 | 石灰华地砖块<br><code>tile-2x2-plain-travertine</code> | 4 | 未声明附加限制 |
+| 投入 B | 石灰华岩地砖<br><code>tile-stone-travertine</code> | 1 | 未声明附加限制 |
+| 产物 | 石灰华岩地砖块<br><code>tile-2x2-plain-travertine</code> | 4 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -61367,14 +61339,14 @@ BBB
 
 </details>
 
-<details><summary>石灰华地砖 · tile-stone</summary>
+<details><summary>石灰华岩地砖 · tile-stone</summary>
 
 **方案 1**
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 R | 石灰华岩石<br><code>rock-travertine</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 石灰华地砖<br><code>tile-stone-travertine</code> | 4 | 未声明附加限制 |
+| 产物 | 石灰华岩地砖<br><code>tile-stone-travertine</code> | 4 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -61390,7 +61362,7 @@ R
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 R | 石灰华岩石<br><code>rock-travertine</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 石灰华地砖<br><code>tile-stone-travertine</code> | 4 | 未声明附加限制 |
+| 产物 | 石灰华岩地砖<br><code>tile-stone-travertine</code> | 4 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -61406,7 +61378,7 @@ R
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 R | 石灰华岩石<br><code>rock-travertine</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 石灰华地砖<br><code>tile-stone-travertine</code> | 4 | 未声明附加限制 |
+| 产物 | 石灰华岩地砖<br><code>tile-stone-travertine</code> | 4 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -61422,7 +61394,7 @@ R
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 R | 石灰华岩石<br><code>rock-travertine</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 石灰华地砖<br><code>tile-stone-travertine</code> | 4 | 未声明附加限制 |
+| 产物 | 石灰华岩地砖<br><code>tile-stone-travertine</code> | 4 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -62551,14 +62523,14 @@ T	S
 
 </details>
 
-<details><summary>棒槌 · club</summary>
+<details><summary>木制棒槌 · club</summary>
 
 **方案 1**
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>log-*</code> | 未声明；按配方类型判定 | 允许变体：['placed-birch-ud', 'placed-oak-ud', 'placed-maple-ud', 'placed-pine-ud', 'placed-acacia-ud', 'placed-kapok-ud', 'placed-redwood-ud', 'placed-larch-ud', 'placed-baldcypress-ud', 'placed-walnut-ud', 'placed-purpleheart-ud', 'placed-ebony-ud'] |
-| 产物 | 棒槌<br><code>club-generic-wood</code> | 1 | 未声明附加限制 |
+| 产物 | 木制棒槌<br><code>club-generic-wood</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -62573,7 +62545,7 @@ A	L
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>logsection-placed-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 棒槌<br><code>club-generic-wood</code> | 1 | 未声明附加限制 |
+| 产物 | 木制棒槌<br><code>club-generic-wood</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -62655,14 +62627,14 @@ A	L
 
 </details>
 
-<details><summary>调谐长矛 · hackingspear</summary>
+<details><summary>黑客长矛 · hackingspear</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 S | 变体材料（按代码匹配）<br><code>spear-generic-*</code> | 未声明；按配方类型判定 | 允许变体：['tinbronze', 'bismuthbronze', 'blackbronze'] |
 | 投入 T | 时空齿轮<br><code>gear-temporal</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 金属零件<br><code>metal-parts</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 调谐长矛<br><code>spear-generic-hacking</code> | 1 | 未声明附加限制 |
+| 产物 | 黑客长矛<br><code>spear-generic-hacking</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 所需特性：tinkerer；网格宽度：2；网格高度：2。
 
@@ -67638,13 +67610,13 @@ GG
 
 </details>
 
-<details><summary>上蜡生奶酪 · waxedcheese</summary>
+<details><summary>蜡封生奶酪 · waxedcheese</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 C | 盐渍生奶酪<br><code>rawcheese-salted</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 蜂蜡<br><code>beeswax</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 上蜡生奶酪<br><code>rawcheese-waxed</code> | 1 | 未声明附加限制 |
+| 产物 | 蜡封生奶酪<br><code>rawcheese-waxed</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 

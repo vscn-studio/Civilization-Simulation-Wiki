@@ -741,7 +741,7 @@ H
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 K | 变体材料（按代码匹配）<br><code>game:knife-*</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 H | 高大的蕨<br><code>game:tallfern</code> | 1 | 未声明附加限制 |
+| 投入 H | 高大蕨<br><code>game:tallfern</code> | 1 | 未声明附加限制 |
 | 产物 | 高大的蕨孢子<br><code>wildfarmingfork:wildseeds-fern-tallfern</code> | 3 | 未声明附加限制 |
 
 **加工条件：** 配方开关：True；网格宽度：1；网格高度：2。

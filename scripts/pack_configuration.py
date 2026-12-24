@@ -48,7 +48,7 @@ def collect(directory, entries):
                     resources.append((mod, name, read(name)))
             for name in configs:
                 pending.append((mod, name, read(name)))
-            if configs or mod in ('vscnlangpack', 'betterchinese'):
+            if configs or mod == 'vscnlangpack':
                 for name in sorted(names):
                     m = re.search(r'assets/(?:[^/]+/)?([^/]+)/lang/(?:worldconfig-)?(en|zh-cn)\.json$', name, re.I)
                     if m:

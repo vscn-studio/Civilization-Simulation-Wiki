@@ -1,5 +1,7 @@
 # 整合包玩法路线
 
+从[手册实操](/guide/workshops)练习制作，按 **N** 查看[领地科技](/guide/technology)，按 **L** 核对[个人成就](/guide/achievements)。更多工具见[服务器自研模组](/core/#projects)。
+
 <PortalCards :items='[{&quot;title&quot;: &quot;开局与阶段推进&quot;, &quot;description&quot;: &quot;先获得稳定饮水、食物和休息条件。&quot;, &quot;link&quot;: &quot;/pack/progression&quot;}, {&quot;title&quot;: &quot;农业、烹饪与储存&quot;, &quot;description&quot;: &quot;从食材、加工到营养搭配。&quot;, &quot;link&quot;: &quot;/pack/food-and-nutrition&quot;}, {&quot;title&quot;: &quot;水与卫生设施&quot;, &quot;description&quot;: &quot;取水、处理、洗浴和排泄物处理。&quot;, &quot;link&quot;: &quot;/pack/water-and-sanitation&quot;}, {&quot;title&quot;: &quot;工业与交通&quot;, &quot;description&quot;: &quot;查看加工设备、生产和搬运路线。&quot;, &quot;link&quot;: &quot;/pack/industry&quot;}]' />
 
 

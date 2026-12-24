@@ -6,6 +6,8 @@
 | 模组名称 | Mechanical Locks &amp; Keys |
 | 模组 ID | <code>vsmechanicallocks</code> |
 | 模组版本 | 1.0.2 |
+| 声明运行端 | 通用 |
+| 声明依赖 | 游戏本体 1.22.0、原版生存 1.22.0 |
 | 玩法分类 | 交易、社交与创作 |
 
 ## 使用教程 {#guide}
@@ -22,7 +24,7 @@
 
 ## 聊天指令 {#commands}
 
-此版本未注册独立聊天指令。管理钥匙权限可在配置中切换原版加固授权指令。
+本站暂未收录独立指令。可在游戏内输入 `/help` 或 `.help` 核对。管理钥匙权限可在配置中切换原版加固授权指令。
 
 [配方与游戏内手册](/reference/recipes/vsmechanicallocks)
 

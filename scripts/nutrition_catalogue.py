@@ -190,7 +190,16 @@ def patch_assets(parsed, manifest, audit=None):
         parts = a['file'].replace('\\', '/').split('/')
         if 'assets' not in parts: continue
         path = '/'.join(parts[parts.index('assets') + 2:])
-        assets[a['domain'] + ':' + path] = dict(a, data=copy.deepcopy(a['data']))
+        key = a['domain'] + ':' + path
+        candidate = dict(a, data=copy.deepcopy(a['data']))
+        # Language files are sparse overlays that multiple mods place under the
+        # same game domain. Merge them so the last small overlay cannot erase
+        # the base language pack's unrelated item names.
+        if ((path.lower().startswith('lang/') or '/lang/' in path.lower()) and key in assets and
+                isinstance(assets[key]['data'], dict) and isinstance(candidate['data'], dict)):
+            assets[key]['data'].update(candidate['data'])
+        else:
+            assets[key] = candidate
     installed = {x['id'].lower() for x in manifest} | {'game', 'survival', 'creative'}
     applied, pending, skipped = 0, 0, 0
     for a in parsed:

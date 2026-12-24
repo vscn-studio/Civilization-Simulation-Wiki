@@ -274,7 +274,7 @@ GGG
 
 </details>
 
-<details><summary>浅色泥砖、深色泥砖、名称未汉化（见物品代码） · adobeamphorae</summary>
+<details><summary>浅色耐火泥砖、深色耐火泥砖、名称未汉化（见物品代码） · adobeamphorae</summary>
 
 **方案 1**
 
@@ -282,7 +282,7 @@ GGG
 | --- | --- | --- | --- |
 | 投入 G | 浅色土坯砖<br><code>brickyard:adoberawbrick-light</code> | 1 | 未声明附加限制 |
 | 投入 C | 变体材料（按代码匹配）<br><code>amphorae:clay-*</code> | 1 | 未声明附加限制 |
-| 产物 | 浅色泥砖<br><code>game:mudbrick-light</code> | 2 | 未声明附加限制 |
+| 产物 | 浅色耐火泥砖<br><code>game:mudbrick-light</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False；网格宽度：3；网格高度：3。
 
@@ -300,7 +300,7 @@ GGG
 | --- | --- | --- | --- |
 | 投入 G | 深色土坯砖<br><code>brickyard:adoberawbrick-dark</code> | 1 | 未声明附加限制 |
 | 投入 C | 变体材料（按代码匹配）<br><code>amphorae:clay-*</code> | 1 | 未声明附加限制 |
-| 产物 | 深色泥砖<br><code>game:mudbrick-dark</code> | 2 | 未声明附加限制 |
+| 产物 | 深色耐火泥砖<br><code>game:mudbrick-dark</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False；网格宽度：3；网格高度：3。
 
@@ -474,7 +474,7 @@ GGG
 
 </details>
 
-<details><summary>浅色泥砖、深色泥砖 · adobebrick</summary>
+<details><summary>浅色耐火泥砖、深色耐火泥砖 · adobebrick</summary>
 
 **方案 1**
 
@@ -482,7 +482,7 @@ GGG
 | --- | --- | --- | --- |
 | 投入 G | 浅色土坯砖<br><code>brickyard:adoberawbrick-light</code> | 1 | 未声明附加限制 |
 | 投入 C | 变体材料（按代码匹配）<br><code>game:clay-*</code> | 1 | 未声明附加限制 |
-| 产物 | 浅色泥砖<br><code>game:mudbrick-light</code> | 2 | 未声明附加限制 |
+| 产物 | 浅色耐火泥砖<br><code>game:mudbrick-light</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 配方开关：True；网格宽度：3；网格高度：3。
 
@@ -500,7 +500,7 @@ GGG
 | --- | --- | --- | --- |
 | 投入 G | 深色土坯砖<br><code>brickyard:adoberawbrick-dark</code> | 1 | 未声明附加限制 |
 | 投入 C | 变体材料（按代码匹配）<br><code>game:clay-*</code> | 1 | 未声明附加限制 |
-| 产物 | 深色泥砖<br><code>game:mudbrick-dark</code> | 2 | 未声明附加限制 |
+| 产物 | 深色耐火泥砖<br><code>game:mudbrick-dark</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 配方开关：True；网格宽度：3；网格高度：3。
 

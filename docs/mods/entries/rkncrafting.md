@@ -6,6 +6,8 @@
 | 模组名称 | RKN Generic Crafting |
 | 模组 ID | <code>rkncrafting</code> |
 | 模组版本 | 1.4.7 |
+| 声明运行端 | 通用 |
+| 声明依赖 | 游戏本体 1.22.0、[资源补丁依赖库](/mods/entries/jsonpatcheslib) 1.5.0 |
 | 玩法分类 | 建筑、工业与工艺 |
 
 ## 使用教程 {#guide}

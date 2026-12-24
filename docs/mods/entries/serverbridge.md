@@ -6,6 +6,8 @@
 | 模组名称 | Server Bridge |
 | 模组 ID | <code>serverbridge</code> |
 | 模组版本 | 3.0.0 |
+| 声明运行端 | 服务端 |
+| 声明依赖 | 游戏本体 1.22.0 |
 | 玩法分类 | 依赖、兼容与管理工具 |
 
 ## 使用教程 {#guide}
@@ -18,22 +20,7 @@
 
 | 文件 | 使用端 | 修改与验证 |
 | --- | --- | --- |
-| <code>serverbridge.json</code>（本实例未生成） | 服务端 | 由 LauncherGo 管理实例连接设置。Enabled 控制监听，Port 默认 19090，QueryTimeoutMilliseconds 默认 5000。修改后在启动器检查实例健康报告。 |
-
-### serverbridge.json
-
-| 字段 | 默认值或计量基准 | 作用 |
-| --- | --- | --- |
-| <code>Enabled</code> | false | 开启服务端和启动器之间的桥接监听。 |
-| <code>Port</code> | 19090 | 监听使用的端口。 |
-| <code>AccessToken</code> | 空字符串 | 设置授权连接所用令牌，通过实例管理界面维护。 |
-| <code>MaxCommandLength</code> | 4096 | 单条桥接命令允许的最大字符数。 |
-| <code>QueryTimeoutMilliseconds</code> | 5000 | 等待查询返回的最长毫秒数。 |
-| <code>IncludeExtendedPlayerInfo</code> | false | 在查询结果中附加玩家详情。 |
-| <code>IncludeWorldDetails</code> | false | 返回世界详情。 |
-| <code>IncludePerformanceInfo</code> | false | 返回性能统计。 |
-| <code>IncludeSensitiveFields</code> | false | 决定响应中是否包含敏感字段。 |
-| <code>EventTypes</code> | player.joined、player.left、player.died、chat、server.notification、serverauth.authenticated | 选择转发的事件，包括进出服、死亡、聊天、服务器通知和认证完成。 |
+| [serverbridge.json](/reference/configs/0f8b02c49877) | 服务端 | 由 LauncherGo 管理实例连接设置。Enabled 控制监听，Port 默认 19090，QueryTimeoutMilliseconds 默认 5000。修改后在启动器检查实例健康报告。 |
 
 ## 聊天指令 {#commands}
 

@@ -8,51 +8,35 @@
 ## 手册 1：凿子工具指南
 
 
-欢迎使用凿子工具！
+欢迎使用 Chisel 工具
 
-[handbook://item-chiseltools:handplaner-iron] 手刨
+-  [handbook://item-chiseltools:handplaner-iron] 手刨 - 刮除一组体素（或添加它们）
 
-在雕凿方块上使用可快速添加和移除材料。
+-  [handbook://item-chiseltools:handwedge-iron] 手楔 - 在所有轴上旋转、镜像、旋转并移动体素
 
-- 按 F 进行选择模式
+-  [handbook://item-chiseltools:pantograph-steel] 弓形架 - 在块之间复制和粘贴，加载和保存形状，合并形状。
 
-- 左键单击移除平面
+-  [handbook://item-chiseltools:laddermaker-steel] 梯子制造器- 让任何雕刻块都可以攀爬！
 
-- 右键单击添加平面
+-  [handbook://item-chiseltools:pathmaker-steel] 开路器- 将雕刻块转变为装饰性路径块（在其上行走时提供速度加成）。
 
-- 添加/移除匹配模式仅影响目标材料
+（注意：在生存模式下需要并会消耗你背包中的路径块）
 
-- 在模式选择中撤消将撤消最后的修改（如果可行）
+-  [handbook://item-chiseltools:paintbrush-steel] 笔刷 - 替换或添加材料（和染料！）到你雕刻的方块中。
 
-[handbook://item-chiseltools:handwedge-iron] 手楔
+-  [handbook://item-chiseltools:paintscraper-steel] 刮刀- 从凿刻的方块中移除未使用的材料
 
-旋转、镜像或移动你的凿子。不适合方块的体素将被删除。
+- [handbooksearch://decorative] 装饰品 - 现在有大量物品可以雕刻。大多数物品只需用雕刻过的方块右键点击，
 
-按 F 访问模式选择。变换基于你正在查看的面 （例如：在镜像模式下单击体素的顶部或底部以垂直翻转）
+它们就会呈现出该形状！如果放入另一个方块或破坏物体，你将会得到原来的方块。
 
-[handbook://item-chiseltools:pantograph-steel] 缩放仪
+-命令
 
-缩放仪用于将一个雕凿方块的形状复制到其他雕凿方块上
+-.pf save filename - 将你保存的平板雕刻形状存储到磁盘
 
-右键执行操作
+-.pf load filename - 将形状文件加载到您持有的描图仪中
 
-- 快照模式将复制雕凿方块以在其他模式中使用。
-
-- 替换模式将替换复制方块的整个形状
-
-- 添加模式只会用复制方块替换空白空间
-
-- 材料将以与复制方块相同的顺序使用 （例如：复制具有安山岩和花岗岩的方块，并将其粘贴到具有橡木木板
-
-和砂岩的块上，这些方块将具有相同的形状，但源方块的位置有安山岩，复制的方块将有橡木木板）
-
-- 从模式菜单中撤消最后一个操作
-
-撤消操作：当你对方块进行更改时，会生成其形状的副本。 当你选择撤消时，如果可行，会恢复此副本。
-
-[handbook://item-chiseltools:blockswapper-iron] 方块交换器
-
-一种创造模式工具，可快速将目标方块更改为第一个物品栏中的任何方块。
+- 按“P”（默认）打开作品集（必须面对雕刻方块）。点击一个形状将其加载到手持描图仪中。
 
 ## 配方清单
 
@@ -1321,7 +1305,7 @@ L	H
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>truechisel-*</code> | 1 | 工具 |
-| 投入 H | 锻炉<br><code>game:forge</code> | 1 | 未声明附加限制 |
+| 投入 H | 熔炉<br><code>game:forge</code> | 1 | 未声明附加限制 |
 | 产物 | 装饰熔炉<br><code>chiseledforge</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
@@ -1370,7 +1354,7 @@ L	H
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:chisel-*</code> | 1 | 工具 |
-| 投入 H | 锻炉<br><code>game:forge</code> | 1 | 未声明附加限制 |
+| 投入 H | 熔炉<br><code>game:forge</code> | 1 | 未声明附加限制 |
 | 产物 | 装饰熔炉<br><code>chiseledforge</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
@@ -1904,13 +1888,13 @@ L	H
 
 </details>
 
-<details><summary>装饰桌子 · chiseledtable - true</summary>
+<details><summary>装饰桌 · chiseledtable - true</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>truechisel-*</code> | 1 | 工具 |
 | 投入 H | 变体材料（按代码匹配）<br><code>game:table-*</code> | 1 | 未声明附加限制 |
-| 产物 | 装饰桌子<br><code>table-chiseled</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 装饰桌<br><code>table-chiseled</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -1953,13 +1937,13 @@ L	H
 
 </details>
 
-<details><summary>装饰桌子 · chiseledtable</summary>
+<details><summary>装饰桌 · chiseledtable</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:chisel-*</code> | 1 | 工具 |
 | 投入 H | 变体材料（按代码匹配）<br><code>game:table-*</code> | 1 | 未声明附加限制 |
-| 产物 | 装饰桌子<br><code>table-chiseled</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 装饰桌<br><code>table-chiseled</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -2192,13 +2176,13 @@ L	H
 
 </details>
 
-<details><summary>装饰栅栏 · chiseledwoodenfence - true</summary>
+<details><summary>装饰性围栏 · chiseledwoodenfence - true</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>truechisel-*</code> | 1 | 工具 |
 | 投入 H | 变体材料（按代码匹配）<br><code>game:woodenfence-*</code> | 1 | 未声明附加限制 |
-| 产物 | 装饰栅栏<br><code>chiseledwoodenfence</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 装饰性围栏<br><code>chiseledwoodenfence</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -2241,13 +2225,13 @@ L	H
 
 </details>
 
-<details><summary>装饰栅栏 · chiseledwoodenfence</summary>
+<details><summary>装饰性围栏 · chiseledwoodenfence</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:chisel-*</code> | 1 | 工具 |
 | 投入 H | 变体材料（按代码匹配）<br><code>game:woodenfence-*</code> | 1 | 未声明附加限制 |
-| 产物 | 装饰栅栏<br><code>chiseledwoodenfence</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 装饰性围栏<br><code>chiseledwoodenfence</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -2388,7 +2372,7 @@ L	H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 P | 钢缩放仪<br><code>chiseltools:pantograph-steel</code> | 1 | 未声明附加限制 |
+| 投入 P | 钢制弓形架<br><code>chiseltools:pantograph-steel</code> | 1 | 未声明附加限制 |
 | 投入 H | 钢手刨<br><code>chiseltools:handplaner-steel</code> | 1 | 未声明附加限制 |
 | 投入 W | 钢手楔<br><code>chiseltools:handwedge-steel</code> | 1 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>chiseltools:megapantograph-steel</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2405,7 +2389,7 @@ P	H	W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 P | 铁缩放仪<br><code>chiseltools:pantograph-iron</code> | 1 | 未声明附加限制 |
+| 投入 P | 铁制弓形架<br><code>chiseltools:pantograph-iron</code> | 1 | 未声明附加限制 |
 | 投入 H | 铁手刨<br><code>chiseltools:handplaner-iron</code> | 1 | 未声明附加限制 |
 | 投入 W | 铁手楔<br><code>chiseltools:handwedge-iron</code> | 1 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>chiseltools:megapantograph-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2422,7 +2406,7 @@ P	H	W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 P | 陨铁缩放仪<br><code>chiseltools:pantograph-meteoriciron</code> | 1 | 未声明附加限制 |
+| 投入 P | 陨铁弓形架<br><code>chiseltools:pantograph-meteoriciron</code> | 1 | 未声明附加限制 |
 | 投入 H | 陨铁手刨<br><code>chiseltools:handplaner-meteoriciron</code> | 1 | 未声明附加限制 |
 | 投入 W | 陨铁手楔<br><code>chiseltools:handwedge-meteoriciron</code> | 1 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>chiseltools:megapantograph-meteoriciron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2528,7 +2512,7 @@ P	H	W
 
 </details>
 
-<details><summary>发光调色板 · palette-glow</summary>
+<details><summary>调色板（发光） · palette-glow</summary>
 
 **方案 1**
 
@@ -2537,7 +2521,7 @@ P	H	W
 | 投入 C | 生石灰<br><code>game:quicklime</code> | 4 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 64 | 未声明附加限制 |
 | 投入 F | 金锭<br><code>game:ingot-gold</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 发光调色板<br><code>palette-glow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 调色板（发光）<br><code>palette-glow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
 
@@ -2554,7 +2538,7 @@ CMF
 | 投入 C | 生石灰<br><code>game:quicklime</code> | 4 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:vegetable-*</code> | 32 | 未声明附加限制 |
 | 投入 F | 金锭<br><code>game:ingot-gold</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 发光调色板<br><code>palette-glow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 调色板（发光）<br><code>palette-glow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
 
@@ -2571,7 +2555,7 @@ CMF
 | 投入 C | 生石灰<br><code>game:quicklime</code> | 4 | 未声明附加限制 |
 | 投入 M | 手提木桶<br><code>game:woodbucket</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 金锭<br><code>game:ingot-gold</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 发光调色板<br><code>palette-glow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 调色板（发光）<br><code>palette-glow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
 
@@ -2588,7 +2572,7 @@ CMF
 | 投入 C | 生石灰<br><code>game:quicklime</code> | 4 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 64 | 未声明附加限制 |
 | 投入 F | 银锭<br><code>game:ingot-silver</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 发光调色板<br><code>palette-glow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 调色板（发光）<br><code>palette-glow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
 
@@ -2605,7 +2589,7 @@ CMF
 | 投入 C | 生石灰<br><code>game:quicklime</code> | 4 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:vegetable-*</code> | 32 | 未声明附加限制 |
 | 投入 F | 银锭<br><code>game:ingot-silver</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 发光调色板<br><code>palette-glow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 调色板（发光）<br><code>palette-glow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
 
@@ -2622,7 +2606,7 @@ CMF
 | 投入 C | 生石灰<br><code>game:quicklime</code> | 4 | 未声明附加限制 |
 | 投入 M | 手提木桶<br><code>game:woodbucket</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 银锭<br><code>game:ingot-silver</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 发光调色板<br><code>palette-glow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 调色板（发光）<br><code>palette-glow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
 
@@ -2818,18 +2802,18 @@ CMF
 
 </details>
 
-<details><summary>乔纳斯调色板 · palette-light</summary>
+<details><summary>调色板（乔纳斯） · palette-light</summary>
 
 **方案 1**
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 P | 标准调色板<br><code>chiseltools:palette-standard</code> | 1 | 未声明附加限制 |
+| 投入 P | 调色板（标准）<br><code>chiseltools:palette-standard</code> | 1 | 未声明附加限制 |
 | 投入 F | 白铜锭<br><code>game:ingot-cupronickel</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:metalplate-*</code> | 8 | 未声明附加限制 |
 | 投入 C | 蜡烛<br><code>game:candle</code> | 8 | 未声明附加限制 |
 | 投入 Q | 白水晶<br><code>game:clearquartz</code> | 16 | 未声明附加限制 |
-| 产物 | 乔纳斯调色板<br><code>palette-light</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 调色板（乔纳斯）<br><code>palette-light</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
 
@@ -2843,12 +2827,12 @@ PF_	MCQ
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 P | 标准调色板<br><code>chiseltools:palette-standard</code> | 1 | 未声明附加限制 |
+| 投入 P | 调色板（标准）<br><code>chiseltools:palette-standard</code> | 1 | 未声明附加限制 |
 | 投入 F | 白铜锭<br><code>game:ingot-cupronickel</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:metalplate-*</code> | 8 | 未声明附加限制 |
 | 投入 C | 蜡烛<br><code>game:candle</code> | 8 | 未声明附加限制 |
 | 投入 Q | 白水晶<br><code>game:clearquartz</code> | 16 | 未声明附加限制 |
-| 产物 | 乔纳斯调色板<br><code>palette-light</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 调色板（乔纳斯）<br><code>palette-light</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
 
@@ -2862,12 +2846,12 @@ PF_	MCQ
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 P | 标准调色板<br><code>chiseltools:palette-standard</code> | 1 | 未声明附加限制 |
+| 投入 P | 调色板（标准）<br><code>chiseltools:palette-standard</code> | 1 | 未声明附加限制 |
 | 投入 F | 白铜锭<br><code>game:ingot-cupronickel</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:metalplate-*</code> | 8 | 未声明附加限制 |
 | 投入 C | 蜡烛<br><code>game:candle</code> | 8 | 未声明附加限制 |
 | 投入 Q | 变体材料（按代码匹配）<br><code>game:glassslab-*</code> | 16 | 未声明附加限制 |
-| 产物 | 乔纳斯调色板<br><code>palette-light</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 调色板（乔纳斯）<br><code>palette-light</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
 
@@ -2997,7 +2981,7 @@ PF_	MCQ
 
 </details>
 
-<details><summary>标准调色板 · palette</summary>
+<details><summary>调色板（标准） · palette</summary>
 
 **方案 1**
 
@@ -3006,7 +2990,7 @@ PF_	MCQ
 | 投入 C | 生石灰<br><code>game:quicklime</code> | 4 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 64 | 未声明附加限制 |
 | 投入 F | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 标准调色板<br><code>palette-standard</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 调色板（标准）<br><code>palette-standard</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
 
@@ -3023,7 +3007,7 @@ CMF
 | 投入 C | 生石灰<br><code>game:quicklime</code> | 4 | 未声明附加限制 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:vegetable-*</code> | 32 | 未声明附加限制 |
 | 投入 F | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 标准调色板<br><code>palette-standard</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 调色板（标准）<br><code>palette-standard</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
 
@@ -3040,7 +3024,7 @@ CMF
 | 投入 C | 生石灰<br><code>game:quicklime</code> | 4 | 未声明附加限制 |
 | 投入 M | 手提木桶<br><code>game:woodbucket</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 标准调色板<br><code>palette-standard</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 调色板（标准）<br><code>palette-standard</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
 
@@ -3185,7 +3169,7 @@ P
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 P | 雕凿门工具<br><code>doortool-*</code> | 未声明；按配方类型判定 | 允许变体：['bismuthbronze', 'tinbronze', 'blackbronze', 'steel', 'meteoriciron', 'iron'] |
+| 投入 P | 雕刻门工具<br><code>doortool-*</code> | 未声明；按配方类型判定 | 允许变体：['bismuthbronze', 'tinbronze', 'blackbronze', 'steel', 'meteoriciron', 'iron'] |
 | 产物 | 变体材料（按代码匹配）<br><code>simplepantograph-{metal}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：1。
@@ -3338,13 +3322,13 @@ LP
 
 </details>
 
-<details><summary>真正的凿子 · truechisel</summary>
+<details><summary>QPs凿子 · truechisel</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 L | 钢凿子<br><code>game:chisel-steel</code> | 1 | 未声明附加限制 |
 | 投入 H | 钢锤<br><code>game:hammer-steel</code> | 1 | 未声明附加限制 |
-| 产物 | 真正的凿子<br><code>truechisel-steel</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | QPs凿子<br><code>truechisel-steel</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
 

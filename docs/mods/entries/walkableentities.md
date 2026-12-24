@@ -6,6 +6,8 @@
 | 模组名称 | Walkable Entities |
 | 模组 ID | <code>walkableentities</code> |
 | 模组版本 | 1.0.52 |
+| 声明运行端 | 通用 |
+| 声明依赖 | 未列出 |
 | 玩法分类 | 交通、地图与搬运 |
 
 ## 使用教程 {#guide}

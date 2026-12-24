@@ -27,16 +27,16 @@
 | 败血症每 10 游戏分钟伤害 | <code>/DiseaseExposure/SepsisHpPerTenGameMinutes</code> | <code>5</code> | 0～100，含两端。 |
 | 败血症危险条件持续时间（小时） | <code>/DiseaseExposure/SepsisOnsetHours</code> | <code>2</code> | 0.01～1000，含两端。 |
 | 败血症恢复条件持续时间（小时） | <code>/DiseaseExposure/SepsisRecoveryHours</code> | <code>2</code> | 0.01～1000，含两端。 |
-| 池塘水的基础浑浊度 | <code>/SurfaceWater/PondTurbidity</code> | <code>0.3</code> | 0～1。 |
-| 湖水的基础浑浊度 | <code>/SurfaceWater/LakeTurbidity</code> | <code>0.16</code> | 0～1。 |
+| 池塘水的基础浑浊度 | <code>/SurfaceWater/PondTurbidity</code> | <code>0.4</code> | 0～1。 |
+| 湖水的基础浑浊度 | <code>/SurfaceWater/LakeTurbidity</code> | <code>0.15</code> | 0～1。 |
 | 河水的基础浑浊度 | <code>/SurfaceWater/RiverTurbidity</code> | <code>0.1</code> | 0～1。 |
 | 池塘天然水基础微生物负荷的历史字段，保留并校验。具体病原来自实际污染源。 | <code>/SurfaceWater/PondShigellaPerL</code> | <code>50</code> | 0～100。 |
 | 湖泊天然水基础微生物负荷的历史字段，保留并校验。具体病原来自实际污染源。 | <code>/SurfaceWater/LakeShigellaPerL</code> | <code>35</code> | 0～100。 |
 | 河流天然水基础微生物负荷的历史字段，保留并校验。具体病原来自实际污染源。 | <code>/SurfaceWater/RiverShigellaPerL</code> | <code>20</code> | 0～100。 |
 | 水质参数是否通过校验，由模组计算 | <code>/SurfaceWater/Valid</code> | <code>true</code> | 只读。由本组浑浊度和微生物负荷的校验结果自动生成。 |
-| 脏污地面引起的脏污增量／游戏小时 | <code>/Sanitation/DirtyGroundPerGameHour</code> | <code>0.0025</code> | 每游戏小时允许 0～10。 |
-| 每污染点的脏污增量／游戏小时 | <code>/Sanitation/PollutionPerPointPerGameHour</code> | <code>0.00025</code> | 每游戏小时允许 0～10。 |
-| 脏水造成的脏污增量／游戏小时 | <code>/Sanitation/DirtyWaterRisePerGameHour</code> | <code>0.006</code> | 每游戏小时允许 0～10。 |
+| 脏污地面引起的脏污增量／游戏小时 | <code>/Sanitation/DirtyGroundPerGameHour</code> | <code>0.01</code> | 每游戏小时允许 0～10。 |
+| 每污染点的脏污增量／游戏小时 | <code>/Sanitation/PollutionPerPointPerGameHour</code> | <code>0.001</code> | 每游戏小时允许 0～10。 |
+| 脏水造成的脏污增量／游戏小时 | <code>/Sanitation/DirtyWaterRisePerGameHour</code> | <code>0.02</code> | 每游戏小时允许 0～10。 |
 | 洁净水清洁速率／游戏小时 | <code>/Sanitation/CleanWaterFallPerGameHour</code> | <code>0.5</code> | 每游戏小时允许 0～10。 |
 | 雨水清洗速率／游戏小时 | <code>/Sanitation/RainWashPerGameHour</code> | <code>0.1</code> | 每游戏小时允许 0～10。 |
 | 清洁状态时长（游戏小时） | <code>/Sanitation/CleanGameHours</code> | <code>24</code> | 0～1000，含两端。 |
@@ -54,7 +54,7 @@
 | 肾脏反应毒性阈值 | <code>/Circulation/RenalToxicityThreshold</code> | <code>0.5</code> | 0～1，含两端。 |
 | 肾脏反应基础倍率 | <code>/Circulation/RenalBasalMultiplier</code> | <code>1.55</code> | 1～3，含两端。 |
 | 肾脏反应清除倍率 | <code>/Circulation/RenalClearanceMultiplier</code> | <code>2</code> | 1～3，含两端。 |
-| 兼容旧版的电解质扣除系数。当前版本的额外肾脏过滤不消耗电解质。 | <code>/Circulation/RenalElectrolytesMgPerExtraMl</code> | <code>0</code> | 0～1000，含两端。 |
+| 兼容旧版的电解质扣除系数。当前版本的额外肾脏过滤不消耗电解质。 | <code>/Circulation/RenalElectrolytesMgPerExtraMl</code> | <code>50</code> | 0～1000，含两端。 |
 | 疾跑爆发时长（现实秒） | <code>/Exertion/BurstSeconds</code> | <code>3</code> | 1～10，含两端。 |
 | 疾跑转为快跑的过渡时间（现实秒） | <code>/Exertion/BurstTransitionSeconds</code> | <code>1</code> | 0.2～5，含两端。 |
 | 疾跑爆发再次就绪的间隔（现实秒） | <code>/Exertion/BurstRearmSeconds</code> | <code>2</code> | 1～30，含两端。 |
@@ -69,17 +69,14 @@
 | 解除体力锁定的耐力阈值 | <code>/Exertion/UnlockStamina</code> | <code>0.2</code> | 0.1～1，含两端。 |
 | 力竭跳跃冷却（现实秒） | <code>/Exertion/ExhaustedJumpCooldownSeconds</code> | <code>3</code> | 1～10，含两端。 |
 | 解除锁定的乳酸比例阈值 | <code>/Exertion/UnlockLactateRatio</code> | <code>0.6</code> | 大于 0 且小于 1。 |
-| 消化吞吐量（克／游戏小时） | <code>/DigestionGPerGameHour</code> | <code>1667</code> | 1～10000，含两端。 |
-| 胃水排空半衰期（小时） | <code>/Digestion/WaterHalfLifeHours</code> | <code>0.3333333333333333</code> | 0.01～168，含两端。 |
+| 消化吞吐量（克／游戏小时） | <code>/DigestionGPerGameHour</code> | <code>1000</code> | 1～10000，含两端。 |
+| 胃水排空半衰期（小时） | <code>/Digestion/WaterHalfLifeHours</code> | <code>0.5</code> | 0.01～168，含两端。 |
 | 碳水排空半衰期（小时） | <code>/Digestion/CarbohydrateHalfLifeHours</code> | <code>1.5</code> | 0.01～168，含两端。 |
 | 蛋白质排空半衰期（小时） | <code>/Digestion/ProteinHalfLifeHours</code> | <code>2</code> | 0.01～168，含两端。 |
 | 脂肪排空半衰期（小时） | <code>/Digestion/FatHalfLifeHours</code> | <code>3</code> | 0.01～168，含两端。 |
 | 残渣排空半衰期（小时） | <code>/Digestion/ResidueHalfLifeHours</code> | <code>3</code> | 0.01～168，含两端。 |
-| 胃内微量营养素排空一半所需的游戏小时 | <code>/Digestion/MicronutrientHalfLifeHours</code> | <code>2</code> | 0.01～168，含两端。 |
-| 蛋白质消化相对基础吞吐量的减慢倍率 | <code>/Digestion/ProteinDigestSlowMul</code> | <code>2.25</code> | 1～10，含两端。 |
-| 水吸收速率上限（毫升／小时） | <code>/Digestion/WaterMlPerHour</code> | <code>2000</code> | 1～10000，含两端。 |
+| 水吸收速率上限（毫升／小时） | <code>/Digestion/WaterMlPerHour</code> | <code>1000</code> | 1～10000，含两端。 |
 | 基础失水量（克／游戏小时） | <code>/BasalWaterLossGPerGameHour</code> | <code>75</code> | 0～10000，含两端。 |
-| 旧版每游戏小时的尿量（毫升）。当前生存模拟将尿量维持在 0，修改此值不会改变失水。 | <code>/UrineProductionMlPerGameHour</code> | <code>60</code> | 兼容旧配置。此版本的服务端不会读取该值来推进尿量。 |
 | 肠道疾病失水参数（升／小时） | <code>/EntericWaterLossLPerHour</code> | <code>0.5</code> | 0～10，含两端。 |
 | 临床伤害倍率 | <code>/ClinicalDamageMultiplier</code> | <code>1</code> | 0～10，含两端。 |
 | 伤势行动效果开关 | <code>/EnableInjuryActionEffects</code> | <code>true</code> | true 开启，false 关闭。 |
@@ -122,14 +119,11 @@
 | 默认服装保温值（clo） | <code>/DefaultClothingClo</code> | <code>0.6</code> | 0～10，含两端。 |
 | 风速游戏单位到米／秒换算 | <code>/WindGameUnitToMps</code> | <code>1</code> | 0～20，含两端。 |
 | 附近热源到辐射温度换算 | <code>/HeatCacheToRadiantC</code> | <code>4</code> | 0～30，含两端。 |
-| 无遮挡且达到峰值日照时角色吸收的太阳功率（瓦） | <code>/SolarPowerWAtFullExposure</code> | <code>120</code> | 0～2000，含两端。 |
 | 室内增温上限（摄氏度） | <code>/RoomHeatMaxBonusC</code> | <code>18</code> | 0～50，含两端。 |
 | 每热源强度的室内增温（摄氏度） | <code>/RoomHeatCelsiusPerStrength</code> | <code>1.8</code> | 0～10，含两端。 |
 | 室内热量半衰期（小时） | <code>/RoomHeatHalfLifeHours</code> | <code>4</code> | 0.1～48，含两端。 |
 | 雨量到表面水膜质量速率换算 | <code>/RainGameUnitToFilmKgPerSecond</code> | <code>0.0001</code> | 0～0.01，含两端。 |
 | 物品保温值表（clo） | <code>/ClothingCloByCode</code> | <code>{}</code> | 最多 2048 项。每项键长 1～128，保温值为 0～10 clo。 |
-| 未单独列出的头饰遮挡头顶日晒的比例，0 完全透光，1 完全遮挡 | <code>/HeadgearDefaultShadeFraction</code> | <code>0.35</code> | 0～1，含两端。 |
-| 头部装备遮阳比例表 | <code>/HeadgearShadeByCode</code> | <code>{}</code> | 最多 2048 项。每项键长 1～128，遮光比例为 0～1。 |
 | 遥测文件容量上限（MiB） | <code>/CsvMaximumMiB</code> | <code>16</code> | 1～128，含两端。 |
 
 ## 配置变更与单位

@@ -45,3 +45,16 @@ test('发布路径下搜索索引与结果跳转', async ({ page }) => {
   await expect.poll(() => new URL(page.url()).pathname).toBe(`${base}guide/diseases.html`)
   await expect(page.getByRole('heading', { level: 1, name: /疾病百科/ })).toBeVisible()
 })
+
+test('从新手页查看领地科技、个人成就和发言设置', async ({page}) => {
+  await page.goto(base+'guide/start.html')
+  const article = page.locator('.vp-doc')
+  await article.getByRole('link',{name:'领地科技',exact:true}).click()
+  await expect(article).toContainText('所需技术：篝火取暖、物资储藏、床铺搭设')
+  await article.getByRole('link',{name:'个人成就',exact:true}).first().click()
+  await expect(article).toContainText('点石成刃')
+  await article.getByRole('link',{name:'领地科技树',exact:true}).first().click()
+  await article.getByRole('link',{name:'语音发言键',exact:true}).click()
+  await expect(page).toHaveURL(/\/guide\/tools\.html#voice$/)
+  await expect(article).toContainText('仅当前频道')
+})

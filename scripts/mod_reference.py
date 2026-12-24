@@ -96,7 +96,8 @@ def configuration(mod, pack):
 
 def entry_sections(row, pack):
     mod = row['slug']
-    lines = ['## 使用教程 {#guide}', '', GUIDES[mod], '', '## 配置教程 {#settings}', '', *configuration(mod, pack),
+    guide = GUIDES[mod]
+    lines = ['## 使用教程 {#guide}', '', guide, '', '## 配置教程 {#settings}', '', *configuration(mod, pack),
              '## 聊天指令 {#commands}', '']
     commands = COMMANDS.get(mod, [])
     if commands:
@@ -106,13 +107,13 @@ def entry_sections(row, pack):
         lines += ['| 指令与参数 | 权限／执行端 | 功能与使用条件 | 输入示例 |', '| --- | --- | --- | --- |']
         lines.extend(f'| {code(cmd)} | {esc(role)} | {esc(desc)} | {example_cell(example)} |' for cmd, role, desc, example in commands)
     else:
-        lines += ['此版本未注册独立聊天指令。'+('管理钥匙权限可在配置中切换原版加固授权指令。' if mod == 'vsmechanicallocks' else '')]
+        lines += ['本站暂未收录独立指令。可在游戏内输入 `/help` 或 `.help` 核对。'+('管理钥匙权限可在配置中切换原版加固授权指令。' if mod == 'vsmechanicallocks' else '')]
     return lines+['']
 
 
 def indexes(rows, settings):
     registered = [COMMANDS[r['slug']] for r in rows if COMMANDS.get(r['slug'])]
-    commands = ['# 整合包指令参考', '', f'当前整合包有 {len(registered)} 个模组注册了聊天指令。下表按模组列出入口，点击模组名可查看共 {sum(map(len,registered))} 条指令与具体用法，包含分列的子指令和需要兼容模组的操作。每条列出功能、权限、参数和输入示例。', '',
+    commands = ['# 整合包指令参考', '', f'本站收录了 {len(registered)} 个模组的聊天指令。下表按模组列出入口，点击模组名可查看共 {sum(map(len,registered))} 条指令与具体用法，包含分列的子指令和需要兼容模组的操作。每条列出功能、权限、参数和输入示例。', '',
                 '在聊天框输入完整指令。以斜线开头的是服务端指令，以英文句点开头的是客户端指令。用 `/help` 和 `.help` 可查看所在世界和本机开放的命令。', '']
     config = ['# 按模组查配置与教程', '', '所有文件名相对于游戏数据目录的 `ModConfig/`。点击文件名可查看本实例字段值，点击模组名可查看编辑步骤、包内参数与验证方法。', '',
               '[配置修改流程](/pack/configuration) · [全部实例字段表](/admin/config-tables)', '']
@@ -124,7 +125,7 @@ def indexes(rows, settings):
             cmd = COMMANDS.get(mod, [])
             roots = dict.fromkeys(c.split()[0] for c, _, _, _ in cmd)
             roots.update(dict.fromkeys(ROOT_ALIASES[c] for c in list(roots) if c in ROOT_ALIASES))
-            commands.append(f'| [{row["title"]}](/mods/entries/{mod}#commands) | '+('、'.join(code(s) for s in roots) or '无独立聊天指令')+' |')
+            commands.append(f'| [{row["title"]}](/mods/entries/{mod}#commands) | '+('、'.join(code(s) for s in roots) or '未收录独立指令')+' |')
             pack = settings.get(mod, {})
             files = pack.get('files', [])
             links = [config_link(name) for name in files]

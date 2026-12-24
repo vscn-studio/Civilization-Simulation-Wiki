@@ -36,7 +36,7 @@ VS 屋顶模组：制作指南
 
 材料
 
-要添加屋顶材料，请手持所需物品/方块，并在框架上按住 shift 的同时按下 rightmouse 按钮。
+要添加屋顶材料，请手持所需物品/方块，并在框架上按住 rightmouse 的同时按下 shift 按钮。
 
 某些材料可能需要在副手持有工具才能添加。
 
@@ -44,7 +44,7 @@ VS 屋顶模组：制作指南
 
 基础方块
 
-要添加基础（填充）方块，请手持所需方块，并在按住 ctrl 的同时按下 rightmouse 按钮。这些基础方块可以凿刻。
+要添加基础（填充）方块，请手持所需方块，并在按住 rightmouse 的同时按下 ctrl 按钮。这些基础方块可以凿刻。
 
 提示：你可以用扳手旋转纹理。你也可以使用 Ctrl 添加更多材料。
 
@@ -63,131 +63,145 @@ VS 屋顶模组：制作指南
 
 VS 屋顶模组：配方
 
-每种屋顶类型的建造步骤按顺序列在下面。某些步骤需要多种材料*。
+下文按施工顺序列出各种屋顶所需的材料。部分步骤要同时使用多种材料，持握方式见页末说明。
 
-这些材料是除框架之外所需的！
+除了屋顶框架，还需准备以下材料！
 
 基础木棍
 
-- 2 x 木棍 stick
+- 2 根木棍 stick
 
-注意：不会隔热（房间）。
+注：这种屋顶不能为房间保温。
 
 木棍
 
-- 2 x 木棍 stick
+- 2 根木棍 stick
 
-- 2 x 木棍 stick
+- 2 根木棍 stick
 
 树叶
 
-- 2 x 蕨类 fern-cinnamonfern&#124;fern-deerfern&#124;fern-eaglefern&#124;fern-hartstongue
+- 2 株蕨类植物 fern-cinnamonfern&#124;fern-deerfern&#124;fern-eaglefern&#124;fern-hartstongue
 
-注意：不会隔热（房间）。
+注：这种屋顶不能为房间保温。
 
 树枝
 
-- 2 x 柴火 firewood
+- 2 根柴火 firewood
 
 稻草
 
-- 4 x 干草 drygrass
+- 4 份干草 drygrass
 
-注意：支持坡度 1x1、2x1、3x1 和 1x2。
+注：支持 1x1、2x1、3x1 和 1x2 坡度。
 
 老化稻草
 
-- 4 x 干草 drygrass
+- 4 份干草 drygrass
 
-- 1 x 黏土 clay-blue&#124;clay-red&#124;clay-fire
+- 1 份黏土 clay-blue&#124;clay-red&#124;clay-fire
 
-注意：支持坡度 1x1、2x1、3x1 和 1x2。
+注：支持 1x1、2x1、3x1 和 1x2 坡度。
 
 茅草
 
-- 1 x 茅草 thatch
+- 1 份茅草 thatch
 
 老化茅草
 
-- 1 x 茅草 thatch
+- 1 份茅草 thatch
 
-- 1 x 黏土 clay-blue&#124;clay-red&#124;clay-fire
+- 1 份黏土 clay-blue&#124;clay-red&#124;clay-fire
 
 布料
 
-- 1 x 皮革或布料 leather-sturdy-plain&#124;leather-normal-plain&#124;cloth-plain&#124;cloth-mordant&#124;cloth-blue&#124;cloth-red&#124;cloth-yellow&#124;cloth-green&#124;cloth-purple&#124;cloth-pink&#124;cloth-orange&#124;cloth-brown&#124;cloth-gray&#124;cloth-black&#124;cloth-white
+- 1 份皮革、毛皮或布料 leather-normal-plain&#124;leather-normal-orange&#124;leather-normal-black&#124;leather-normal-red&#124;leather-normal-blue&#124;leather-normal-purple&#124;leather-normal-pink&#124;leather-normal-white&#124;leather-normal-yellow&#124;leather-normal-gray&#124;leather-normal-green&#124;leather-sturdy-plain&#124;hide-pelt-small&#124;hide-pelt-medium&#124;hide-pelt-large&#124;hide-pelt-huge&#124;cloth-plain&#124;cloth-mordant&#124;cloth-blue&#124;cloth-red&#124;cloth-yellow&#124;cloth-green&#124;cloth-purple&#124;cloth-pink&#124;cloth-orange&#124;cloth-brown&#124;cloth-gray&#124;cloth-black&#124;cloth-white
+
+注：使用兽皮类材料时，只能用毛皮或皮革。生皮、浸泡过的皮、刮过的皮和涂油的皮均不可用。
 
 竹子
 
-- 2 x 一捆竹桩 bamboostakes
+- 2 捆竹桩 bamboostakes
 
 黏土瓦
 
-- 2 x 烧制黏土瓦 shingle-burned-black&#124;shingle-burned-brown&#124;shingle-burned-cream&#124;shingle-burned-fire&#124;shingle-burned-gray&#124;shingle-burned-orange&#124;shingle-burned-red&#124;shingle-burned-tan。副手：hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+- 2 块烧制黏土瓦 shingle-burned-black&#124;shingle-burned-brown&#124;shingle-burned-cream&#124;shingle-burned-fire&#124;shingle-burned-gray&#124;shingle-burned-orange&#124;shingle-burned-red&#124;shingle-burned-tan，副手持锤 hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+
+注：能给房间降温，在地窖中计作降温表面。
 
 玻璃
 
-- 1 x 玻璃块/台阶 glass-quartz&#124;glass-plain&#124;glass-green&#124;glass-blue&#124;glass-violet&#124;glass-red&#124;glass-yellow&#124;glass-brown&#124;glass-vintage&#124;glass-smoky&#124;glass-pink&#124;glassslab-quartz-north-free&#124;glassslab-plain-north-free&#124;glassslab-green-north-free&#124;glassslab-blue-north-free&#124;glassslab-violet-north-free&#124;glassslab-red-north-free&#124;glassslab-yellow-north-free&#124;glassslab-brown-north-free&#124;glassslab-vintage-north-free&#124;glassslab-smoky-north-free&#124;glassslab-pink-north-free。副手：hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+- 1 块玻璃方块或玻璃台阶 glass-quartz&#124;glass-plain&#124;glass-green&#124;glass-blue&#124;glass-violet&#124;glass-red&#124;glass-yellow&#124;glass-brown&#124;glass-vintage&#124;glass-smoky&#124;glass-pink&#124;glassslab-quartz-north-free&#124;glassslab-plain-north-free&#124;glassslab-green-north-free&#124;glassslab-blue-north-free&#124;glassslab-violet-north-free&#124;glassslab-red-north-free&#124;glassslab-yellow-north-free&#124;glassslab-brown-north-free&#124;glassslab-vintage-north-free&#124;glassslab-smoky-north-free&#124;glassslab-pink-north-free，副手持锤 hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
 
 石瓦
 
-- 3 x 石头 stone-slate&#124;stone-chalk&#124;stone-limestone&#124;stone-bauxite + 1 x 黏土 clay-blue&#124;clay-red&#124;clay-fire。副手：hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+- 4 块石头（任意岩种） stone-slate&#124;stone-granite&#124;stone-andesite&#124;stone-basalt&#124;stone-limestone&#124;stone-sandstone&#124;stone-chalk&#124;stone-bauxite&#124;stone-shale&#124;stone-claystone + 1 份黏土 clay-blue&#124;clay-red&#124;clay-fire
 
-铜
+注：铺设普通石瓦时，副手不要拿锤子；副手持锤铺出的是大石瓦。
 
-- 1 x 铜板 metalplate-copper。副手：hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+注：能给房间降温，在地窖中计作降温表面。
 
-木板
+大石瓦
 
-- 1 x 原木 log-placed-birch-ud&#124;log-placed-oak-ud&#124;log-placed-maple-ud&#124;log-placed-pine-ud。
+- 4 块石头（任意岩种） stone-slate&#124;stone-granite&#124;stone-andesite&#124;stone-basalt&#124;stone-limestone&#124;stone-sandstone&#124;stone-chalk&#124;stone-bauxite&#124;stone-shale&#124;stone-claystone + 1 份黏土 clay-blue&#124;clay-red&#124;clay-fire，副手持锤 hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+
+注：能给房间降温，在地窖中计作降温表面。
+
+金属瓦
+
+- 1 块金属板（任意金属） metalplate-copper&#124;metalplate-tinbronze&#124;metalplate-bismuthbronze&#124;metalplate-blackbronze&#124;metalplate-gold&#124;metalplate-silver&#124;metalplate-iron&#124;metalplate-meteoriciron&#124;metalplate-steel，副手持锤 hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+
+木板台阶
+
+- 1 根原木 log-placed-birch-ud&#124;log-placed-oak-ud&#124;log-placed-maple-ud&#124;log-placed-pine-ud。
 
 基础木板
 
-- 2 x 木板 plank-birch&#124;plank-oak&#124;plank-maple&#124;plank-pine&#124;plank-acacia&#124;plank-kapok&#124;plank-baldcypress&#124;plank-larch&#124;plank-redwood&#124;plank-ebony&#124;plank-walnut&#124;plank-purpleheart&#124;plank-aged。副手：hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+- 2 块木板 plank-birch&#124;plank-oak&#124;plank-maple&#124;plank-pine&#124;plank-acacia&#124;plank-kapok&#124;plank-baldcypress&#124;plank-larch&#124;plank-redwood&#124;plank-ebony&#124;plank-walnut&#124;plank-purpleheart&#124;plank-aged，副手持锤 hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
 
-木质
+木瓦
 
-- 2 x 木板 plank-birch&#124;plank-oak&#124;plank-maple&#124;plank-pine&#124;plank-acacia&#124;plank-kapok&#124;plank-baldcypress&#124;plank-larch&#124;plank-redwood&#124;plank-ebony&#124;plank-walnut&#124;plank-purpleheart&#124;plank-aged。副手：hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+- 2 块木板 plank-birch&#124;plank-oak&#124;plank-maple&#124;plank-pine&#124;plank-acacia&#124;plank-kapok&#124;plank-baldcypress&#124;plank-larch&#124;plank-redwood&#124;plank-ebony&#124;plank-walnut&#124;plank-purpleheart&#124;plank-aged，副手持锤 hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
 
-- 3 x 木板 plank-birch&#124;plank-oak&#124;plank-maple&#124;plank-pine&#124;plank-acacia&#124;plank-kapok&#124;plank-baldcypress&#124;plank-larch&#124;plank-redwood&#124;plank-ebony&#124;plank-walnut&#124;plank-purpleheart&#124;plank-aged。副手：hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+- 3 块木板 plank-birch&#124;plank-oak&#124;plank-maple&#124;plank-pine&#124;plank-acacia&#124;plank-kapok&#124;plank-baldcypress&#124;plank-larch&#124;plank-redwood&#124;plank-ebony&#124;plank-walnut&#124;plank-purpleheart&#124;plank-aged，副手持锤 hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
 
-木板 + 黏土瓦
+木板上的黏土瓦
 
-- 2 x 木板 plank-birch&#124;plank-oak&#124;plank-maple&#124;plank-pine&#124;plank-acacia&#124;plank-kapok&#124;plank-baldcypress&#124;plank-larch&#124;plank-redwood&#124;plank-ebony&#124;plank-walnut&#124;plank-purpleheart&#124;plank-aged。副手：hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+- 2 块木板 plank-birch&#124;plank-oak&#124;plank-maple&#124;plank-pine&#124;plank-acacia&#124;plank-kapok&#124;plank-baldcypress&#124;plank-larch&#124;plank-redwood&#124;plank-ebony&#124;plank-walnut&#124;plank-purpleheart&#124;plank-aged，副手持锤 hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
 
-- 1 x 烧制黏土瓦 shingle-burned-black&#124;shingle-burned-brown&#124;shingle-burned-cream&#124;shingle-burned-fire&#124;shingle-burned-gray&#124;shingle-burned-orange&#124;shingle-burned-red&#124;shingle-burned-tan。副手：hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+- 1 块烧制黏土瓦 shingle-burned-black&#124;shingle-burned-brown&#124;shingle-burned-cream&#124;shingle-burned-fire&#124;shingle-burned-gray&#124;shingle-burned-orange&#124;shingle-burned-red&#124;shingle-burned-tan，副手持锤 hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
 
-木板 + 石瓦
+木板上的石瓦
 
-- 2 x 木板 plank-birch&#124;plank-oak&#124;plank-maple&#124;plank-pine&#124;plank-acacia&#124;plank-kapok&#124;plank-baldcypress&#124;plank-larch&#124;plank-redwood&#124;plank-ebony&#124;plank-walnut&#124;plank-purpleheart&#124;plank-aged。副手：hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+- 2 块木板 plank-birch&#124;plank-oak&#124;plank-maple&#124;plank-pine&#124;plank-acacia&#124;plank-kapok&#124;plank-baldcypress&#124;plank-larch&#124;plank-redwood&#124;plank-ebony&#124;plank-walnut&#124;plank-purpleheart&#124;plank-aged，副手持锤 hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
 
-- 3 x 石头 stone-slate&#124;stone-chalk&#124;stone-limestone&#124;stone-bauxite + 1 x 黏土 clay-blue&#124;clay-red&#124;clay-fire。副手：hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+- 4 块石头（任意岩种） stone-slate&#124;stone-granite&#124;stone-andesite&#124;stone-basalt&#124;stone-limestone&#124;stone-sandstone&#124;stone-chalk&#124;stone-bauxite&#124;stone-shale&#124;stone-claystone + 1 份黏土 clay-blue&#124;clay-red&#124;clay-fire，副手持锤 hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
 
 草皮
 
-- 2 x 木板 plank-birch&#124;plank-oak&#124;plank-maple&#124;plank-pine&#124;plank-acacia&#124;plank-kapok&#124;plank-baldcypress&#124;plank-larch&#124;plank-redwood&#124;plank-ebony&#124;plank-walnut&#124;plank-purpleheart&#124;plank-aged。副手：hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+- 2 块木板 plank-birch&#124;plank-oak&#124;plank-maple&#124;plank-pine&#124;plank-acacia&#124;plank-kapok&#124;plank-baldcypress&#124;plank-larch&#124;plank-redwood&#124;plank-ebony&#124;plank-walnut&#124;plank-purpleheart&#124;plank-aged，副手持锤 hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
 
-- 1 x 低或中等肥力土壤 soil-low-none&#124;soil-low-verysparse&#124;soil-low-sparse&#124;soil-low-normal&#124;soil-medium-none&#124;soil-medium-verysparse&#124;soil-medium-sparse&#124;soil-medium-normal
+- 1 块低肥力或中肥力土壤 soil-low-none&#124;soil-low-verysparse&#124;soil-low-sparse&#124;soil-low-normal&#124;soil-medium-none&#124;soil-medium-verysparse&#124;soil-medium-sparse&#124;soil-medium-normal
 
-- 1 x 干草 drygrass
+- 1 份干草 drygrass
 
-注意：支持坡度 1x1、2x1 和 3x1。
+注：支持 1x1、2x1 和 3x1 坡度。能给房间降温，在地窖中计作降温表面。
 
 草皮（台阶）
 
-- 1 x 原木 log-placed-birch-ud&#124;log-placed-oak-ud&#124;log-placed-maple-ud&#124;log-placed-pine-ud。
+- 1 根原木 log-placed-birch-ud&#124;log-placed-oak-ud&#124;log-placed-maple-ud&#124;log-placed-pine-ud。
 
-- 1 x 低或中等肥力土壤 soil-low-none&#124;soil-low-verysparse&#124;soil-low-sparse&#124;soil-low-normal&#124;soil-medium-none&#124;soil-medium-verysparse&#124;soil-medium-sparse&#124;soil-medium-normal
+- 1 块低肥力或中肥力土壤 soil-low-none&#124;soil-low-verysparse&#124;soil-low-sparse&#124;soil-low-normal&#124;soil-medium-none&#124;soil-medium-verysparse&#124;soil-medium-sparse&#124;soil-medium-normal
 
-- 1 x 干草 drygrass
+- 1 份干草 drygrass
 
-注意：支持坡度 1x1、2x1 和 3x1。
+注：支持 1x1、2x1 和 3x1 坡度。能给房间降温，在地窖中计作降温表面。
 
 金属
 
-- 1 x 金属板或钉条 metalplate-iron&#124;metalnailsandstrips-iron。副手：hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
+- 1 组铁钉子和垫片 metalnailsandstrips-iron，副手持锤 hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
 
-当需要多种材料时，第一个指定的材料是主要材料，需要手持（在快捷栏激活槽中）
+同一步骤需要多种材料时，第一种是主材料，须放在快捷栏当前选中的格子里并拿在手上。
 
 ## 配方清单
 

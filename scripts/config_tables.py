@@ -14,11 +14,16 @@ from wiki_content import prune_generated, write_generated
 PRIVATE = re.compile(
     r'password|passwd|secret|token|credential|privatekey|apikey|authkey|connectionstring|webhook|'
     r'endpoint|url|listenprefix|serveraddress|ipaddress|\bhost\b|playeruid|playername|adminuid|'
-    r'owneruid|whitelistedplayers|allowedplayers|device(name|id)|directory|modelpath|serverinstanceid|'
+    r'owneruid|whitelistedplayers|allowedplayers|device(name|id)|directory|path$|device$|^WindowPositions$|serverinstanceid|'
     r'serverprofiles|playervolumeoverrides|persistentchannels|channelid|clientid|blockedplayer|mutedplayer|'
     r'^pinned$|^panels$|^custom$|^chosen$|^profiled$', re.I)
 DOC_TYPES = {'str': 'string', 'dict': 'object', 'list': 'array', 'bool': 'boolean',
              'int': 'number', 'float': 'number', 'NoneType': 'null'}
+OBSOLETE_FIELDS = {
+    'vsslssmod.Server.json': {
+        'HandToFoodTransferFraction', 'CleanWaterHandRetention', 'DirtyWaterHandRetention'
+    }
+}
 
 
 def esc(s):
@@ -66,14 +71,16 @@ def main():
         if owner and owner[0] in installed:
             instance_files[relative] = (path, owner)
     parsed = parse_json5([p.read_text(encoding='utf-8-sig') for p, _ in instance_files.values()])
-    table = ['# 整合包配置字段表', '', '当前值来自这个整合包实例的 `ModConfig`。点击文件名可查每项设置的作用、类型、实例值及验证步骤。玩家标识、认证信息、设备名称和连接地址已隐藏。', '',
+    table = ['# 整合包配置字段表', '', '当前值来自这个整合包实例的 `ModConfig`。点击文件名可查每项设置的作用、类型、实例值及验证步骤。玩家标识、认证信息、设备名称和连接地址已隐藏。当前源码已弃用且不再读取的历史兼容字段不会列出。', '',
              '| 配置文件 | 所属模组 | 使用端 | 字段数 |', '| --- | --- | --- | ---: |']
     core = ['# 已安装 Seraph 配置实值', '', '以下文件来自当前实例。各项发布默认值见[文明配置](/admin/civilization-config)、[生存配置](/admin/survival-config-full)和[文明补丁](/guide/patches)。', '']
     total = 0
     for (name, (_, (mod, side, tutorial))), result in zip(instance_files.items(), parsed):
         if 'error' in result:
             raise ValueError(f"{name}: {result['error']}")
-        rows = list(leaves(result['value']))
+        obsolete = OBSOLETE_FIELDS.get(name, set())
+        rows = [row for row in leaves(result['value'])
+                if row[0].strip('/').split('/')[-1] not in obsolete]
         total += len(rows)
         snapshot[mod].setdefault('files', []).append(name)
         table.append(f"| {config_link(name)} | [{esc(installed[mod]['name'])}](/mods/entries/{mod}) | {side} | {len(rows)} |")
