@@ -13,6 +13,7 @@
 | <code>WoundInfectionHazardPerSecond</code> | <code>0.00005</code> | 伤口感染危险率／秒 |
 | <code>RespiratoryTransmissionUnitsPerSecond</code> | <code>0.005</code> | 呼吸道传播单位／秒 |
 | <code>RespiratoryProtectionByCode</code> | <code>{}</code> | 物品呼吸防护比例表 |
+| <code>ChemicalGasProtectionByCode</code> | <code>{}</code> | 物品化学气体防护比例表 |
 | <code>RespiratorySourcesByBlockCode</code> | <code>{}</code> | 方块呼吸道病原来源表 |
 | <code>BathWaterCoolingHalfLifeSeconds</code> | <code>5400</code> | 浴水降温半衰期（秒） |
 | <code>BathWaterThermalKillPerDegreeSecond</code> | <code>0.00002</code> | 浴水热灭活系数／度秒 |

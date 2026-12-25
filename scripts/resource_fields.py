@@ -14,6 +14,14 @@ def resource_fields(mod, filename, data, strict=True):
         return {}
     if mod == 'gunsofhistory' and filename == 'woods.json' and isinstance(data, dict):
         return {'木材代码': '按木材代码映射枪械系统使用的对应参数倍率。'}
+    if mod == 'yangtransport' and filename == 'refrigerants.json' and isinstance(data, dict):
+        return {'制冷剂代码': '按冰类物品代码指定运输系统制冷设备使用的冷却值。'}
+    if mod == 'yangtransport' and filename == 'trackmaterialspeeds.json' and isinstance(data, dict):
+        return {f'{rail}.{material}': '该轨道类型使用此材料时的车辆运行速度。'
+                for rail, materials in data.items() if isinstance(materials, dict)
+                for material in materials}
+    if mod == 'collisionflowfields' and filename == 'imm.json':
+        return {'Dependencies': '声明需要检测的模组兼容关系、判定条件和建议的解决方案。'}
     if group == 'transformations' and data == {}:
         return {'{}': '当前文件没有为特定物品覆盖摆放方式。需要调整时，可参照同组非空文件，以物品代码指定位置、旋转与缩放。'}
     rows = {}
@@ -36,6 +44,31 @@ def resource_fields(mod, filename, data, strict=True):
                     note = None
                 elif not isinstance(value, list) or all(not isinstance(v, (list,dict)) for v in value):
                     note = '包内值为 '+json.dumps(value, ensure_ascii=False)+'。'
+        if (not note and mod == 'carried' and filename.startswith('carryanimations/')
+                and '.elements.' in path and isinstance(value, dict)):
+            note = '此骨骼部件在该关键帧中的姿态参数。'
+        if not note and mod == 'carried' and filename.startswith('carrytypes/'):
+            if field in ('carrierWalkAnim', 'carrierIdleAnim', 'carriedAnim', 'carriedIdleAnim'):
+                note = '该搬运姿势对应的行走或静止动画代码。'
+            elif field in ('seatForward', 'seatUp', 'seatRight', 'anchorForward', 'anchorUp', 'anchorRight',
+                           'swayPivot', 'eyeHeight', 'eyeForward', 'eyeLeft'):
+                note = '搬运姿势中玩家座位、锚点或视点相对模型的偏移。'
+            elif field == 'sideBySide':
+                note = '搬运时两名玩家是否并排站位。'
+            elif field == 'handHold':
+                note = '此姿势使用牵手站位。'
+            elif field == 'sizeProfiles':
+                note = '按被搬运玩家体型调整座位、锚点和姿势的配置组。'
+            elif field == 'sizeRatio':
+                note = '该组姿势适用的体型比例。'
+            elif field == 'values':
+                note = '该体型比例下的位置、视点和摆动参数。'
+            elif '.sizeProfiles[].values.' in path:
+                note = '此体型比例下搬运位置或视点参数的覆盖值。'
+            elif field == 'poses':
+                note = '该体型比例下搬运者与被搬运者的骨骼姿势覆盖。'
+            elif '.poses.' in path:
+                note = '此骨骼部件的姿势变换参数。'
         note = note or special.get(field) or NOTES['common'].get(field)
         if not note and mod == 'vsimgui' and filename == 'defaultstyle.json':
             if field.startswith('Padding'):

@@ -5,7 +5,7 @@
 | --- | --- |
 | 模组名称 | Dead |
 | 模组 ID | <code>dead</code> |
-| 模组版本 | 2.10.0 |
+| 模组版本 | 2.11.0 |
 | 声明运行端 | 未单独声明 |
 | 声明依赖 | 游戏本体 |
 | 玩法分类 | 身体、战斗与成长 |
@@ -44,7 +44,7 @@
 | <code>DragHoldSeconds</code> | float | <code>1.5</code> | {"min": 0, "max": 30, "step": 0.5} | 在尸体上按住右键开始拖动所需的秒数。 |
 | <code>DragRange</code> | float | <code>3</code> | {"min": 0.5, "max": 10, "step": 0.5} | 开始拖动尸体的最大距离（方块）。 |
 | <code>DragWalkSpeedMultiplier</code> | float | <code>-0.5</code> | {"min": -1, "max": 0, "step": 0.05} | 拖动尸体时的行走速度变化。-1 = 无法移动，0 = 正常速度。 |
-| <code>StowHoldSeconds</code> | float | <code>3</code> | {"min": 0, "max": 30, "step": 0.5} | 拖动尸体时，持续瞄准动物背部槽位直到尸体被装载所需的秒数。 |
+| <code>StowHoldSeconds</code> | float | <code>3</code> | {"min": 0, "max": 30, "step": 0.5} | 拖动尸体时，需持续瞄准动物背部槽位或载具空位才能装载尸体。此项设置瞄准所需的秒数。 |
 | <code>HarvestingLootMultiplier</code> | float | <code>1</code> | {"min": 0, "max": 5, "step": 0.25} | 倍增采集尸体产出的一切：肉、内脏、筋腱、骨头、脂肪、兽皮、血液和头骨。设为 0 可完全禁用掉落。 |
 | <code>HangHoldSeconds</code> | float | <code>3</code> | {"min": 0, "max": 30, "step": 0.5} | 拖动尸体时，持续瞄准剥皮钩直到尸体被挂起所需的秒数。 |
 | <code>SkinHoldSeconds</code> | float | <code>4</code> | {"min": 0, "max": 30, "step": 0.5} | 手持刀具按住右键剥取悬挂尸体皮所需的秒数。 |

@@ -90,15 +90,19 @@
 
 | 模组 | 实例配置文件及其他入口 |
 | --- | --- |
+| [Yang 运输系统](/mods/entries/yangtransport#settings) | 包内参数或资源见模组页 |
 | [司南与罗盘](/mods/entries/chinesecompass#settings) | [ChineseCompass.json](/reference/configs/0fbd4d5e91b8) |
 | [坐骑离线保护](/mods/entries/mountlogoutguard#settings) | 无独立实例配置 |
 | [实体表面行走](/mods/entries/walkableentities#settings) | [WalkableEntitiesConfig.json](/reference/configs/18b33f1d46e7)、包内参数或资源见模组页 |
+| [扩展运输轨道](/mods/entries/yttextendedrails#settings) | 无独立实例配置 |
 | [旅行与移动](/mods/entries/jaunt#settings) | [jaunt.json](/reference/configs/9268e0bdce60)、包内参数或资源见模组页 |
 | [望远镜](/mods/entries/spyglassfork#settings) | [spyglassfork.json](/reference/configs/c34f820164bc) |
 | [沉浸地图](/mods/entries/immersivemaps#settings) | 无独立实例配置 |
 | [滑索与绳桥](/mods/entries/ziplines#settings) | [ziplinesandmore.json](/reference/configs/05fc150ee107) |
 | [爬行与潜水](/mods/entries/crawlanddive#settings) | [CrawlAndDiveServer.json](/reference/configs/332f7e40e128) |
+| [玩家搬运](/mods/entries/carried#settings) | 包内参数或资源见模组页 |
 | [背负搬运](/mods/entries/carryon#settings) | [CarryOnConfig.json](/reference/configs/a6f19371500e)、<code>CarryOnClientConfig.json</code>（未生成）、包内参数或资源见模组页 |
+| [运输交互兼容](/mods/entries/yttenhancedinteractionfiltering#settings) | 无独立实例配置 |
 | [造船](/mods/entries/shipwright#settings) | 包内参数或资源见模组页 |
 | [野马](/mods/entries/equusferus#settings) | 包内参数或资源见模组页 |
 | [马车与商队](/mods/entries/cartwrightscaravan#settings) | 包内参数或资源见模组页 |
@@ -183,12 +187,16 @@
 | 模组 | 实例配置文件及其他入口 |
 | --- | --- |
 | [串联水轮修复](/mods/entries/tandemwaterwheelfix#settings) | 无独立实例配置 |
+| [交互距离兼容](/mods/entries/evilinteractionrangehack#settings) | 无独立实例配置 |
+| [交互顺序兼容](/mods/entries/yangcoifix#settings) | 无独立实例配置 |
 | [启动器服务器桥接](/mods/entries/serverbridge#settings) | [serverbridge.json](/reference/configs/0f8b02c49877) |
 | [启动器认证](/mods/entries/launchergoauth#settings) | [serverauth.json](/reference/configs/21f6ea25708a) |
 | [图形界面库](/mods/entries/vsimgui#settings) | [imgui.json](/reference/configs/7ba94d685c17)、包内参数或资源见模组页 |
 | [地形采样工具](/mods/entries/algernonsterrainsampler#settings) | 无独立实例配置 |
+| [多方块碰撞依赖](/mods/entries/collisionflowfields#settings) | 包内参数或资源见模组页 |
 | [屠宰与技能兼容](/mods/entries/butcheringseraphlevelingcompatibility#settings) | 无独立实例配置 |
 | [搬运依赖库](/mods/entries/carryonlib#settings) | 无独立实例配置 |
+| [游戏内模组管理](/mods/entries/integratedmodmanager#settings) | 包内参数或资源见模组页 |
 | [烟雾兼容补丁](/mods/entries/realsmokeqppatch#settings) | 无独立实例配置 |
 | [资源补丁依赖库](/mods/entries/jsonpatcheslib#settings) | 无独立实例配置 |
 | [遗传系统依赖库](/mods/entries/genelib#settings) | [genelib.json](/reference/configs/0f709f467bfa) |

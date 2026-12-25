@@ -5,7 +5,7 @@
 | --- | --- |
 | 模组名称 | Seraph A Living Survival Simulation |
 | 模组 ID | <code>vsslssmod</code> |
-| 模组版本 | 1.0.28 |
+| 模组版本 | 1.0.33 |
 | 声明运行端 | 通用 |
 | 声明依赖 | 游戏本体 1.22.0 |
 | 玩法分类 | 三个核心模组 |

@@ -4,6 +4,8 @@
 
 <PortalCards :items='[{&quot;title&quot;: &quot;开局与阶段推进&quot;, &quot;description&quot;: &quot;先获得稳定饮水、食物和休息条件。&quot;, &quot;link&quot;: &quot;/pack/progression&quot;}, {&quot;title&quot;: &quot;农业、烹饪与储存&quot;, &quot;description&quot;: &quot;从食材、加工到营养搭配。&quot;, &quot;link&quot;: &quot;/pack/food-and-nutrition&quot;}, {&quot;title&quot;: &quot;水与卫生设施&quot;, &quot;description&quot;: &quot;取水、处理、洗浴和排泄物处理。&quot;, &quot;link&quot;: &quot;/pack/water-and-sanitation&quot;}, {&quot;title&quot;: &quot;工业与交通&quot;, &quot;description&quot;: &quot;查看加工设备、生产和搬运路线。&quot;, &quot;link&quot;: &quot;/pack/industry&quot;}]' />
 
+<PackModOverview />
+
 
 [按模组查玩法与教程](/mods/) · [按模组查配置](/admin/modconfig-inventory) · [整合包指令](/admin/commands-full)
 

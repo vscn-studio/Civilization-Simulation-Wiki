@@ -5,56 +5,44 @@
 
 配方显示安装包原始条件，`*` 和 `{变量}` 需要代入允许的变体；未声明 enabled 不等于最终启用。数量未声明时以游戏配方类型的默认规则为准。
 
-## 手册 1：生石灰煅烧游戏内手册 1
-
-本章节在当前可读取语言资源中没有中文正文。相关材料和加工条件可在下方中文配方摘要查询；原文保留供核对。
-
-<details><summary>查看手册原文</summary>
+## 手册 1：沉浸式石灰烧制：燧石窑
 
 
-Flint Pits
+燧石窑
 
-Convert raw flint into calcined flint in bulk.
+一次煅烧大批燧石。
 
-Start by placing  [handbook://item-drygrass] dry grass on the ground to create the first stage of a  [handbook://block-firepit-construct1] firepit. Before adding any firewood, right-click that grass-stage firepit with any loose stone to flatten it into a  [handbook://block-immersivequicklime-flintbed] Flint Bed.
+先在地上放一把 [handbook://item-drygrass] 干草，搭出 [handbook://block-firepit-construct1] 篝火的底座。趁还没添木柴，手持任意一种石块右击干草，将其压平，做成 [handbook://block-immersivequicklime-flintbed] 燧石床。
 
-Right-click the flint bed with  [handbook://item-flint] flint to load it. The flint bed must hold at least 2 flint before it can be fired in a pit.
+手持 [handbook://item-flint] 燧石右击燧石床即可装料。每张燧石床至少要放入 2 块燧石才能开窑烧制。
 
-Surround the flint bed/s with non-flammable walls, then place non-flammable blocks on top as well as a  [handbook://block-immersivequicklime-domedgrate-off] Domed Grate as the vent on top. Load one fuel type into the grate, then ignite it. Mixed fuels are not allowed in a single burn.
+用不燃材料在一张或多张燧石床四周砌墙，再用不燃方块封顶，顶部装上 [handbook://block-immersivequicklime-domedgrate-off] 穹顶炉箅作为通风口。往炉箅里加入燃料后点火。每窑只能用一种燃料，不能混用。
 
-When the firing completes, the pit output becomes  [handbook://block-immersivequicklime-calcinedflintpile-1] Calcined Flint Piles.
+烧制完成后，窑内会留下 [handbook://block-immersivequicklime-calcinedflintpile-1] 煅烧燧石堆。
 
-</details>
-
-## 手册 2：生石灰煅烧游戏内手册 2
-
-本章节在当前可读取语言资源中没有中文正文。相关材料和加工条件可在下方中文配方摘要查询；原文保留供核对。
-
-<details><summary>查看手册原文</summary>
+## 手册 2：沉浸式石灰烧制：石灰窑
 
 
-Quicklime Pits
+石灰窑
 
-Burn lime-bearing stone in a sealed pit to produce quicklime.
+在密封的地窑中煅烧含石灰的岩石，制成生石灰。
 
-Build a pit no larger than 5x5x1 with a solid non-flammable floor and non-flammable walls. Fill the pit with lime-bearing material such as limestone, chalk, or supported marble variants from this mod's lime-producing config.
+建一座不超过 5×5×1 格的地窑。窑底要坚实，窑底和四壁都要用不燃材料砌成。在窑内填满石灰岩、白垩岩等原料。部分大理石也可使用，具体种类见模组的石灰原料配置。
 
-Seal the top with non-flammable blocks and place a  [handbook://block-immersivequicklime-domedgrate-off] Domed Grate as the vent. Right-click the grate with a supported fuel to load it, then ignite the grate to start the burn. Each burn accepts only one fuel type, and the pit must be fully sealed before ignition.
+用不燃方块封顶，装上 [handbook://block-immersivequicklime-domedgrate-off] 穹顶炉箅作为通风口。手持可用的燃料右击炉箅装入燃料，再点燃炉箅开始烧制。每窑只能用一种燃料，点火前必须把窑封严。
 
-After the firing finishes, the source material is converted into  [handbook://block-immersivequicklime-quicklimepile-1] Quicklime Piles. Any leftover unmatched input is returned separately instead of being destroyed.
-
-</details>
+烧制完成后，原料会变成 [handbook://block-immersivequicklime-quicklimepile-1] 生石灰堆。剩下未能参与烧制的原料会单独退回，不会损失。
 
 ## 配方清单
 
 每个折叠项保留完整配方；`ingredients` 是投入，`output` 是产物，`pattern` 是网格或逐层锻造/陶塑图。
 
-<details><summary>名称未汉化（见物品代码） · domedgrate</summary>
+<details><summary>穹顶炉箅 · domedgrate</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 耐火砖<br><code>game:burnedbrick-fire</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 名称未汉化（见物品代码）<br><code>immersivequicklime:domedgrate-off</code> | 1 | 未声明附加限制 |
+| 产物 | 穹顶炉箅<br><code>immersivequicklime:domedgrate-off</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 

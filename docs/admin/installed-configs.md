@@ -96,7 +96,7 @@
 | <code>/ModPolicy/Mods/21/Version</code> | string | <code>"*"</code> | 规则匹配的版本号，* 表示任意版本。 |
 | <code>/Respawn/Enabled</code> | boolean | <code>true</code> | 启用生命数、转世与回归的重生规则。 |
 | <code>/Respawn/ProtectionSeconds</code> | number | <code>10</code> | 玩家重生后的保护时长，0 表示无保护。 |
-| <code>/Respawn/InitialLives</code> | number | <code>3</code> | 新玩家的初始生命次数。-1 表示无限。 |
+| <code>/Respawn/InitialLives</code> | number | <code>-1</code> | 新玩家的初始生命次数。-1 表示无限。 |
 | <code>/Respawn/NewbornMinimumLivingMembers</code> | number | <code>4</code> | 允许接收转生玩家的部落最低存活成员人数。 |
 | <code>/Respawn/ReincarnationChance</code> | number | <code>1</code> | 符合条件时转生成功的概率，0–1。 |
 | <code>/Respawn/HomecomingMinimumChance</code> | number | <code>0.5</code> | 达到最低部落人数时的回归概率，0–1。 |

@@ -16,7 +16,7 @@
 
 安装转杆
 
-手持转杆，对 [handbook://block-cottageindustry:stonemill-granite] 石制水果碾磨机按 rightmouse，即可改用畜力驱动。碾磨机会从两格高变为三格高，四周同样需要 7×7 格空地。也可以对着传动轴按 rightmouse 安装转杆。这样中央转轴的上下两端都会转动，接上更多传动轴便能像风车或水车一样把动力送出去。空手按 ctrl + rightmouse 可拆下转杆。
+手持转杆，对 [handbook://block-cottageindustry:stonemill-granite] 石制水果碾磨机按 rightmouse，即可改用畜力驱动。碾磨机会从两格高变为三格高，四周同样需要 7×7 格空地。也可以对着传动轴按 rightmouse 安装转杆。役畜行走的地面比这根轴低一格，因此可将传动轴竖装在石磨或方块上。装上转杆后，中央转轴的上下两端都会转动，接上更多传动轴便能像风车或水车一样把动力送出去。空手按 ctrl + rightmouse 可拆下转杆。
 
 选择役畜
 
@@ -202,17 +202,17 @@
 
 爬上炉顶，对炉口按 rightmouse 添加炉料，按 ctrl + rightmouse 可批量添加。燃料的添加方式相同。
 
-一次只能熔炼一种材料。炉火未点燃时，空手按 shift + rightmouse 可以取回材料。开炉后仍可继续加料。
+一次只能熔炼一种材料。空手按 shift + rightmouse 即可取回材料。矿石随时可以取出，但炉火燃烧时取出的矿石会很烫。燃料则要等炉火熄灭后才能取出。开炉后仍可继续加料。
 
 开炉
 
-手持火把按 shift + rightmouse 点火。可以先烧柴火预热，升温后再换成木炭等燃料，也可以从一开始就用木炭。应按所需温度选择燃料。没有风箱时炉火仍会消耗燃料，但无法冶炼铁等需要高温的材料。石灰是个例外。
+手持火把按 shift + rightmouse 点火。可以先烧木柴或泥炭预热，升温后再换成木炭等燃料，也可以从一开始就用木炭。应按所需温度选择燃料。没有风箱时炉火仍会消耗燃料，但无法冶炼铁等需要高温的材料。石灰是个例外，单烧泥炭就能达到烧制生石灰所需的温度。
 
 敞开炉门会散热。炉子仍可工作，但升温和冶炼都会变慢，耗费更多燃料。炉体冷却也需要时间，连续使用能省下不少燃料。
 
 出炉
 
-等全部炉料冶炼完毕，即可从正面的铁舱门取出产物。小心烫手。只要还有矿石没炼完，就无法出炉。铁会结成一个大型铁坯，其他产物则可直接使用。大型铁坯无法手工锻打，需要把 [handbook://item-cottageindustry:ironbloom-large] 大型铁坯放在柄锤下的砧上，敲成普通 [handbook://item-ironbloom] 铁坯。
+炉料炼好后，即使炉火还在燃烧，也能从正面的铁舱门取出产物。小心烫手！不够再炼一个铁坯的矿石会留在炉内，按 shift + rightmouse 即可取回。铁会结成一个大型铁坯，其他产物则可直接使用。大型铁坯无法手工锻打，需要把 [handbook://item-cottageindustry:ironbloom-large] 大型铁坯放在柄锤下的砧上，敲成普通 [handbook://item-ironbloom] 铁坯。
 
 提示： 炉子看起来饿坏了。要不推个朋友进去？……仔细想想，还是算了。
 
@@ -285,11 +285,17 @@
 
 碾磨
 
-石制水果碾磨机需要安装 [handbook://item-cottageindustry:millstone-granite] 碾石，手持碾石对机器按rightmouse即可装上。手持水果按rightmouse添加，也可以直接将水果扔进去。随后走向横梁，用身体推动它前进；碾石会随着横梁转动，将槽中的水果碾碎。
+石制水果碾磨机需要安装 [handbook://item-cottageindustry:millstone-granite] 碾石，手持碾石对机器按rightmouse即可装上。手持水果按rightmouse添加，也可以直接将水果扔进去。随后走向横梁，用身体推动它前进。碾石会随着横梁转动，将槽中的水果碾碎。
 
 果泥
 
 空手按shift + rightmouse取出富含果汁的果泥，再放入 [handbook://block-fruitpress-ns] 榨汁机或 [handbook://block-cottageindustry:leverpress-north] 杠杆压榨机压榨。碾磨后的果泥比完整水果能多榨出一些果汁。
+
+磨石
+
+石制水果碾磨机也能粉碎石块，每 2 块石头磨成 1 格砂砾。石头全部磨碎后，每格砂砾会继续磨成 1 格沙子。石灰岩等部分岩石磨成的沙子还能继续研磨，每格可得 2 份石灰。空手按 shift + rightmouse，会优先取出磨得最细的材料。
+
+石粉既会硌坏牙齿，又会让食物更快变质。磨完石头，别忘了清洗碾磨机。沾有石粉的碾磨机会显示[脏污]。手持水桶按 rightmouse 即可洗净。
 
 动力
 
@@ -1032,7 +1038,7 @@ P_P	C_C	CCC
 
 </details>
 
-<details><summary>名称未汉化（见物品代码）、大型木齿轮 · gears</summary>
+<details><summary>名称未汉化（见物品代码）、大型木制冠齿轮 · gears</summary>
 
 **方案 1**
 
@@ -1057,7 +1063,7 @@ SPS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 G | 大型木齿轮<br><code>game:largegear3</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 G | 大型木制冠齿轮<br><code>game:largegear3</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>cottageindustry:verticalgear-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：1。
@@ -1073,7 +1079,7 @@ G
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 G | 名称未汉化（见物品代码）<br><code>cottageindustry:verticalgear-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 大型木齿轮<br><code>game:largegear3</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 大型木制冠齿轮<br><code>game:largegear3</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：1。
 
@@ -2291,9 +2297,9 @@ LBL	APA	LBL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-{metal}</code> | 4 | 未声明附加限制 |
+| 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 4 | 允许变体：['copper', 'blackbronze', 'tinbronze', 'bismuthbronze', 'iron', 'silver', 'gold', 'meteoriciron', 'steel', 'electrum'] |
 | 投入 L | 皮革<br><code>game:leather-normal-plain</code> | 8 | 未声明附加限制 |
-| 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 8 | 排除变体：['agedebony', 'rottenebony'] |
+| 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 8 | 允许变体：['birch', 'oak', 'maple', 'pine', 'acacia', 'kapok', 'baldcypress', 'larch', 'redwood', 'ebony', 'walnut', 'willow', 'purpleheart', 'aged'] |
 | 产物 | 名称未汉化（见物品代码）<br><code>game:bellows-large-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -2301,7 +2307,9 @@ LBL	APA	LBL
 **摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
 
 ```text
-NNN	LLL	PPP
+NNN
+LLL
+PPP
 ```
 
 <details><summary>技术说明：完整配方</summary>
@@ -2310,11 +2318,24 @@ NNN	LLL	PPP
 ```json
 [
   {
-    "ingredientPattern": "NNN\tLLL\tPPP",
+    "ingredientPattern": "NNN,LLL,PPP",
     "ingredients": {
       "N": {
         "type": "item",
-        "code": "game:metalnailsandstrips-{metal}",
+        "code": "game:metalnailsandstrips-*",
+        "name": "metal",
+        "allowedVariants": [
+          "copper",
+          "blackbronze",
+          "tinbronze",
+          "bismuthbronze",
+          "iron",
+          "silver",
+          "gold",
+          "meteoriciron",
+          "steel",
+          "electrum"
+        ],
         "quantity": 4
       },
       "L": {
@@ -2326,33 +2347,34 @@ NNN	LLL	PPP
         "type": "item",
         "code": "game:plank-*",
         "name": "wood",
-        "quantity": 8,
-        "skipVariants": [
-          "agedebony",
-          "rottenebony"
-        ]
+        "allowedVariants": [
+          "birch",
+          "oak",
+          "maple",
+          "pine",
+          "acacia",
+          "kapok",
+          "baldcypress",
+          "larch",
+          "redwood",
+          "ebony",
+          "walnut",
+          "willow",
+          "purpleheart",
+          "aged"
+        ],
+        "quantity": 8
       }
-    },
-    "allowedVariants": {
-      "metal": [
-        "copper",
-        "blackbronze",
-        "tinbronze",
-        "bismuthbronze",
-        "iron",
-        "silver",
-        "gold",
-        "meteoriciron",
-        "steel",
-        "electrum"
-      ]
     },
     "width": 3,
     "height": 3,
     "name": "large bellows",
     "output": {
       "type": "block",
-      "code": "game:bellows-large-north"
+      "code": "game:bellows-large-north",
+      "attributes": {
+        "wood": "{wood}"
+      }
     }
   }
 ]
@@ -2491,14 +2513,14 @@ _P_	LCR
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:debarkedlog-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 压榨木块<br><code>cottageindustry:pressblock</code> | 4 | 未声明附加限制 |
+| 产物 | 压榨木块<br><code>cottageindustry:pressblock</code> | 8 | 未声明附加限制 |
 
-**加工条件：** 网格宽度：1；网格高度：2。
+**加工条件：** 网格宽度：1；网格高度：3。
 
 **摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
 
 ```text
-L	S
+L	L	S
 ```
 
 **方案 5**
@@ -2598,7 +2620,7 @@ PPP	PNP	PPP
     }
   },
   {
-    "ingredientPattern": "L\tS",
+    "ingredientPattern": "L\tL\tS",
     "ingredients": {
       "S": {
         "type": "item",
@@ -2606,7 +2628,7 @@ PPP	PNP	PPP
           "tool-saw"
         ],
         "isTool": true,
-        "toolDurabilityCost": 4
+        "toolDurabilityCost": 8
       },
       "L": {
         "type": "block",
@@ -2614,11 +2636,11 @@ PPP	PNP	PPP
       }
     },
     "width": 1,
-    "height": 2,
+    "height": 3,
     "output": {
       "type": "item",
       "code": "cottageindustry:pressblock",
-      "quantity": 4
+      "quantity": 8
     }
   },
   {

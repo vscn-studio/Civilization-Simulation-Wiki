@@ -4,7 +4,7 @@ const mods=JSON.parse(fs.readFileSync('docs/public/data/mod-catalogue.json','utf
 const legacy=JSON.parse(fs.readFileSync('docs/public/data/food-catalogue.json','utf8'))
 const nutrition=JSON.parse(fs.readFileSync('docs/public/data/nutrition-catalogue.json','utf8'))
 
-const routes = ['/', '/core/', '/guide/tools.html', '/guide/technology.html', '/guide/achievements.html', '/guide/workshops.html', '/guide/diseases.html', '/guide/food-catalogue.html', '/admin/seraph-config-semantics.html', '/develop/api.html', '/mods/']
+const routes = ['/', '/core/', '/pack/overview.html', '/guide/tools.html', '/guide/technology.html', '/guide/achievements.html', '/guide/workshops.html', '/guide/diseases.html', '/guide/food-catalogue.html', '/admin/seraph-config-semantics.html', '/develop/api.html', '/mods/']
 for (const width of [375,768,1440]) {
   for (const theme of ['light','dark']) {
     test(`阅读布局 ${width}px / ${theme}`, async ({page}) => {
@@ -75,6 +75,21 @@ test('模组目录中文分类及代码搜索',async ({page})=>{
   await expect(page.locator('.mod-catalogue tbody tr')).toHaveCount(mods.filter(m=>m.id.includes('vsslssmod')).length)
   await page.getByLabel('玩法分类').selectOption('三个核心模组')
   await expect(page.locator('.mod-catalogue tbody tr')).toHaveCount(1)
+})
+
+test('整合包模组分布图分类与搜索', async ({page}) => {
+  await page.goto('/pack/overview.html')
+  const overview = page.locator('.pack-mod-overview')
+  await expect(overview.locator('.overview-summary strong').nth(0)).toHaveText(String(mods.length))
+  await overview.getByRole('button', {name:'交通、地图与搬运'}).click()
+  await expect(overview.locator('.mod-results li')).toHaveCount(mods.filter(m=>m.category==='交通、地图与搬运').length)
+  await expect(overview.getByRole('link', {name:'Yang 运输系统'})).toBeVisible()
+  await overview.getByLabel('搜索模组').fill('vsslssmod')
+  await expect(overview.locator('.mod-results li')).toHaveCount(0)
+  await overview.getByRole('button', {name:'清除筛选'}).click()
+  await overview.getByLabel('搜索模组').fill('yttenhancedinteractionfiltering')
+  await expect(overview.locator('.mod-results li')).toHaveCount(1)
+  await expect(overview.getByRole('link', {name:'运输交互兼容'})).toBeVisible()
 })
 
 test('从管理首页按模组查指令示例、别名与配置字段', async ({page}) => {
@@ -173,12 +188,19 @@ test('旧锚点自动展开技术附录与搜索',async ({page})=>{
   await page.goto('/guide/character-panel.html#逐项属性')
   await expect(page.locator('#逐项属性')).toBeVisible()
   await page.goto('/')
-  await page.locator('.VPNavBarSearch').getByRole('button').click()
+  await page.waitForLoadState('networkidle')
+  const searchButton=page.locator('.VPNavBarSearch').getByRole('button')
+  await expect(searchButton).toBeVisible()
+  await page.waitForTimeout(250)
+  await searchButton.click()
   const input=page.locator('#localsearch-input')
+  await expect(input).toBeVisible({timeout:5000})
   await input.fill('旋毛虫')
   await expect(page.locator('.VPLocalSearchBox')).toContainText('疾病',{timeout:15000})
   await page.keyboard.press('Escape')
-  await page.locator('.VPNavBarSearch').getByRole('button').click()
+  await expect(input).toBeHidden()
+  await searchButton.click()
+  await expect(input).toBeVisible({timeout:5000})
   await page.locator('#localsearch-input').fill('trichinosis')
   await expect(page.locator('.VPLocalSearchBox')).toContainText('疾病',{timeout:15000})
 })

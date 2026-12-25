@@ -5,7 +5,7 @@
 | --- | --- |
 | 模组名称 | 炽天使：科技树 |
 | 模组 ID | <code>vssttmod</code> |
-| 模组版本 | 26.12.0 |
+| 模组版本 | 26.12.1 |
 | 声明运行端 | 通用 |
 | 声明依赖 | 游戏本体 1.22.0 |
 | 玩法分类 | 身体、战斗与成长 |
@@ -61,6 +61,8 @@
 | <code>[].Cards[].Tip</code> | 帮助玩家达成目标的提示。 |
 | <code>[].Cards[].Title</code> | 显示标题或对应的翻译键。 |
 | <code>[].Name</code> | 此项定义的名称。 |
+| <code>[].Sound</code> | 触发时播放的音效资源。 |
+| <code>[].SoundVolume</code> | 音效播放音量倍率。 |
 | <code>[].Theme</code> | 此章节的主题说明。 |
 
 </details>

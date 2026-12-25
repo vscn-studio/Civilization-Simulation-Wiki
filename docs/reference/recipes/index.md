@@ -62,8 +62,8 @@
 | [锻造改进](/reference/recipes/smithingplusplus) | 9 | 1 |
 | [肥皂与碱液](/reference/recipes/soapandlyecontinued) | 7 | 1 |
 | [望远镜](/reference/recipes/spyglassfork) | 3 | 0 |
-| [石砌烤炉](/reference/recipes/stonebakeoven) | 3 | 1 |
 | [采石工艺](/reference/recipes/stonequarryrepckfipil) | 10 | 3 |
+| [石砌烤炉](/reference/recipes/stonebakeoven) | 6 | 1 |
 | [石镐](/reference/recipes/stonepickaxe) | 2 | 0 |
 | [生存建材补充](/reference/recipes/survivalcomplements) | 26 | 0 |
 | [酒杯与高脚杯](/reference/recipes/tankardsandgoblets) | 8 | 0 |
@@ -71,13 +71,15 @@
 | [麻醉箭](/reference/recipes/tranqarrows) | 1 | 0 |
 | [灰烬材料](/reference/recipes/ashes) | 7 | 0 |
 | [经济系统](/reference/recipes/vinconomy) | 21 | 0 |
-| [绘画画布](/reference/recipes/vintagecanvas) | 22 | 5 |
+| [绘画画布](/reference/recipes/vintagecanvas) | 23 | 5 |
 | [乐器扩展](/reference/recipes/vsinstrumentsreduxexpansionc) | 39 | 0 |
 | [屋顶建造](/reference/recipes/vsroofing) | 0 | 2 |
 | [乐器](/reference/recipes/vsinstrumentsredux) | 15 | 0 |
 | [文明兼容补丁](/reference/recipes/vsscpmod) | 1 | 0 |
-| [生存模拟](/reference/recipes/vsslssmod) | 16 | 22 |
+| [生存模拟](/reference/recipes/vsslssmod) | 18 | 22 |
 | [野生种植](/reference/recipes/wildfarmingfork) | 12 | 1 |
+| [Yang 运输系统](/reference/recipes/yangtransport) | 7 | 7 |
+| [扩展运输轨道](/reference/recipes/yttextendedrails) | 1 | 0 |
 | [滑索与绳桥](/reference/recipes/ziplines) | 1 | 1 |
 
 ## 安装包中未能读取的条目

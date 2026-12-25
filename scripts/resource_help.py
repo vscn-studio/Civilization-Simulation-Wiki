@@ -24,6 +24,10 @@ def asset_help(path):
         return '为对应载具设置可行走区域。entityPrefix 或 requiredClass 匹配实体，boxes 与 attachmentBoxes 分别描述平台和附属部位的碰撞盒。'
     if group == 'footprints':
         return '指定该组生物的脚印。textureId 区分脚印，sizeType 选择尺寸，高低分辨率分别使用对应纹理、图像大小和 UV 坐标。'
+    if group == 'carryanimations':
+        return '定义玩家搬运动作的动画代码、关键帧、骨骼姿态和结束方式。'
+    if group == 'carrytypes':
+        return '定义一种玩家搬运姿势使用的动画、位置偏移、视点和体型适配参数。'
     if group == 'toolsmith':
         kind = directory.split('/')[1]
         subject = {'bindings':'绑扎件','grips':'握把','handles':'工具柄','treatments':'处理材料','bluntheadedtools':'钝头工具','partblacklist':'排除的部件','singleparttools':'单部件工具','tinkerabletools':'可组装工具','toolheads':'工具头','woodinbindingshapes':'绑扎模型带木料的工具'}[directory.split('/')[2]]
@@ -70,5 +74,8 @@ def asset_help(path):
         'performance':'定义 SheyderMod 的性能档图形效果配置值。',
         'drum-durations':'以打击乐音符编号为键，值为该音符的声音持续时间。',
         'package-record':'schemaVersion 标记结构，modId 与 packageVersion 标记汉化包，entries 记录所收录翻译。由更新器维护。',
+        'refrigerants':'按冰类物品代码映射制冷设备使用的冷却值。',
+        'stationnames':'生成运输站名时使用的开头、词干、结尾和特殊名称列表。',
+        'trackmaterialspeeds':'按轨道类型和木质或金属材料定义车辆运行速度。',
     }
     return lookup[relative[:-5]]

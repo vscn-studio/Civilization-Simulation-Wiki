@@ -69,6 +69,8 @@ for entry in entries:
     if key not in latest or version(entry)>version(latest[key]):
         latest[key]=entry
 entries=list(latest.values())
+# This client-only single-player helper is intentionally outside the public pack catalogue.
+entries=[entry for entry in entries if entry['id'].casefold() != 'buildwrightserver']
 index=['# 整合包模组图鉴','',f'本地快照共收录 **{len(entries)}** 个安装包或模组目录。每个条目记录包内声明，点击查看详细信息；清单不代表服务器当前运行状态。','', '| 名称 | 模组 ID | 版本 |', '| --- | --- | --- |']
 for e in sorted(entries,key=lambda e:e['name'].casefold()): index.append('| [{}](/mods/entries/{}) | `{}` | {} |'.format(cell(e['name']),e['slug'],cell(e['id']),cell(e['version'])))
 (ROOT/'scripts/inventory-manifest.json').write_text(json.dumps(entries,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

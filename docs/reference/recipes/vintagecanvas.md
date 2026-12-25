@@ -1302,6 +1302,50 @@ _S_
 
 </details>
 
+<details><summary>炭黑色粉 · carbonblack</summary>
+
+| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
+| --- | --- | --- | --- |
+| 投入 C | 木炭粉<br><code>game:powder-charcoal</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 炭黑色粉<br><code>vintagecanvas:pigment-carbonblack</code> | 1 | 未声明附加限制 |
+
+**加工条件：** 网格宽度：1；网格高度：1。
+
+**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
+
+```text
+C
+```
+
+<details><summary>技术说明：完整配方</summary>
+
+
+```json
+[
+  {
+    "ingredientPattern": "C",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:powder-charcoal"
+      }
+    },
+    "name": "Carbon Black",
+    "width": 1,
+    "height": 1,
+    "output": {
+      "type": "item",
+      "code": "vintagecanvas:pigment-carbonblack",
+      "quantity": 1
+    }
+  }
+]
+```
+
+</details>
+
+</details>
+
 <details><summary>变体材料（按代码匹配） · easel</summary>
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
@@ -1437,7 +1481,7 @@ QJS
       "liquidContainerProps": {
         "requiresContent": {
           "type": "item",
-          "code": "paint-chalkwhite*"
+          "code": "vintagecanvas:paint-chalkwhite"
         },
         "requiresLitres": 0.1
       }
@@ -1471,7 +1515,7 @@ QJS
       "liquidContainerProps": {
         "requiresContent": {
           "type": "item",
-          "code": "paint-leadwhite*"
+          "code": "vintagecanvas:paint-leadwhite"
         },
         "requiresLitres": 0.1
       }
@@ -1505,7 +1549,7 @@ QJS
       "liquidContainerProps": {
         "requiresContent": {
           "type": "item",
-          "code": "turpentine*"
+          "code": "vintagecanvas:turpentine"
         },
         "requiresLitres": 0.1
       }

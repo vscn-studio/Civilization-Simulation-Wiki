@@ -2,6 +2,7 @@ import DefaultTheme from 'vitepress/theme'
 import './style.css'
 import FoodCatalogue from './FoodCatalogue.vue'
 import ModCatalogue from './ModCatalogue.vue'
+import PackModOverview from './PackModOverview.vue'
 import PortalCards from './PortalCards.vue'
 import { onMounted, onUnmounted, watch, nextTick } from 'vue'
 import { useRoute } from 'vitepress'
@@ -10,6 +11,7 @@ export default {
   enhanceApp({ app }) {
     app.component('FoodCatalogue', FoodCatalogue)
     app.component('ModCatalogue', ModCatalogue)
+    app.component('PackModOverview', PackModOverview)
     app.component('PortalCards', PortalCards)
   },
   setup() {

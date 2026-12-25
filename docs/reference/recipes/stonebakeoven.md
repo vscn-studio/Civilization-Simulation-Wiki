@@ -60,6 +60,1062 @@
 
 每个折叠项保留完整配方；`ingredients` 是投入，`output` 是产物，`pattern` 是网格或逐层锻造/陶塑图。
 
+<details><summary>特殊配方 · brick</summary>
+
+**方案 1**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 2**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 3**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 4**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 5**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 6**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 7**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 8**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 9**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 10**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 11**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 12**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 13**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+<details><summary>技术说明：完整配方</summary>
+
+
+```json
+[
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/brick.json",
+    "op": "addmerge",
+    "path": "/0/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/brick.json",
+    "op": "addmerge",
+    "path": "/0/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/brick.json",
+    "op": "addmerge",
+    "path": "/1/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/brick.json",
+    "op": "addmerge",
+    "path": "/2/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/brick.json",
+    "op": "addmerge",
+    "path": "/2/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/brick.json",
+    "op": "addmerge",
+    "path": "/3/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/brick.json",
+    "op": "addmerge",
+    "path": "/3/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/brick.json",
+    "op": "addmerge",
+    "path": "/4/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/brick.json",
+    "op": "addmerge",
+    "path": "/4/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/brick.json",
+    "op": "addmerge",
+    "path": "/5/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/brick.json",
+    "op": "addmerge",
+    "path": "/5/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/brick.json",
+    "op": "addmerge",
+    "path": "/6/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/brick.json",
+    "op": "addmerge",
+    "path": "/6/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  }
+]
+```
+
+</details>
+
+</details>
+
+<details><summary>特殊配方 · cobble</summary>
+
+**方案 1**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 2**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 3**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 4**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 5**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 6**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 7**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 8**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 9**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 10**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 11**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 12**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 13**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+<details><summary>技术说明：完整配方</summary>
+
+
+```json
+[
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/cobble.json",
+    "op": "addmerge",
+    "path": "/0/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/cobble.json",
+    "op": "addmerge",
+    "path": "/0/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/cobble.json",
+    "op": "addmerge",
+    "path": "/1/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/cobble.json",
+    "op": "addmerge",
+    "path": "/2/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/cobble.json",
+    "op": "addmerge",
+    "path": "/2/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/cobble.json",
+    "op": "addmerge",
+    "path": "/3/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/cobble.json",
+    "op": "addmerge",
+    "path": "/3/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/cobble.json",
+    "op": "addmerge",
+    "path": "/4/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/cobble.json",
+    "op": "addmerge",
+    "path": "/4/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/cobble.json",
+    "op": "addmerge",
+    "path": "/5/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/cobble.json",
+    "op": "addmerge",
+    "path": "/5/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/cobble.json",
+    "op": "addmerge",
+    "path": "/6/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/cobble.json",
+    "op": "addmerge",
+    "path": "/6/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  }
+]
+```
+
+</details>
+
+</details>
+
+<details><summary>特殊配方 · plain</summary>
+
+**方案 1**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 2**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 3**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 4**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 5**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 6**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 7**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 8**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 9**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 10**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 11**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 12**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+**方案 13**
+
+此配方采用特殊结构，尚未生成材料摘要；请展开原始定义核对，不能把缺失摘要当作无材料配方。
+
+<details><summary>技术说明：完整配方</summary>
+
+
+```json
+[
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/plain.json",
+    "op": "addmerge",
+    "path": "/0/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/plain.json",
+    "op": "addmerge",
+    "path": "/0/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/plain.json",
+    "op": "addmerge",
+    "path": "/1/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/plain.json",
+    "op": "addmerge",
+    "path": "/2/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/plain.json",
+    "op": "addmerge",
+    "path": "/2/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/plain.json",
+    "op": "addmerge",
+    "path": "/3/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/plain.json",
+    "op": "addmerge",
+    "path": "/3/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/plain.json",
+    "op": "addmerge",
+    "path": "/4/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/plain.json",
+    "op": "addmerge",
+    "path": "/4/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/plain.json",
+    "op": "addmerge",
+    "path": "/5/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/plain.json",
+    "op": "addmerge",
+    "path": "/5/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/plain.json",
+    "op": "addmerge",
+    "path": "/6/ingredients/P/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "mngeology"
+      }
+    ],
+    "file": "stonebakeoven:recipes/grid/plain.json",
+    "op": "addmerge",
+    "path": "/6/ingredients/R/allowedVariants",
+    "value": [
+      "monzonite",
+      "arenite",
+      "arkose",
+      "komatiite",
+      "marl",
+      "pyroxenite",
+      "serpentinite",
+      "syenite",
+      "tufa",
+      "wacke"
+    ]
+  }
+]
+```
+
+</details>
+
+</details>
+
 <details><summary>变体材料（按代码匹配） · brick</summary>
 
 **方案 1**

@@ -90,15 +90,19 @@
 
 | 模组 | 可用命令入口 |
 | --- | --- |
+| [Yang 运输系统](/mods/entries/yangtransport#commands) | 未收录独立指令 |
 | [司南与罗盘](/mods/entries/chinesecompass#commands) | 未收录独立指令 |
 | [坐骑离线保护](/mods/entries/mountlogoutguard#commands) | 未收录独立指令 |
 | [实体表面行走](/mods/entries/walkableentities#commands) | <code>.wecollisions</code>、<code>.weholddebug</code> |
+| [扩展运输轨道](/mods/entries/yttextendedrails#commands) | 未收录独立指令 |
 | [旅行与移动](/mods/entries/jaunt#commands) | 未收录独立指令 |
 | [望远镜](/mods/entries/spyglassfork#commands) | 未收录独立指令 |
 | [沉浸地图](/mods/entries/immersivemaps#commands) | 未收录独立指令 |
 | [滑索与绳桥](/mods/entries/ziplines#commands) | 未收录独立指令 |
 | [爬行与潜水](/mods/entries/crawlanddive#commands) | 未收录独立指令 |
+| [玩家搬运](/mods/entries/carried#commands) | 未收录独立指令 |
 | [背负搬运](/mods/entries/carryon#commands) | <code>/carryon-reload</code>、<code>/carryon-recover</code>、<code>.carryon</code>、<code>.packadj</code> |
+| [运输交互兼容](/mods/entries/yttenhancedinteractionfiltering#commands) | 未收录独立指令 |
 | [造船](/mods/entries/shipwright#commands) | <code>/shipwright</code> |
 | [野马](/mods/entries/equusferus#commands) | 未收录独立指令 |
 | [马车与商队](/mods/entries/cartwrightscaravan#commands) | 未收录独立指令 |
@@ -183,12 +187,16 @@
 | 模组 | 可用命令入口 |
 | --- | --- |
 | [串联水轮修复](/mods/entries/tandemwaterwheelfix#commands) | 未收录独立指令 |
+| [交互距离兼容](/mods/entries/evilinteractionrangehack#commands) | 未收录独立指令 |
+| [交互顺序兼容](/mods/entries/yangcoifix#commands) | 未收录独立指令 |
 | [启动器服务器桥接](/mods/entries/serverbridge#commands) | <code>/probe</code>、<code>/lithosprobe</code> |
 | [启动器认证](/mods/entries/launchergoauth#commands) | <code>/register</code>、<code>/login</code>、<code>/serverauth</code> |
 | [图形界面库](/mods/entries/vsimgui#commands) | 未收录独立指令 |
 | [地形采样工具](/mods/entries/algernonsterrainsampler#commands) | <code>/terrainsampler</code> |
+| [多方块碰撞依赖](/mods/entries/collisionflowfields#commands) | 未收录独立指令 |
 | [屠宰与技能兼容](/mods/entries/butcheringseraphlevelingcompatibility#commands) | 未收录独立指令 |
 | [搬运依赖库](/mods/entries/carryonlib#commands) | 未收录独立指令 |
+| [游戏内模组管理](/mods/entries/integratedmodmanager#commands) | 未收录独立指令 |
 | [烟雾兼容补丁](/mods/entries/realsmokeqppatch#commands) | 未收录独立指令 |
 | [资源补丁依赖库](/mods/entries/jsonpatcheslib#commands) | 未收录独立指令 |
 | [遗传系统依赖库](/mods/entries/genelib#commands) | 未收录独立指令 |

@@ -1,7 +1,7 @@
 <!-- generated:start -->
 # 整合包配置字段表
 
-已收录 **117** 份实例文件，共 **5090** 行。按模组查可选文件、世界设置与包内参数，见[配置教程总表](/admin/modconfig-inventory)。
+已收录 **117** 份实例文件，共 **5098** 行。按模组查可选文件、世界设置与包内参数，见[配置教程总表](/admin/modconfig-inventory)。
 
 当前值来自这个整合包实例的 `ModConfig`。点击文件名可查每项设置的作用、类型、实例值及验证步骤。玩家标识、认证信息、设备名称和连接地址已隐藏。当前源码已弃用且不再读取的历史兼容字段不会列出。
 
@@ -21,7 +21,7 @@
 | [ChineseCompass.json](/reference/configs/0fbd4d5e91b8) | [Chinese Compass — Sinan and Mariner's Compass](/mods/entries/chinesecompass) | 服务端 | 1 |
 | [ChineseLineBreak.json](/reference/configs/83c6cff788f1) | [中文换行修复](/mods/entries/chineselinebreak) | 客户端 | 8 |
 | [commercially-core.json](/reference/configs/da72924b9a8b) | [Commercially](/mods/entries/commercially) | 共用 | 1 |
-| [cottageindustry.json](/reference/configs/9b103b93b2d1) | [Cottage Industry](/mods/entries/cottageindustry) | 两端分组 | 100 |
+| [cottageindustry.json](/reference/configs/9b103b93b2d1) | [Cottage Industry](/mods/entries/cottageindustry) | 两端分组 | 108 |
 | [CrawlAndDiveServer.json](/reference/configs/332f7e40e128) | [Crawl&amp;Dive](/mods/entries/crawlanddive) | 服务端 | 8 |
 | [dead.json](/reference/configs/a73888b38ecf) | [Dead](/mods/entries/dead) | 服务端 | 22 |
 | [DesirePaths.json](/reference/configs/f24b9e09e2bc) | [Desire Paths](/mods/entries/desirepaths) | 服务端 | 14 |

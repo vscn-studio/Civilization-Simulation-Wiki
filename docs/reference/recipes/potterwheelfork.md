@@ -8,7 +8,7 @@
 ## 手册 1：陶轮使用指南
 
 
-[handbooksearch://potterswheel] 陶轮
+[handbooksearch://potter] 陶轮
 
 手持黏土，按住 shift 并按rightmouse选择配方。选好后，手持黏土按rightmouse即可塑形。
 

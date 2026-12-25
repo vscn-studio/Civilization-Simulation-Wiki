@@ -19,7 +19,7 @@
     "slug": "vsslssmod",
     "name": "Seraph A Living Survival Simulation",
     "id": "vsslssmod",
-    "version": "1.0.28",
+    "version": "1.0.33",
     "category": "三个核心模组",
     "title": "生存模拟"
   },
@@ -115,7 +115,7 @@
     "slug": "fieldsofsalt",
     "name": "Fields of Salt",
     "id": "fieldsofsalt",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "category": "农业、饮食与卫生",
     "title": "盐田"
   },
@@ -123,7 +123,7 @@
     "slug": "stonebakeoven",
     "name": "Stone Bake Oven",
     "id": "stonebakeoven",
-    "version": "1.4.0",
+    "version": "1.4.1",
     "category": "农业、饮食与卫生",
     "title": "石砌烤炉"
   },
@@ -275,7 +275,7 @@
     "slug": "cottageindustry",
     "name": "Cottage Industry",
     "id": "cottageindustry",
-    "version": "1.4.1",
+    "version": "1.4.3",
     "category": "建筑、工业与工艺",
     "title": "家庭工坊"
   },
@@ -528,6 +528,14 @@
     "title": "雕刻方块墙面安装"
   },
   {
+    "slug": "yangtransport",
+    "name": "Yang's Transport Tycoon",
+    "id": "yangtransport",
+    "version": "1.0.5",
+    "category": "交通、地图与搬运",
+    "title": "Yang 运输系统"
+  },
+  {
     "slug": "chinesecompass",
     "name": "Chinese Compass — Sinan and Mariner's Compass",
     "id": "chinesecompass",
@@ -550,6 +558,14 @@
     "version": "1.0.52",
     "category": "交通、地图与搬运",
     "title": "实体表面行走"
+  },
+  {
+    "slug": "yttextendedrails",
+    "name": "Extended Rail Set : For YTT",
+    "id": "yttextendedrails",
+    "version": "1.2.6",
+    "category": "交通、地图与搬运",
+    "title": "扩展运输轨道"
   },
   {
     "slug": "jaunt",
@@ -579,7 +595,7 @@
     "slug": "ziplines",
     "name": "Ziplines and More",
     "id": "ziplines",
-    "version": "0.9.4",
+    "version": "0.9.6",
     "category": "交通、地图与搬运",
     "title": "滑索与绳桥"
   },
@@ -592,12 +608,28 @@
     "title": "爬行与潜水"
   },
   {
+    "slug": "carried",
+    "name": "Carried",
+    "id": "carried",
+    "version": "2.4.0",
+    "category": "交通、地图与搬运",
+    "title": "玩家搬运"
+  },
+  {
     "slug": "carryon",
     "name": "Carry On",
     "id": "carryon",
-    "version": "2.0.0-rc.1",
+    "version": "2.0.0-rc.2",
     "category": "交通、地图与搬运",
     "title": "背负搬运"
+  },
+  {
+    "slug": "yttenhancedinteractionfiltering",
+    "name": "Enhanced Interaction Filtering For Yangtransport",
+    "id": "yttenhancedinteractionfiltering",
+    "version": "1.1.0",
+    "category": "交通、地图与搬运",
+    "title": "运输交互兼容"
   },
   {
     "slug": "shipwright",
@@ -627,7 +659,7 @@
     "slug": "vssamod",
     "name": "炽天使：成就",
     "id": "vssamod",
-    "version": "26.12.0",
+    "version": "26.12.2",
     "category": "身体、战斗与成长",
     "title": "个人成就"
   },
@@ -667,7 +699,7 @@
     "slug": "dead",
     "name": "Dead",
     "id": "dead",
-    "version": "2.10.0",
+    "version": "2.11.0",
     "category": "身体、战斗与成长",
     "title": "死亡扩展"
   },
@@ -723,7 +755,7 @@
     "slug": "vssttmod",
     "name": "炽天使：科技树",
     "id": "vssttmod",
-    "version": "26.12.0",
+    "version": "26.12.1",
     "category": "身体、战斗与成长",
     "title": "领地科技树"
   },
@@ -867,7 +899,7 @@
     "slug": "envelopes",
     "name": "Envelopes",
     "id": "envelopes",
-    "version": "3.9.2",
+    "version": "3.9.3",
     "category": "交易、社交与创作",
     "title": "信封与邮件"
   },
@@ -915,7 +947,7 @@
     "slug": "vintagecanvas",
     "name": "VintageCanvas",
     "id": "vintagecanvas",
-    "version": "1.4.3",
+    "version": "1.4.5",
     "category": "交易、社交与创作",
     "title": "绘画画布"
   },
@@ -971,7 +1003,7 @@
     "slug": "seraphguidepackage",
     "name": "Seraph Survival Guide Package",
     "id": "seraphguidepackage",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "category": "界面、汉化与客户端工具",
     "title": "实操教学包"
   },
@@ -1003,7 +1035,7 @@
     "slug": "vscnlangpack",
     "name": "中文社区汉化包",
     "id": "vscnlangpack",
-    "version": "26.12.21",
+    "version": "26.12.23",
     "category": "界面、汉化与客户端工具",
     "title": "整合包汉化"
   },
@@ -1011,7 +1043,7 @@
     "slug": "seraphguide",
     "name": "Seraph Survival Guide",
     "id": "seraphguide",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "category": "界面、汉化与客户端工具",
     "title": "新手引导"
   },
@@ -1027,7 +1059,7 @@
     "slug": "vscnlangpackupdater",
     "name": "中文社区汉化包更新器",
     "id": "vscnlangpackupdater",
-    "version": "26.12.21",
+    "version": "26.12.23",
     "category": "界面、汉化与客户端工具",
     "title": "汉化更新"
   },
@@ -1072,6 +1104,22 @@
     "title": "串联水轮修复"
   },
   {
+    "slug": "evilinteractionrangehack",
+    "name": "Yang's Evil-Ass Interaction Range Hack",
+    "id": "evilinteractionrangehack",
+    "version": "6.9.0",
+    "category": "依赖、兼容与管理工具",
+    "title": "交互距离兼容"
+  },
+  {
+    "slug": "yangcoifix",
+    "name": "Clientside Drinkable Interaction Ordering Patch",
+    "id": "yangcoifix",
+    "version": "5.0.0",
+    "category": "依赖、兼容与管理工具",
+    "title": "交互顺序兼容"
+  },
+  {
     "slug": "serverbridge",
     "name": "Server Bridge",
     "id": "serverbridge",
@@ -1104,6 +1152,14 @@
     "title": "地形采样工具"
   },
   {
+    "slug": "collisionflowfields",
+    "name": "Collision Flow Fields",
+    "id": "collisionflowfields",
+    "version": "1.2.1",
+    "category": "依赖、兼容与管理工具",
+    "title": "多方块碰撞依赖"
+  },
+  {
     "slug": "butcheringseraphlevelingcompatibility",
     "name": "Butchering + Seraph Leveling Compatibility",
     "id": "butcheringseraphlevelingcompatibility",
@@ -1115,9 +1171,17 @@
     "slug": "carryonlib",
     "name": "CarryOnLib",
     "id": "carryonlib",
-    "version": "1.0.0-rc.1",
+    "version": "1.0.0-rc.2",
     "category": "依赖、兼容与管理工具",
     "title": "搬运依赖库"
+  },
+  {
+    "slug": "integratedmodmanager",
+    "name": "Integrated Mod Manager",
+    "id": "integratedmodmanager",
+    "version": "1.1.4",
+    "category": "依赖、兼容与管理工具",
+    "title": "游戏内模组管理"
   },
   {
     "slug": "realsmokeqppatch",

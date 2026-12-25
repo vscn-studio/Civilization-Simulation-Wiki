@@ -1,6 +1,6 @@
 # 开发者 API 与兼容接入
 
-适用于生存模拟 **1.0.28**，公开接口版本为 V1。
+适用于生存模拟 **1.0.33**，公开接口版本为 V1。
 
 入口：`api.ModLoader.GetModSystem<Seraph.SeraphModSystem>()`，版本常量 `SeraphModSystem.DeveloperApiVersion == 1`。参数类型主要位于 `Seraph.Api`、`Seraph.Server`、`Seraph.Core.Framework`。在附属模组 `modinfo.json` 中声明对 `vsslssmod` 的依赖；引用主包的 `vsslssmod.dll`、`vsslssmod.Core.dll` 和 `vsslssmod.Application.dll`，不要把这些 DLL 再打进附属包。
 

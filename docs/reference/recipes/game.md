@@ -49,105 +49,63 @@
 
 进阶指南
 
-学习的欲望是人类进步的基础
+求知欲是人类一切进步的根基。
 
 石器时代
 
-通过 [handbook://craftinginfo-knapping] 打制石器获得武器和工具，生火，觅食和建造庇护所。
-
-另请参阅： [handbook://craftinginfo-starterguide] 新手生存指南
+通过 [handbook://craftinginfo-knapping] 打制石器制作石质工具，生火、觅食、搭建庇护所。另请参阅 [handbook://craftinginfo-starterguide] 新手生存指南。
 
 陶器时代
 
-学习并掌握 [handbook://craftinginfo-clayforming] 粘土塑形。寻找并挖掘一些 [handbook://block-rawclay-red-verysparse] 粘土来制作 [handbook://block-storagevessel-blue-raw] 陶罐，用于存储；
+学习并掌握 [handbook://craftinginfo-clayforming] 粘土塑形。找到并挖取 [handbook://block-rawclay-red-verysparse] 粘土，制作储物用的 [handbook://block-storagevessel-blue-raw] 陶罐、烹饪和进食用的 [handbook://block-claypot-blue-raw] 烹饪锅和 [handbook://block-bowl-blue-raw] 碗，再做些 [handbook://block-crucible-blue-raw] 坩埚和 [handbook://block-toolmold-blue-raw-pickaxe] 工具模具，为进入铜器时代做准备。这也是开始 [handbook://gamemechanicinfo-farming] 耕作的好时机。
 
-制作 [handbook://block-claypot-blue-raw] 烹饪锅和 [handbook://block-claypot-blue-raw] 碗，用于烹饪和进食；以及 [handbook://block-crucible-blue-raw] 坩埚和 [handbook://block-toolmold-blue-raw-pickaxe] 工具模具，准备进入
+面对较弱的敌人时，一套木制 [handbook://craftinginfo-armor] 札甲（ [handbook://item-armor-head-lamellar-wood] 头盔、 [handbook://item-armor-body-lamellar-wood] 护胸、 [handbook://item-armor-legs-lamellar-wood] 护腿）能提供一些额外防护。如果亚麻充足， [handbooksearch://gamb] 亚麻衬甲也是很好的选择。
 
-铜器时代。同时也是开始 [handbook://gamemechanicinfo-farming] 耕作的好时机。
+铜器时代早期
 
-准备一套木制 [handbook://craftinginfo-armor] 扎甲（   [handbook://item-armor-head-lamellar-wood] 头盔、 [handbook://item-armor-body-lamellar-wood] 护胸和 [handbook://item-armor-legs-lamellar-wood] 护腿）在面对低威胁敌人时提供了
+该做铜镐和铜锤了！用粘土做出镐模具和锤模具，烧制好备用。收集 40 个 [handbook://item-nugget-nativecopper] 自然铜金属粒。地表 [handbook://block-looseores-nativecopper-granite-free] 散落的自然铜往往意味着地下有铜矿。你也可以从 [handbook://block-lootvessel-ore] 破裂矿物陶罐里找到铜粒，通过 [handbook://gamemechanicinfo-panning] 淘洗沙子和砾石获得，或向商人购买。准备好 [handbook://craftinginfo-charcoalburning] 木炭，在火塘上熔铜，详见 [handbook://craftinginfo-smelting] 熔炼指南。将铜液浇入镐模具和锤模具。有了崭新的铜镐，你就能开采铜矿石，再用锤子将矿石敲碎。
 
-一些额外防护。或者如果你有很多亚麻，可制作效果不错的 [handbooksearch://软甲] 布甲。
+铜器时代晚期
 
-前铜器时代
+开采足够的铜矿，制作 [handbook://block-toolmold-blue-fired-anvil] 砧模具。铸出砧后，就能制作更精细的工具，比如可以把原木锯成木板的 [handbook://item-saw-copper] 锯子。
 
-是时候制作铜镐和锤子了！用粘土制作镐头和锤头模具并烧制。寻找
-
-到40个 [handbook://item-nugget-nativecopper] 铜金属粒。你可以在地面上发现 [handbook://block-looseores-nativecopper-granite-free] 散落的矿物石子(这也表明地下
-
-有矿脉！)，你还可以打破 [handbook://block-lootvessel-ore] 破裂的矿物陶罐时掉落，也可以 [handbook://gamemechanicinfo-panning] 淘洗沙子
-
-和沙砾获得，或者从商人处购买。获取 [handbook://craftinginfo-charcoalburning] 木炭并在篝火上熔炼铜矿粒。
-
-另请参阅： [handbook://craftinginfo-smelting] 冶炼指南。将熔化的铜倒入镐头和锤头的模具中。锤子可以
-
-让你粉碎铜矿石，你可以使用崭新的铜镐采集铜矿石。
-
-后铜器时代
-
-开采足够多的铜矿并铸造一个 [handbook://block-toolmold-blue-fired-anvil] 砧模具。铸造出砧后，你将能够制作出
-
-更好的工具，例如 [handbook://item-saw-copper] 锯子，可以让你制作木板。
-
-你可以使用木板来制作
-
-[handbooksearch://盾] 盾牌和木桶，可储存蔬菜并生产制作 [handbook://craftinginfo-armor] 盔甲的 [handbook://item-leather-normal-plain] 皮革。
+木板可以用来制作 [handbooksearch://shield] 盾牌和木桶等物品。用木桶可以腌制蔬菜，还能鞣制 [handbook://item-leather-normal-plain] 皮革来制作皮制 [handbook://craftinginfo-armor] 护甲。
 
 青铜时代
 
-获得青三类青铜的其中之一：
+制得以下三种青铜中的任意一种：
 
--  [handbook://item-ingot-tinbronze] 锡铜：找到锡矿石，将它们与铜按比例混合熔融
+-  [handbook://item-ingot-tinbronze] 锡铜：找到锡矿石，与铜合炼。
 
--  [handbook://item-ingot-bismuthbronze] 铋铜：找到锌和铋矿石，将它们与铜按比例混合熔融
+-  [handbook://item-ingot-bismuthbronze] 铋铜：找到锌矿石和铋矿石，与铜合炼。
 
--  [handbook://item-ingot-blackbronze] 黑铜：找到金和银矿石，将它们与铜按比例混合熔融
+-  [handbook://item-ingot-blackbronze] 黑铜：找到金矿石和银矿石，与铜合炼。
 
-找到这些矿石的方法：
+这些矿石可以从以下途径获得：
 
-- 锡：地下矿脉；稀有生成在地表；商人交易；破裂的矿石陶罐
+- 锡：多见于地下，地表极为罕见。也可向商人购买，偶尔能从破裂矿物陶罐中找到，或用 [handbook://block-pan-wooden] 淘盘淘洗获得。
 
-少量掉落或通过 [handbook://block-pan-wooden] 淘沙获取。
+- 锌和铋：在地下开采或向商人购买，偶尔能从破裂矿物陶罐中找到。
 
-- 锌和铋：地下矿脉；破裂的矿石陶罐少量掉落或商人交易获得。
+- 金和银：伴生于石英矿脉中，需用炸弹炸开或用青铜镐开采，偶尔也能从破裂矿物陶罐中找到。
 
-- 金和银：伴生在石英矿脉中，但需要炸弹炸开或青铜镐才能开采；
-
-破裂的矿石陶罐少量掉落。
-
-在寻找地下矿脉时，请使用 [handbook://gamemechanicinfo-prospecting] 探矿镐来帮助缩小范围。
+寻找地下矿脉时，可以用 [handbook://gamemechanicinfo-prospecting] 探矿镐缩小搜索范围。
 
 铁器时代
 
-寻找铁矿，开采含铁矿石并使用烧制好的 [handbook://item-burnedbrick-fire] 耐火粘土砖建造 [handbook://block-bloomerybase-north] 锻铁炉基座
+找到并开采含铁矿石。建造 [handbook://block-bloomerybase-north] 锻铁炉基座和 [handbook://block-bloomerychimney] 烟囱需要用到 [handbook://item-burnedbrick-fire] 耐火砖。备足煤或木炭，将铁矿粒和燃料装进锻铁炉后点燃。大约过一个游戏日，锻铁炉就会熄火，拆掉炉子即可取出 [handbook://item-ironbloom] 铁坯。将铁坯放在青铜级或更高级的砧上锻打成铁锭，再用铁锭锻造工具。铁类金属需要更高的温度才能锻打，最好准备一个 [handbooksearch://small bellows] 小型风箱来升温。
 
-和 [handbook://block-bloomerychimney] 锻铁炉烟囱。确保你有足够的煤炭或木炭。将铁矿金属块和煤放入
+精炼铁坯的工序可以 [handbook://gamemechanicinfo-mechanicalpower] 用柄锤实现自动化。
 
-锻铁炉里并点燃。大约一天后锻铁炉停止燃烧，打破它来获得 [handbook://item-ironbloom] 铁坯。
+锻铁炉还可以将石英熔炼成玻璃。 [handbook://block-glass-plain] 玻璃既能用作装饰，也能用来制作提灯、建造温室，让你能种植更多种类的作物。
 
-必须在砧上锻打铁坯得到铁锭，而锻打铁锭又可以加工成铁制工具。
+铁器时代晚期
 
-砧必须是青铜级或更高。
-
-锻打铁坯可以用 [handbook://gamemechanicinfo-mechanicalpower] 机械柄锤来自动化。
-
-锻铁炉也可以将石英熔炼成玻璃。  [handbook://block-glass-plain] 玻璃用于装饰，也可用于制作提灯，
-
-你还可以建造温室来扩大你可以种植的作物种类。
-
-后铁器时代
-
-如果你在旅途中遇到陨铁，并且对铁器加工有一定的把握，那么锻造
-
-一个铁砧可能是明智之举，它能让你锻打陨铁工具，耐久度比铁工具
-
-提高大约20%。
+如果你在旅途中发现了陨铁，又已熟悉铁器加工，不妨锻造一座铁砧。有了铁砧就能锻造陨铁工具，其耐久度比铁制工具高约 20%。
 
 钢铁时代
 
-与铁相比，钢工具的耐久度提高了2.5倍，但制造钢铁是一个复杂且
-
-耗时的过程。一旦你准备好实现这一壮举，请前往 [handbook://gamemechanicinfo-steelmaking] 炼钢指南。
+钢制工具的耐久度是铁制工具的 2.5 倍，但炼钢工序复杂，耗时也长。等你准备好挑战这门手艺时，请参阅 [handbook://gamemechanicinfo-steelmaking] 炼钢指南。
 
 ## 手册 3：制作机制：打制石器
 
@@ -567,27 +525,43 @@ rightmouse即可将熔融金属浇铸到模具中。大部分模具只需倒入1
 
 机械动力
 
-机械动力是通往繁荣之路。
+善用机械，便能走上富足之路。
 
-机械动力能带动石磨研磨谷物，驱动柄锤加工 [handbook://item-ironbloom] 铁坯、锻造各种金属板，还能驱动 [handbook://block-archimedesscrew-straight] 阿基米德螺旋泵运送物品。先做一个 [handbook://block-windmillrotor-wood-north] 木制风车轴、至少四块 [handbook://item-sail] 翼板，以及一些 [handbook://block-woodenaxle-ud] 木制传动轴和 [handbook://block-angledgears-s] 正角齿轮。风车需要至少五格高的空间，而且通常装得越高，风力越强。将风车轴装在塔楼或高层建筑的侧面，从背面接上传动轴和齿轮，将动力引向机器。
+机械动力能带动石磨研磨谷物，驱动柄锤加工 [handbook://item-ironbloom] 铁坯、锻造各种金属板，还能驱动 [handbook://block-archimedesscrew-straight] 阿基米德螺旋泵运送物品。先做一个 [handbooksearch://wooden windmill rotor] 木制风车轴、至少四块 [handbook://item-sail] 翼板，以及一些 [handbooksearch://axle] 传动轴和齿轮，如 [handbooksearch://angled gear] 正角齿轮和 [handbooksearch://spur gear] 直齿轮。风车需要至少五格高的空间，而且通常装得越高，风力越强。将风车轴装在塔楼或高层建筑的侧面，从背面接上传动轴和齿轮，将动力引向机器。
 
-其他动力来源：在湍急的溪流上可以建造 [handbook://block-waterwheel-3m-north] 水车，这种溪流多见于丘陵和山区。进入铁器时代后，还能制作 [handbook://block-windmillrotor-metal-north] 金属风车轴，风轮直径最大可达普通风车的两倍。无论风车大小，与其他风车的距离都要至少达到自身直径的一倍半，以免乱流降低输出功率。
+其他动力来源：在湍急的溪流上可以建造 [handbook://craftinginfo-waterwheel] 水车，这种溪流多见于丘陵和山区。进入铁器时代后，还能制作 [handbookfilter://^block-windmillrotor-metal-north-.*$] 金属风车轴，风轮直径最大可达普通风车的两倍。无论风车大小，与其他风车的距离都要至少达到自身直径的一倍半，以免乱流降低输出功率。
 
 自动化研磨　用任一种火成岩制作 [handbooksearch://quern] 石磨，再用传动轴和齿轮把风车轴接到石磨的顶部或底部。石磨出料槽已满或被占用时，产物会从四周掉出。在某一侧放置方块可以挡住那一侧的出料，但会降低研磨效率。你可以利用这一点，在出料侧的下方放置漏斗和箱子收集产物。在石磨上方放一个漏斗，就能连续研磨多组原料。
 
-自动化锻造　锻造或铸造 [handbook://block-toolmold-blue-fired-helvehammer] 柄锤头，再做出 [handbooksearch://helve hammer] 柄锤、 [handbooksearch://helve hammer base] 柄锤座和 [handbook://block-woodentoggle-ns] 木制栓扣。用齿轮和传动轴把动力引到栓扣的左侧或右侧，将柄锤座紧挨着栓扣放置。把青铜级或更高等级的砧放在离柄锤座三格远的位置，再把柄锤装到座上。若要加装 [handbook://block-brakeframe-north] 制动器，需将它装在柄锤座空闲的一侧，正对着输入动力的传动轴。柄锤只能锻造金属板、精炼铁坯，或将渗碳钢锻成钢锭，无法锻造工具和武器。
+自动化锻造　锻造或铸造一个 [handbooksearch://helve hammer head] 柄锤头，再制作 [handbooksearch://helve hammer arm] 柄锤臂、 [handbooksearch://helve hammer base] 柄锤座、 [handbooksearch://helve hammer toggle stand] 木制柄锤摆杆支架和 [handbooksearch://wooden toggle] 木制摆杆。先放好支架，装入摆杆，再用齿轮和传动轴把风车轴的动力引到摆杆的左侧或右侧。紧挨着摆杆放置柄锤座，在离柄锤座三格远的位置放一块青铜级或更高等级的砧，再把柄锤臂装到座上。若要加装 [handbooksearch://wooden brake] 木质制动器，须装在柄锤座空着的那一侧，与动力输入轴相对。注意！柄锤只能锻造金属板、精炼铁坯，或将渗碳钢锻成钢锭，无法锻造工具和武器。
 
-磨利武器　制作 [handbook://block-grindingwheel-wood-north] 砂轮架，装入木制传动轴和磨石，再接入动力。动力可以穿过砂轮继续传输，因此砂轮也能装在传动轴中段。
+磨利武器　制作 [handbooksearch://grinding wheel frame] 砂轮架，装入木制或金属传动轴，再装上 [handbooksearch://grindstone] 磨石。将传动轴接到有动力的轴上。动力可以穿过砂轮继续传输，因此也可以把砂轮装在通往其他机器的传动轴中段。
 
 启动机器　手持翼板，对着风车轴按 rightmouse 安装。每组四块翼板可增加 20% 的输出功率。风力足够时，风车便会转动并带动机器。石磨和柄锤都需要一定的功率才能运转，因此翼板越多，能带动机器的最低风速就越低。
 
-大型传动系统　将 [handbook://block-largegear3-u] 大型木齿轮与 [handbook://block-angledgears-s] 正角齿轮配合，可以提高转速、减小扭矩，也可以降低转速、增大扭矩。大型齿轮还可以汇集多个风车或其他动力源的扭矩。在同一格内水平相向安装两个正角齿轮，再在旁边放置 [handbook://block-clutch-north] 离合器，就可以暂时断开传动。 [handbook://block-brakeframe-north] 制动器可以让整条传动线停转。也可用 [handbook://block-spurgear-s] 直齿轮传递和分配动力。
+大型传动系统　将 [handbooksearch://large wooden crown gear] 大型木制冠齿轮与 [handbooksearch://angled gear] 正角齿轮配合，可以提高转速、减小扭矩，也可以降低转速、增大扭矩。大型冠齿轮还可以汇集多个风车或其他动力源的扭矩。在同一格内安装两个朝向相反的正角齿轮，再在旁边放置 [handbooksearch://clutch] 离合器，就可以暂时断开传动。 [handbooksearch://brake frame] 制动器可以让整条传动线停转。也可用 [handbooksearch://spur gear] 直齿轮传递和分配动力。
 
 齿轮与传动轴的安装
 
-[handbook://block-angledgears-s] 正角齿轮可以改变传动方向，也能与 [handbook://block-largegear3-u] 大型木齿轮的轮缘啮合。在同一根水平直轴的两端相向安装正角齿轮后，可以用 [handbook://block-clutch-north] 离合器控制它们接合或分离。
+[handbooksearch://angled gear] 正角齿轮可以改变传动方向，也能与 [handbooksearch://large wooden crown gear] 大型木制冠齿轮的轮缘啮合。在同一根直轴的两端安装正角齿轮后，可以用 [handbooksearch://clutch] 离合器控制它们接合或分离。
 
-[handbook://block-spurgear-s] 直齿轮用于在相邻的平行传动轴之间传递动力。两个 16 齿齿轮的传动比是 1:1， [handbook://block-spurgear12-s] 12 齿齿轮与 [handbook://block-spurgear24-s] 24 齿齿轮啮合时为 2:1。手持直齿轮，对准轴端按 rightmouse 可将它装在轴端，按 ctrl + rightmouse 则可将它直接套在轴上。也可以先放置直齿轮，再插入木制传动轴。要取下套在轴上的直齿轮，需要拆掉传动轴。
+[handbooksearch://spur gear] 直齿轮用于在相邻的平行传动轴之间传递动力。两个 16 齿齿轮的传动比是 1:1， [handbooksearch://small wooden spur gear] 12 齿齿轮与 [handbooksearch://large wooden spur gear] 24 齿齿轮啮合时为 2:1。手持直齿轮，对准轴端按 rightmouse 可将它装在轴端，按 ctrl + rightmouse 则可将它直接套在轴上。也可以先放置直齿轮，再插入木制传动轴。要取下套在轴上的直齿轮，需要拆掉传动轴。
+
+当心危险！
+
+利用齿轮传动比给木制机械提速时，务必留意负载和转速。
+
+负载过大可能损坏部件！这时系统中最薄弱的部件会先松脱弹出。
+
+转速过高则会使部件开始冒烟，最终起火。
+
+加固部件比纯木制部件更坚固，全金属部件的强度还要更高。加固部件和金属部件都不会起火。
+
+连杆
+
+连杆也是传动的好帮手。按规格分为 [handbooksearch://wooden linkage] 普通和 [handbooksearch://heavy wooden linkage] 重型两种，材质有木材和 [handbooksearch://metal linkage] 金属可选。用连杆连接两根平行的传动轴，可以让它们同向旋转。若用直齿轮连接，两根轴的转向则相反。连杆的连接距离只有几格，至少有一端必须接在 [handbooksearch://linkage arm] 连杆臂上。另一端可以接到另一个连杆臂上，带动平行的传动轴，也可以接到 [handbooksearch://large bellows] 大型风箱之类的机器上。
+
+驱动大型风箱时，连杆可以接到风箱底部或背面的小金属环上。连杆臂必须装在风箱上方或下方。如果连杆臂向后偏得太远，以至于水平偏移超过了上下的高度差，就无法带动风箱，因为风箱的扇板只能上下开合，不能左右摆动。
 
 ## 手册 17：游戏机制：炼钢
 
@@ -46613,7 +46587,7 @@ _L_
 
 </details>
 
-<details><summary>名称未汉化（见物品代码）、翼板、大型风车翼板、制动器、柄锤座、木制摆杆支架、大型木齿轮、大型齿轮节、离合器、传动器、阿基米德螺旋泵 · mechpowerblocks</summary>
+<details><summary>名称未汉化（见物品代码）、翼板、大型风车翼板、木质制动器、柄锤座、木制柄锤摆杆支架、大型木制冠齿轮、大型齿轮节、离合器、传动器、阿基米德螺旋泵 · mechpowerblocks</summary>
 
 **方案 1**
 
@@ -46813,7 +46787,7 @@ SL_
 | 投入 S | 变体材料（按代码匹配）<br><code>log-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 名称未汉化（见物品代码）<br><code>woodenaxle-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 R | 树脂<br><code>resin</code> | 2 | 未声明附加限制 |
-| 产物 | 制动器<br><code>brake-north</code> | 1 | 未声明附加限制 |
+| 产物 | 木质制动器<br><code>brake-north</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -46832,7 +46806,7 @@ SFR
 | 投入 S | 变体材料（按代码匹配）<br><code>logsection-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 名称未汉化（见物品代码）<br><code>woodenaxle-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 R | 树脂<br><code>resin</code> | 2 | 未声明附加限制 |
-| 产物 | 制动器<br><code>brake-north</code> | 1 | 未声明附加限制 |
+| 产物 | 木质制动器<br><code>brake-north</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -46870,7 +46844,7 @@ PR_
 | 投入 P | 变体材料（按代码匹配）<br><code>plank-*</code> | 4 | 未声明附加限制 |
 | 投入 F | 炼制脂肪块<br><code>fat-rendered</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 A | 名称未汉化（见物品代码）<br><code>woodenaxle-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 木制摆杆支架<br><code>woodentoggle-ns</code> | 1 | 未声明附加限制 |
+| 产物 | 木制柄锤摆杆支架<br><code>woodentoggle-ns</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 
@@ -46889,7 +46863,7 @@ _F_
 | 投入 P | 变体材料（按代码匹配）<br><code>plank-*</code> | 6 | 未声明附加限制 |
 | 投入 S | 大型齿轮节<br><code>largegearsection-wood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 A | 名称未汉化（见物品代码）<br><code>woodenaxle-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 大型木齿轮<br><code>largegear3</code> | 1 | 未声明附加限制 |
+| 产物 | 大型木制冠齿轮<br><code>largegear3</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
 

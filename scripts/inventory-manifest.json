@@ -165,23 +165,34 @@
     }
   },
   {
+    "slug": "carried",
+    "name": "Carried",
+    "id": "carried",
+    "version": "2.4.0",
+    "file": "carried_2.4.0.zip",
+    "side": "未单独声明",
+    "dependencies": {
+      "game": "*"
+    }
+  },
+  {
     "slug": "carryon",
     "name": "Carry On",
     "id": "carryon",
-    "version": "2.0.0-rc.1",
-    "file": "Carry On-2.0.0-rc.1.zip",
+    "version": "2.0.0-rc.2",
+    "file": "CarryOn-1.22.0_v2.0.0-rc.2.zip",
     "side": "未单独声明",
     "dependencies": {
       "game": "1.22.0",
-      "carryonlib": "1.0.0-rc.1"
+      "carryonlib": "1.0.0-rc.2"
     }
   },
   {
     "slug": "carryonlib",
     "name": "CarryOnLib",
     "id": "carryonlib",
-    "version": "1.0.0-rc.1",
-    "file": "CarryOnLib-1.0.0-rc.1.zip",
+    "version": "1.0.0-rc.2",
+    "file": "CarryOnLib-1.22.0_v1.0.0-rc.2.zip",
     "side": "未单独声明",
     "dependencies": {
       "game": "1.22.0"
@@ -292,6 +303,15 @@
     "dependencies": {}
   },
   {
+    "slug": "collisionflowfields",
+    "name": "Collision Flow Fields",
+    "id": "collisionflowfields",
+    "version": "1.2.1",
+    "file": "collisionflowfields.zip",
+    "side": "通用",
+    "dependencies": {}
+  },
+  {
     "slug": "comfybeds",
     "name": "Comfy Beds",
     "id": "comfybeds",
@@ -318,8 +338,8 @@
     "slug": "cottageindustry",
     "name": "Cottage Industry",
     "id": "cottageindustry",
-    "version": "1.4.1",
-    "file": "Cottage Industry-1.3.0.zip",
+    "version": "1.4.3",
+    "file": "cottageindustry_1.4.3.zip",
     "side": "通用",
     "dependencies": {}
   },
@@ -345,8 +365,8 @@
     "slug": "dead",
     "name": "Dead",
     "id": "dead",
-    "version": "2.10.0",
-    "file": "Dead-2.9.8.zip",
+    "version": "2.11.0",
+    "file": "dead_2.11.0.zip",
     "side": "未单独声明",
     "dependencies": {
       "game": "*"
@@ -409,8 +429,8 @@
     "slug": "envelopes",
     "name": "Envelopes",
     "id": "envelopes",
-    "version": "3.9.2",
-    "file": "Envelopes-3.9.2.zip",
+    "version": "3.9.3",
+    "file": "envelopes_3.9.3.zip",
     "side": "未单独声明",
     "dependencies": {
       "game": ""
@@ -428,6 +448,15 @@
       "genelib": "3.1.2",
       "jaunt": "3.1.0"
     }
+  },
+  {
+    "slug": "evilinteractionrangehack",
+    "name": "Yang's Evil-Ass Interaction Range Hack",
+    "id": "evilinteractionrangehack",
+    "version": "6.9.0",
+    "file": "evilinteractionrangehack.zip",
+    "side": "通用",
+    "dependencies": {}
   },
   {
     "slug": "em",
@@ -474,8 +503,8 @@
     "slug": "fieldsofsalt",
     "name": "Fields of Salt",
     "id": "fieldsofsalt",
-    "version": "1.3.0",
-    "file": "Fields of Salt-1.2.5.zip",
+    "version": "1.3.1",
+    "file": "fieldsofsalt_v1.3.1.zip",
     "side": "未单独声明",
     "dependencies": {
       "game": "1.22.0"
@@ -699,6 +728,15 @@
     "dependencies": {
       "game": "1.22.2"
     }
+  },
+  {
+    "slug": "integratedmodmanager",
+    "name": "Integrated Mod Manager",
+    "id": "integratedmodmanager",
+    "version": "1.1.4",
+    "file": "integratedmodmanager.zip",
+    "side": "通用",
+    "dependencies": {}
   },
   {
     "slug": "invfarming",
@@ -1023,8 +1061,8 @@
     "slug": "seraphguide",
     "name": "Seraph Survival Guide",
     "id": "seraphguide",
-    "version": "1.0.5",
-    "file": "seraphguide-1.0.5.zip",
+    "version": "1.0.6",
+    "file": "seraphguide-1.0.6.zip",
     "side": "通用",
     "dependencies": {
       "game": "1.22.7",
@@ -1035,11 +1073,11 @@
     "slug": "seraphguidepackage",
     "name": "Seraph Survival Guide Package",
     "id": "seraphguidepackage",
-    "version": "1.0.5",
-    "file": "seraphguidepackage-1.0.5.zip",
+    "version": "1.0.6",
+    "file": "seraphguidepackage-1.0.6.zip",
     "side": "通用",
     "dependencies": {
-      "seraphguide": "1.0.5"
+      "seraphguide": "1.0.6"
     }
   },
   {
@@ -1149,17 +1187,6 @@
     "dependencies": {}
   },
   {
-    "slug": "stonebakeoven",
-    "name": "Stone Bake Oven",
-    "id": "stonebakeoven",
-    "version": "1.4.0",
-    "file": "Stone Bake Oven-1.4.0.zip",
-    "side": "通用",
-    "dependencies": {
-      "game": ""
-    }
-  },
-  {
     "slug": "stonequarryrepckfipil",
     "name": "Stone Quarry",
     "id": "stonequarryrepckfipil",
@@ -1167,6 +1194,17 @@
     "file": "Stone Quarry-3.6.3.zip",
     "side": "通用",
     "dependencies": {}
+  },
+  {
+    "slug": "stonebakeoven",
+    "name": "Stone Bake Oven",
+    "id": "stonebakeoven",
+    "version": "1.4.1",
+    "file": "stonebakeoven_1.4.1.zip",
+    "side": "通用",
+    "dependencies": {
+      "game": ""
+    }
   },
   {
     "slug": "stonepickaxe",
@@ -1308,8 +1346,8 @@
     "slug": "vintagecanvas",
     "name": "VintageCanvas",
     "id": "vintagecanvas",
-    "version": "1.4.3",
-    "file": "VintageCanvas-1.4.2.zip",
+    "version": "1.4.5",
+    "file": "vintagecanvas_1.4.5.zip",
     "side": "未单独声明",
     "dependencies": {
       "game": "1.22.0"
@@ -1361,26 +1399,6 @@
     }
   },
   {
-    "slug": "vscnlangpack",
-    "name": "中文社区汉化包",
-    "id": "vscnlangpack",
-    "version": "26.12.21",
-    "file": "vscnlangpack-26.12.21.zip",
-    "side": "客户端",
-    "dependencies": {}
-  },
-  {
-    "slug": "vscnlangpackupdater",
-    "name": "中文社区汉化包更新器",
-    "id": "vscnlangpackupdater",
-    "version": "26.12.21",
-    "file": "vscnlangpackupdater-26.12.21.zip",
-    "side": "客户端",
-    "dependencies": {
-      "game": "1.22.0"
-    }
-  },
-  {
     "slug": "vsdirector",
     "name": "VS Director",
     "id": "vsdirector",
@@ -1416,8 +1434,8 @@
     "slug": "vssamod",
     "name": "炽天使：成就",
     "id": "vssamod",
-    "version": "26.12.0",
-    "file": "vssamod-26.12.0.zip",
+    "version": "26.12.2",
+    "file": "vssamod-26.12.2.zip",
     "side": "通用",
     "dependencies": {
       "game": "1.22.7"
@@ -1449,8 +1467,8 @@
     "slug": "vsslssmod",
     "name": "Seraph A Living Survival Simulation",
     "id": "vsslssmod",
-    "version": "1.0.28",
-    "file": "vsslssmod-1.0.28.zip",
+    "version": "1.0.33",
+    "file": "vsslssmod-1.0.33.zip",
     "side": "通用",
     "dependencies": {
       "game": "1.22.0"
@@ -1460,8 +1478,8 @@
     "slug": "vssttmod",
     "name": "炽天使：科技树",
     "id": "vssttmod",
-    "version": "26.12.0",
-    "file": "vssttmod-26.12.0.zip",
+    "version": "26.12.1",
+    "file": "vssttmod-26.12.1.zip",
     "side": "通用",
     "dependencies": {
       "game": "1.22.0"
@@ -1500,11 +1518,54 @@
     }
   },
   {
+    "slug": "yangcoifix",
+    "name": "Clientside Drinkable Interaction Ordering Patch",
+    "id": "yangcoifix",
+    "version": "5.0.0",
+    "file": "yangcoifix.zip",
+    "side": "通用",
+    "dependencies": {}
+  },
+  {
+    "slug": "yangtransport",
+    "name": "Yang's Transport Tycoon",
+    "id": "yangtransport",
+    "version": "1.0.5",
+    "file": "yangtransport.zip",
+    "side": "通用",
+    "dependencies": {
+      "collisionflowfields": "1.2.1",
+      "evilinteractionrangehack": "6.9.0",
+      "integratedmodmanager": "1.1.4"
+    }
+  },
+  {
+    "slug": "yttenhancedinteractionfiltering",
+    "name": "Enhanced Interaction Filtering For Yangtransport",
+    "id": "yttenhancedinteractionfiltering",
+    "version": "1.1.0",
+    "file": "yttenhancedinteractionfiltering.zip",
+    "side": "通用",
+    "dependencies": {}
+  },
+  {
+    "slug": "yttextendedrails",
+    "name": "Extended Rail Set : For YTT",
+    "id": "yttextendedrails",
+    "version": "1.2.6",
+    "file": "yttextendedrails.zip",
+    "side": "通用",
+    "dependencies": {
+      "yangtransport": "0.7.5",
+      "collisionflowfields": "1.2.0"
+    }
+  },
+  {
     "slug": "ziplines",
     "name": "Ziplines and More",
     "id": "ziplines",
-    "version": "0.9.4",
-    "file": "ziplinesandmore_0.9.0.zip",
+    "version": "0.9.6",
+    "file": "ziplinesandmore_0.9.6.zip",
     "side": "通用",
     "dependencies": {
       "game": "1.22.0"
@@ -1519,6 +1580,26 @@
     "side": "客户端",
     "dependencies": {
       "game": "1.21.1"
+    }
+  },
+  {
+    "slug": "vscnlangpack",
+    "name": "中文社区汉化包",
+    "id": "vscnlangpack",
+    "version": "26.12.23",
+    "file": "中文社区汉化包-26.12.23.zip",
+    "side": "客户端",
+    "dependencies": {}
+  },
+  {
+    "slug": "vscnlangpackupdater",
+    "name": "中文社区汉化包更新器",
+    "id": "vscnlangpackupdater",
+    "version": "26.12.23",
+    "file": "中文社区汉化包更新器-26.12.23.zip",
+    "side": "客户端",
+    "dependencies": {
+      "game": "1.22.0"
     }
   },
   {

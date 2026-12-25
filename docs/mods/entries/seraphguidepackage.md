@@ -5,9 +5,9 @@
 | --- | --- |
 | 模组名称 | Seraph Survival Guide Package |
 | 模组 ID | <code>seraphguidepackage</code> |
-| 模组版本 | 1.0.5 |
+| 模组版本 | 1.0.6 |
 | 声明运行端 | 通用 |
-| 声明依赖 | [新手引导](/mods/entries/seraphguide) 1.0.5 |
+| 声明依赖 | [新手引导](/mods/entries/seraphguide) 1.0.6 |
 | 玩法分类 | 界面、汉化与客户端工具 |
 
 ## 使用教程 {#guide}

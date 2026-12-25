@@ -64,7 +64,7 @@
 | 属性 | 单位 | 含义与读法 | 技术说明 |
 | --- | --- | --- | --- |
 | 意识 | % | 相对意识能力，低值会限制动作与闪避。头伤、循环不足、缺氧、气体、酒精、镇静和血液废物等会降低；肾上腺素可短时提高。按悬浮原因处理，优先脱离危险、止血和恢复呼吸，不能靠冲刺提神替代治疗。 | <details><summary>标识与计算</summary>标识：<code>consciousness</code><br><code>(f.Consciousness) * 100</code></details> |
-| 移动 | % | 显示合并后的移动倍率，悬浮区分身体和其他模组来源。腿伤、疲劳、缺水、体温异常、糖原耗尽、肠过满和过多脂肪等可降低，肾上腺素暂时提高。按实际来源处理：休息、补给、排便、调温或伤口恢复。 | <details><summary>标识与计算</summary>标识：<code>mobility</code><br><code>combined * 100</code></details> |
+| 移动 | % | 悬停查看生理能力和其他模组的加成。腿伤、疲劳、缺水、异常体温、肠道过满和脂肪过多等限制中，只有最强的一项决定移动上限。脂肪超过 30 kg 后，每多 1 kg，上限降低 5 个百分点，最低为 25%。糖原耗尽时再乘以 0.85，吃富含碳水的食物可补充糖原。肌肉量过低、B 族维生素缺乏会进一步减速，肾上腺素可短时提速。 | <details><summary>标识与计算</summary>标识：<code>mobility</code><br><code>combined * 100</code></details> |
 | 呼吸 | % | 相对呼吸能力，低值影响耐受与氧气恢复。胸部损伤、呼吸道疾病、烟雾及气体负荷会降低。离开烟雾、恢复可呼吸空气并休息，伤病需要时间恢复；空气污染降到零不代表体内剂量已消失。 | <details><summary>标识与计算</summary>标识：<code>respiratory</code><br><code>(f.RespiratoryCapacity) * 100</code></details> |
 | 泵血 | % | 相对循环能力，支撑行动耐受、造血、过滤及乳酸清除。低血量、脱水和躯干损伤使其降低。先止血，再补水与恢复伤势；心率高不代表循环能力高。 | <details><summary>标识与计算</summary>标识：<code>circulation</code><br><code>(f.Circulation) * 100</code></details> |
 | 食物消化 | % | 食物消化倍率；缺水、腹部损伤、肠病、胃部温度损伤、危险体温和能量不足可降低。补水、调温并处理病因有助恢复。吸水有独立路径，不随严重脱水造成的食物消化降至 15%，睡眠也不把吸水降至 35%；腹伤和肠病仍可减慢吸水。 | <details><summary>标识与计算</summary>标识：<code>digestion</code><br><code>(f.Digestion) * 100</code></details> |
