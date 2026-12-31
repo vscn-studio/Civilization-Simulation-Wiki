@@ -21,6 +21,9 @@
 | --- | --- | --- |
 | 允许单人创建部落 | `SeraphCivilizationSimulation.json` 中将 `Tribes.AllowSoloCreation` 设为 `true` | 管理员执行 `/vsscsmod reload config`，再用 `/vsscsmod tribe solo status` 查询。 |
 | 调整附近科技补记 | `vssttmod.json` 的 `BlocksPerPlayerPerTick`，范围 0～512 | 重启后走近领地内已有设施，按 N 查看记录。设为 0 只停用走近补记。 |
+| 修改领地任务 | 有 `controlserver` 权限的管理员按 N 进入[任务书编辑器](/guide/technology#编辑与发布)，编辑 `vssttmod/questbook.json` 对应的任务 | 点「保存并发布」，让在线成员查看更新后的章节。手动替换文件后需重启。 |
+| 设置纸图导航 | 本机输入 `.imma` 开启导航。服务端在 [immersivemapsapi-server.json](/reference/configs/2f72e7544f85) 中用 `AllowNavigation` 和 `NavigationRange` 控制开关和范围 | 服务端修改后重启。手持已绘制的地图，靠近固定航点，查看屏幕顶部的导航条。当前范围为 200 格。 |
+| 关闭烤炉旁的配方提示 | 在本机 [cookui.json](/reference/configs/ca2e103c06b6) 中将 `ShowOvenPanel` 设为 `false`，保留 `AutoOpen` 为 `true` | 重启客户端，分别打开烤炉和有锅的火塘，确认烹饪助手仍会在锅旁展开。 |
 | 改变游戏时间的可见性 | `vsscpmod-privacy.json` 的 `HideTime` 控制时间显示 | 管理员在游戏内执行 `/vsscpmod info reload`，用普通玩家窗口检查。 |
 | 允许背箱 | `CarryOnConfig.json` 的 `CarryablesOnBack.Chest` 控制箱子可否背负 | 执行 `/carryon-reload`，用空箱试举、试背。 |
 | 修改离线保鲜 | `offlinenospoil.json` 的 `PlayerInventorySpoilMultiplier` 与 `ContainerSpoilMultiplier` | 执行 `/offlinenospoil reload`，比较背包与受保护容器内相同食物的腐败进度。 |

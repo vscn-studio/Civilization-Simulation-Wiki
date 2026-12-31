@@ -134,10 +134,11 @@ def composition(profile, native=None, liquid=False, mapped=True, cooked=False):
     water = mass * p.get('WaterGPer100G', 0) / 100
     values = {k: v * mass / 100 for k, v in p.get('Per100G', {}).items() if k in MACROS}
     total = sum(values.values())
-    if total > max(0, mass - water) and total:
-        values = {k: v * max(0, mass - water) / total for k, v in values.items()}
     alcohol = p.get('AlcoholGPer100G', 0) or 0
-    values['fiber'] = min(values.get('fiber', 0), max(0, mass - water - sum(values.get(k, 0) for k in MACROS[:3]) - alcohol * mass / 100))
+    dry = max(0, mass - water - alcohol * mass / 100)
+    if total > dry:
+        values = {k: v * dry / total for k, v in values.items()}
+    values['fiber'] = min(values.get('fiber', 0), max(0, dry - sum(values.get(k, 0) for k in MACROS[:3])))
     values['energy'] = sum(values.get(k, 0) * f for k, f in [('carbohydrate', 16.736), ('protein', 16.736), ('fat', 37.656)])
     values['water'] = water
     values['alcohol'] = alcohol * mass / 100
@@ -326,6 +327,17 @@ def build_catalogue(parsed, config, manifest):
                            profile=index, dose=dose, _profile=p, _native=native, _mealNative=meal_native,
                            _pie=get(attrs, 'inPieProperties'), _resolved=resolved)
                 row['cookedDose'] = cooked_dose(row, config)
+                # Keep both ingredient doses neutral. Only direct consumption
+                # of the finished item receives the reserve multiplier.
+                if index is not None:
+                    if code in ('pemmican:pemmican-cooked', 'pemmican:pemmican-salt'):
+                        row['reserveBonus'] = 5
+                    elif code == 'pemmican:mushroompatebar' or re.fullmatch(r'game:cheese-cheddar-[1-4]slice', code):
+                        row['reserveBonus'] = 8
+                    elif re.fullmatch(r'game:cheese-blue-[1-4]slice', code):
+                        row['reserveBonus'] = 10
+                    if 'reserveBonus' in row:
+                        row['note'] = f"直接食用时维生素和矿物质储备补给增加 {row['reserveBonus']}%。作为配料时不叠加。"
                 if cooking_water:
                     row.update(name='清水（烹饪用）', edible=False, cookedDose=dose,
                                note='烹饪用水按实际升数计入质量与水分。直接饮水的水质、病原与矿物质另行处理。')
@@ -360,6 +372,9 @@ def build_catalogue(parsed, config, manifest):
                     dough['values']['water'] = water
                     dough['mass'] = dry + water
                 dose = scale(combine([dough, fill]), .25)
+                if covered and level == 2:
+                    for key in DAILY.keys() & dose['values'].keys():
+                        dose['values'][key] *= 1.05
                 rows.append(dict(id='pie:' + crust['code'] + ':' + filling['code'] + ':' + str(int(covered)) + ':' + stage,
                     code='game:pie-' + {'baked': 'perfect'}.get(stage, stage),
                     name=filling['name'] + ' · ' + crust['name'] + ' · ' + ('带顶皮' if covered else '敞口') + label,

@@ -10,6 +10,7 @@
 | [原版](/reference/recipes/game) | 419 | 32 |
 | [流域生成](/reference/recipes/watersheds) | 1 | 0 |
 | [阿基米德螺旋提水](/reference/recipes/thetruearchimedesscrew) | 3 | 1 |
+| [更好的篝火](/reference/recipes/betterbonfires) | 0 | 1 |
 | [砖瓦与陶艺](/reference/recipes/bricklayers) | 226 | 3 |
 | [砖厂](/reference/recipes/brickyard) | 5 | 0 |
 | [屠宰与肉类加工](/reference/recipes/butchering) | 33 | 2 |
@@ -20,6 +21,7 @@
 | [雕刻工具](/reference/recipes/chiseltools) | 56 | 1 |
 | [舒适床铺](/reference/recipes/comfybeds) | 9 | 0 |
 | [家庭工坊](/reference/recipes/cottageindustry) | 32 | 13 |
+| [机械蝗虫组装](/reference/recipes/craftablelocusts) | 2 | 0 |
 | [季节温度](/reference/recipes/dynamicseasonaltemperature) | 1 | 0 |
 | [信封与邮件](/reference/recipes/envelopes) | 13 | 1 |
 | [野马](/reference/recipes/equusferus) | 3 | 0 |
@@ -48,6 +50,7 @@
 | [伐木与原木加工](/reference/recipes/loggingmod) | 0 | 1 |
 | [长期储存食品](/reference/recipes/longtermfood) | 47 | 0 |
 | [机械锁](/reference/recipes/vsmechanicallocks) | 8 | 0 |
+| [模块化床](/reference/recipes/modularbeds) | 2 | 0 |
 | [天然肥料](/reference/recipes/naturalfertilizer) | 4 | 0 |
 | [闸门与吊桥](/reference/recipes/portcullis) | 93 | 3 |
 | [制陶轮](/reference/recipes/potterwheelfork) | 1 | 1 |
@@ -76,7 +79,7 @@
 | [屋顶建造](/reference/recipes/vsroofing) | 0 | 2 |
 | [乐器](/reference/recipes/vsinstrumentsredux) | 15 | 0 |
 | [文明兼容补丁](/reference/recipes/vsscpmod) | 1 | 0 |
-| [生存模拟](/reference/recipes/vsslssmod) | 18 | 22 |
+| [生存模拟](/reference/recipes/vsslssmod) | 18 | 23 |
 | [野生种植](/reference/recipes/wildfarmingfork) | 12 | 1 |
 | [Yang 运输系统](/reference/recipes/yangtransport) | 7 | 7 |
 | [扩展运输轨道](/reference/recipes/yttextendedrails) | 1 | 0 |

@@ -12,6 +12,8 @@ def resource_fields(mod, filename, data, strict=True):
     group = filename.split('/')[0]
     if filename == 'configlib-patches.json':
         return {}
+    if mod == 'vssttmod' and filename == 'commands-zh-cn.json':
+        return {'指令或子指令': '键为指令，值为清单使用的中文说明。可用指令由游戏按已加载的模组及玩家权限提供。'}
     if mod == 'gunsofhistory' and filename == 'woods.json' and isinstance(data, dict):
         return {'木材代码': '按木材代码映射枪械系统使用的对应参数倍率。'}
     if mod == 'yangtransport' and filename == 'refrigerants.json' and isinstance(data, dict):
@@ -34,12 +36,11 @@ def resource_fields(mod, filename, data, strict=True):
             note = special.get(filename+'/*')
         if not note and path:
             section = path.split('.', 1)[0].split('[', 1)[0]
-            prefix = 'default.json' if mod == 'sheydermod' else filename
-            note = special.get(prefix+'/'+section)
+            note = special.get(filename+'/'+section)
             # The section contains named effects or visual settings. Keep the
             # section description once and show the shipped values on its leaves.
             if (note and path != section and '[]' not in path and
-                    mod in ('herbalinfusions', 'herbalmedicinals', 'herbalsmokeables', 'sheydermod')):
+                    mod in ('herbalinfusions', 'herbalmedicinals', 'herbalsmokeables')):
                 if isinstance(value, dict) and value:
                     note = None
                 elif not isinstance(value, list) or all(not isinstance(v, (list,dict)) for v in value):

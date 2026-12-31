@@ -5,7 +5,7 @@
 | --- | --- |
 | 模组名称 | Seraph A Living Survival Simulation |
 | 模组 ID | <code>vsslssmod</code> |
-| 模组版本 | 1.0.33 |
+| 模组版本 | 1.0.44 |
 | 声明运行端 | 通用 |
 | 声明依赖 | 游戏本体 1.22.0 |
 | 玩法分类 | 三个核心模组 |
@@ -175,6 +175,7 @@
 | <code>/vsslssmod mode &lt;survival&#124;shadow&#124;observe&gt;</code> | controlserver | 切换应用生理效果、仅模拟或观察模式。 | <code>/vsslssmod mode survival</code> |
 | <code>/vsslssmod compat</code> | controlserver | 列出能力、提供者和当前负责模组。 | <code>/vsslssmod compat</code> |
 | <code>/vsslssmod probe</code> | controlserver，游戏内玩家 | 强制采集本人诊断快照。 | <code>/vsslssmod probe</code> |
+| <code>/vsslssmod dreamsample</code> | controlserver，玩家 | 清醒时立即请求采集自己的梦境画面，完成后重新计算自动采样间隔。 | <code>/vsslssmod dreamsample</code> |
 | <code>/vsslssmod speed &lt;倍率&gt;</code> | controlserver | 显示日历调速提示。测试游戏日历速度使用原版 /time speed。 | <code>/vsslssmod speed 1</code> |
 | <code>.vsslssmodhud</code> | 客户端 | 切换人体部位图。 | <code>.vsslssmodhud</code> |
 | <code>.slssdebug</code> | 客户端 | 切换活动调试显示。 | <code>.slssdebug</code> |

@@ -50,6 +50,8 @@ def public_food_data(payload):
 
 def pack_handbook(text, versions):
     """Keep the player guide and the recipe reference on the same installed integrations."""
+    if versions.get('vsslssmod') == '1.0.44':
+        text = text.replace('生肉丢在地上会引来争食，3 格内提示气味。', '地上的生肉会引来动物争食，准星上方不显示生肉气味提示。')
     if 'smokescent' not in versions:
         text = text.replace('成功采样时只抑制已识别 SmokeScent 火塘重复饱食消耗，不统一关闭其所有机制。', '')
         text = text.replace('SmokeScent/Candela', 'Candela')

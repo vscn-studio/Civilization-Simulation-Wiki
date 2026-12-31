@@ -1821,6 +1821,7 @@ CX
 | --- | --- | --- | --- |
 | 投入 B | 竹桩捆<br><code>game:bamboostakes</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 T | 亚麻线<br><code>game:flaxtwine</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 竹制火矛筒<br><code>gunsofhistory:firelance-bamboo</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
@@ -1878,6 +1879,7 @@ BTK
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:gunbarrelburst-rifle-long-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 变体材料（按代码匹配）<br><code>game:metalbit-{metal}</code> | 15 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -1893,6 +1895,7 @@ BC
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:gunbarrelburst-rifle-short-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 变体材料（按代码匹配）<br><code>game:metalbit-{metal}</code> | 8 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -1908,6 +1911,7 @@ BC
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:gunbarrelburst-pistol-long-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 变体材料（按代码匹配）<br><code>game:metalbit-{metal}</code> | 13 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -1923,6 +1927,7 @@ BC
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:gunbarrelburst-pistol-short-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 变体材料（按代码匹配）<br><code>game:metalbit-{metal}</code> | 6 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -1938,6 +1943,7 @@ BC
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:gunbarrelburst-shotgun-long-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 变体材料（按代码匹配）<br><code>game:metalbit-{metal}</code> | 23 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -1953,6 +1959,7 @@ BC
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:gunbarrelburst-shotgun-short-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 变体材料（按代码匹配）<br><code>game:metalbit-{metal}</code> | 11 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -2544,6 +2551,7 @@ STB
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 W | 羊皮纸<br><code>game:paper-parchment</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 G | 按标签匹配<br><code>gunsofhistory-gunpowder</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:roundball-rifle-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 步枪纸包弹<br><code>gunsofhistory:papercartridge-paper-rifle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -2562,6 +2570,7 @@ B
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 W | 羊皮纸<br><code>game:paper-parchment</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 G | 按标签匹配<br><code>gunsofhistory-gunpowder</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:minieball-rifle-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 步枪纸包弹<br><code>gunsofhistory:papercartridge-paper-rifle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -2580,6 +2589,7 @@ B
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 W | 羊皮纸<br><code>game:paper-parchment</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 G | 按标签匹配<br><code>gunsofhistory-gunpowder</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:roundball-pistol-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 手枪纸包弹<br><code>gunsofhistory:papercartridge-paper-pistol</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -2598,6 +2608,7 @@ B
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 W | 羊皮纸<br><code>game:paper-parchment</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 G | 按标签匹配<br><code>gunsofhistory-gunpowder</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:minieball-pistol-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 手枪纸包弹<br><code>gunsofhistory:papercartridge-paper-pistol</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -2616,6 +2627,7 @@ B
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 W | 羊皮纸<br><code>game:paper-parchment</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 G | 按标签匹配<br><code>gunsofhistory-gunpowder</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:roundball-shotgun-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 大口径纸包弹<br><code>gunsofhistory:papercartridge-paper-shotgun</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -2634,6 +2646,7 @@ B
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 W | 羊皮纸<br><code>game:paper-parchment</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 G | 按标签匹配<br><code>gunsofhistory-gunpowder</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:shot-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 大口径纸包弹<br><code>gunsofhistory:papercartridge-paper-shotgun</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -2652,6 +2665,7 @@ B
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 W | 变体材料（按代码匹配）<br><code>game:linen-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 G | 按标签匹配<br><code>gunsofhistory-gunpowder</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:roundball-rifle-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 步枪亚麻布包弹<br><code>gunsofhistory:papercartridge-linen-rifle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -2670,6 +2684,7 @@ B
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 W | 变体材料（按代码匹配）<br><code>game:linen-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 G | 按标签匹配<br><code>gunsofhistory-gunpowder</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:minieball-rifle-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 步枪亚麻布包弹<br><code>gunsofhistory:papercartridge-linen-rifle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -2688,6 +2703,7 @@ B
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 W | 变体材料（按代码匹配）<br><code>game:linen-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 G | 按标签匹配<br><code>gunsofhistory-gunpowder</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:roundball-pistol-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 手枪亚麻布包弹<br><code>gunsofhistory:papercartridge-linen-pistol</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -2706,6 +2722,7 @@ B
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 W | 变体材料（按代码匹配）<br><code>game:linen-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 G | 按标签匹配<br><code>gunsofhistory-gunpowder</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:minieball-pistol-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 手枪亚麻布包弹<br><code>gunsofhistory:papercartridge-linen-pistol</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -2724,6 +2741,7 @@ B
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 W | 变体材料（按代码匹配）<br><code>game:linen-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 G | 按标签匹配<br><code>gunsofhistory-gunpowder</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:roundball-shotgun-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 大口径亚麻布包弹<br><code>gunsofhistory:papercartridge-linen-shotgun</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -2742,6 +2760,7 @@ B
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 W | 变体材料（按代码匹配）<br><code>game:linen-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 G | 按标签匹配<br><code>gunsofhistory-gunpowder</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>gunsofhistory:shot-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 大口径亚麻布包弹<br><code>gunsofhistory:papercartridge-linen-shotgun</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -3085,6 +3104,7 @@ B
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:linen-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 亚麻布弹垫<br><code>gunsofhistory:patch-linen</code> | 16 | 未声明附加限制 |
@@ -3101,6 +3121,7 @@ KMF
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 M | 羊皮纸<br><code>game:paper-parchment</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 纸弹垫<br><code>gunsofhistory:patch-paper</code> | 16 | 未声明附加限制 |
@@ -3117,6 +3138,7 @@ KMF
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:leather-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 生脂肪块<br><code>game:fat</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革弹垫<br><code>gunsofhistory:patch-leather</code> | 16 | 未声明附加限制 |
@@ -3295,6 +3317,7 @@ C
 | --- | --- | --- | --- |
 | 投入 A | 变体材料（按代码匹配）<br><code>game:antler-{antler}-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 鹿角火药筒<br><code>gunsofhistory:powderhorn-antler</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
@@ -3311,6 +3334,7 @@ ASK
 | --- | --- | --- | --- |
 | 投入 A | 变体材料（按代码匹配）<br><code>game:antler-{horn}-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 羊角火药筒<br><code>gunsofhistory:powderhorn-horn</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
@@ -3328,6 +3352,7 @@ ASK
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 2 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:leather-normal-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 变体材料（按代码匹配）<br><code>gunsofhistory:woodflask-{wood}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。

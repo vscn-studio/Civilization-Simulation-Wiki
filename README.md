@@ -78,4 +78,4 @@ npm run preview
 
 内容更新流程见 [CONTRIBUTING.md](CONTRIBUTING.md) 和[维护说明](MAINTENANCE.md)。生成原始图鉴与配置表需要 Python 3 及相应源码、模组和配置目录；这些提取步骤不在云端发布流程中运行。
 
-内容来源与权利范围见 [NOTICE.md](NOTICE.md)。仓库尚未为原创内容指定统一许可证；第三方资料保留原有权利与许可。
+内容来源与权利范围见 [NOTICE.md](NOTICE.md)。原创内容版权归 HansJack 所有，保留所有权利，禁止再次分发。第三方资料保留原有权利与许可。

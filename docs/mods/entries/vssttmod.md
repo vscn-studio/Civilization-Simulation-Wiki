@@ -5,14 +5,14 @@
 | --- | --- |
 | 模组名称 | 炽天使：科技树 |
 | 模组 ID | <code>vssttmod</code> |
-| 模组版本 | 26.12.1 |
+| 模组版本 | 26.12.0 |
 | 声明运行端 | 通用 |
 | 声明依赖 | 游戏本体 1.22.0 |
 | 玩法分类 | 身体、战斗与成长 |
 
 ## 使用教程 {#guide}
 
-按 N 选阶段和卡片，在有建造权的领地完成目标。走近已有设施也能补记部分科技。[阶段与目标](/guide/technology)
+按 N 打开任务书，在「示例 · 第一夜」查看篝火、床和木箱的要求。成员可以在同一领地内分工完成。[共享进度与任务书编辑](/guide/technology)
 
 ## 配置教程 {#settings}
 
@@ -20,50 +20,56 @@
 
 | 文件 | 使用端 | 修改与验证 |
 | --- | --- | --- |
-| [vssttmod.json](/reference/configs/d00e4e8fc704) | 服务端 | 把补查量调低后，走近领地内已有设施，再放置新设施比较登记时间。 |
+| [vssttmod.json](/reference/configs/d00e4e8fc704) | 服务端 | 调整补查量后，走近领地内已有设施核对进度。另见 [vssttmod/questbook.json 任务书与发布方法](/guide/technology#编辑与发布)。 |
 
 ### 包内配置资源
 
 路径相对于模组包。展开文件组查看用途和字段。方括号表示数组元素，星号表示按物品、实体或材料代码分别填写。改动资源补丁后重新加载游戏，并检查对应的配方、物品或世界效果。
 
-<details><summary>assets/vssttmod/config/coverage.json</summary>
+<details><summary>assets/vssttmod/config/commands-zh-cn.json</summary>
 
 | 资源文件 | 作用 |
 | --- | --- |
-| <code>assets/vssttmod/config/coverage.json</code> | 将整合包模组关联到科技树卡片，并记录其目录角色与说明。 |
+| <code>assets/vssttmod/config/commands-zh-cn.json</code> | 任务书内指令清单的中文说明，仅用于显示。 |
 
 | 资源中的字段 | 作用 |
 | --- | --- |
-| <code>[].Archive</code> | 对应的整合包模组文件名称。 |
-| <code>[].Cards</code> | 此模组关联的科技卡片 ID 列表。 |
-| <code>[].ModId</code> | 对应的模组代码。 |
-| <code>[].Note</code> | 此条目的补充说明。 |
-| <code>[].Role</code> | 此模组在科技树目录中的分类角色。 |
+| <code>指令或子指令</code> | 键为指令，值为清单使用的中文说明。可用指令由游戏按已加载的模组及玩家权限提供。 |
 
 </details>
 
-<details><summary>assets/vssttmod/config/tree.json</summary>
+<details><summary>assets/vssttmod/config/starter.json</summary>
 
 | 资源文件 | 作用 |
 | --- | --- |
-| <code>assets/vssttmod/config/tree.json</code> | 定义科技树主题、卡片连线、目标、提示和关联代码。 |
+| <code>assets/vssttmod/config/starter.json</code> | 未安装自定义任务书时生成的示例内容，包含章节、目标、关联代码和多语言教程。 |
 
 | 资源中的字段 | 作用 |
 | --- | --- |
-| <code>[].Cards</code> | 阶段内的科技卡片定义，包含目标、提示和记录条件。 |
-| <code>[].Cards[].Codes</code> | 目标检测使用的代码列表。 |
-| <code>[].Cards[].Event</code> | 卡片使用的目标检测事件类型。 |
-| <code>[].Cards[].Flavor</code> | 科技卡片的标题或风味短句。 |
-| <code>[].Cards[].Goal</code> | 卡片要求完成的目标。 |
-| <code>[].Cards[].Id</code> | 该条目的唯一标识。 |
-| <code>[].Cards[].Mods</code> | 与本项科技关联的模组 ID。 |
-| <code>[].Cards[].Parent</code> | 科技树连线指向的建议先修卡片 ID，不限制记录顺序。 |
-| <code>[].Cards[].Tip</code> | 帮助玩家达成目标的提示。 |
-| <code>[].Cards[].Title</code> | 显示标题或对应的翻译键。 |
-| <code>[].Name</code> | 此项定义的名称。 |
-| <code>[].Sound</code> | 触发时播放的音效资源。 |
-| <code>[].SoundVolume</code> | 音效播放音量倍率。 |
-| <code>[].Theme</code> | 此章节的主题说明。 |
+| <code>Chapters[].Cards</code> | 本节关联的卡片或卡片 ID。 |
+| <code>Chapters[].Cards[].Codes</code> | 目标检测使用的代码列表。 |
+| <code>Chapters[].Cards[].Event</code> | 卡片使用的目标检测事件类型。 |
+| <code>Chapters[].Cards[].Goal</code> | 卡片要求完成的目标。 |
+| <code>Chapters[].Cards[].GoalEn</code> | 卡片英文目标。 |
+| <code>Chapters[].Cards[].Icon</code> | 在卡片上显示的物品或方块代码。 |
+| <code>Chapters[].Cards[].Id</code> | 该条目的唯一标识。 |
+| <code>Chapters[].Cards[].Mods</code> | 与本项科技关联的模组 ID。 |
+| <code>Chapters[].Cards[].Parent</code> | 科技树连线指向的建议先修卡片 ID，不限制记录顺序。 |
+| <code>Chapters[].Cards[].Tip</code> | 帮助玩家达成目标的提示。 |
+| <code>Chapters[].Cards[].TipEn</code> | 卡片英文提示。 |
+| <code>Chapters[].Cards[].Title</code> | 显示标题或对应的翻译键。 |
+| <code>Chapters[].Cards[].TitleEn</code> | 卡片英文标题。 |
+| <code>Chapters[].Name</code> | 此项定义的名称。 |
+| <code>Chapters[].NameEn</code> | 阶段英文名称。 |
+| <code>Chapters[].Theme</code> | 此章节的主题说明。 |
+| <code>Chapters[].ThemeEn</code> | 阶段英文主题。 |
+| <code>Format</code> | 任务书数据格式版本。 |
+| <code>Guide.Introduction.En</code> | 介绍或教程的英文正文。 |
+| <code>Guide.Introduction.Zh</code> | 介绍或教程的简体中文正文。 |
+| <code>Guide.Lessons[].Cards</code> | 本节关联的卡片或卡片 ID。 |
+| <code>Guide.Lessons[].En</code> | 介绍或教程的英文正文。 |
+| <code>Guide.Lessons[].Zh</code> | 介绍或教程的简体中文正文。 |
+| <code>Guide.MainPath</code> | 点击继续引导时的推荐任务顺序。 |
 
 </details>
 

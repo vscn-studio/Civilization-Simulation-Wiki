@@ -1834,6 +1834,7 @@ SF
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 R | 名称未汉化（见物品代码）<br><code>candela:dippingrod-6</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 油脂蜡烛<br><code>candela:candle-tallow</code> | 4 | 未声明附加限制 |
 

@@ -241,6 +241,7 @@
 | --- | --- | --- | --- |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 产物 | 手持纺锤<br><code>spinningwheel:hpdropspindle</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -355,6 +356,7 @@ _F_
 | 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 允许变体：['birch', 'oak', 'maple', 'pine', 'acacia', 'kapok', 'baldcypress', 'larch', 'redwood', 'ebony', 'walnut', 'purpleheart', 'aged'] |
 | 投入 I | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 8 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：10 |
 | 产物 | 变体材料（按代码匹配）<br><code>spinningwheel:hpflyshuttleloombeater-{wood}</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -431,6 +433,8 @@ PPP
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:debarkedlog-*-ud</code> | 2 | 允许变体：['birch', 'oak', 'maple', 'pine', 'acacia', 'kapok', 'baldcypress', 'larch', 'redwood', 'ebony', 'walnut', 'purpleheart', 'aged'] |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：10 |
+| 投入 A | 斧头<br><code>tool-axe</code> | 未声明；按配方类型判定 | 工具；耐久消耗：15 |
 | 产物 | 变体材料（按代码匹配）<br><code>spinningwheel:hpflyshuttleloomframe-{wood}</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -575,6 +579,7 @@ _P_
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 允许变体：['birch', 'oak', 'maple', 'pine', 'acacia', 'kapok', 'baldcypress', 'larch', 'redwood', 'ebony', 'walnut', 'purpleheart', 'aged'] |
 | 投入 I | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 生锈齿轮<br><code>game:gear-rusty</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：10 |
 | 产物 | 变体材料（按代码匹配）<br><code>spinningwheel:hpmoaitem-{wood}</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -716,6 +721,7 @@ _CF
 | --- | --- | --- | --- |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 允许变体：['birch', 'oak', 'maple', 'pine', 'acacia', 'kapok', 'baldcypress', 'larch', 'redwood', 'ebony', 'walnut', 'purpleheart', 'aged'] |
 | 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：10 |
 | 产物 | 变体材料（按代码匹配）<br><code>spinningwheel:hpspinningwheelframe-{wood}</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。

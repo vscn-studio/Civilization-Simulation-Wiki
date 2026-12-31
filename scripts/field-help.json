@@ -1131,7 +1131,6 @@
     "TemporalAmuletTeleport": "限制时空齿轮护符的传送功能。",
     "TemporalWinterSkip": "限制通过时空功能跳过冬季。",
     "EquusRevival": "限制 Equus 的复活功能。",
-    "ImmersiveTemporalMaps": "限制 Immersive Maps 的时空地图。",
     "TemporalTemperatureForecaster": "限制时空温度预测仪。",
     "ScribeClockmakerNotebookRecipe": "移除 Scribe 钟表匠笔记的合成配方。 当前包未安装 Scribe。",
     "VinconomyCatalogRecipe": "移除 Vinconomy 目录的合成配方。",
@@ -1460,7 +1459,6 @@
     "HideCoordinates": "隐藏坐标显示。",
     "HideDebugInfo": "隐藏受限的调试信息。",
     "BlockInformationCommands": "阻止可能泄露受限信息的查询指令。",
-    "HideImmersiveMapsCoordinateUi": "隐藏沉浸地图显示坐标的界面。",
     "RedactCoordinateNotifications": "在通知里遮盖可能泄露位置的坐标。"
   },
   "Watersheds/Braided/BraidedConfig.json": {
@@ -1853,18 +1851,6 @@
   "seraphguide.json": {
     "BeginnerProtection": "开启新手保护。"
   },
-  "Buildwright.json": {
-    "DefaultMatchingMode": "蓝图方块的默认匹配模式。",
-    "GhostAlpha": "投影不透明度。",
-    "RenderDistanceBlocks": "投影渲染距离，单位为格。",
-    "HudOffsetX": "进度栏水平偏移。",
-    "HudOffsetY": "进度栏垂直偏移。",
-    "ScanIntervalMs": "扫描建造进度的间隔，单位为毫秒。",
-    "ToolItemEnabled": "启用工具物品。",
-    "AutoPlaceEnabled": "允许自动放置，仍需满足服务器条件。",
-    "ToolMode": "当前选用的工具模式。",
-    "WindowPositions": "本机工作台窗口位置。"
-  },
   "VSDirectorServer.json": {
     "MaxAnchorRadiusChunks": "机位锚点允许的最大区块半径。",
     "AnchorTimeoutSeconds": "锚点过期时间，单位为秒。",
@@ -2093,5 +2079,61 @@
     "PortcullisSwitchLevelOnlyEnable": "限制开关的等级条件。",
     "PortcullisMechanismOnlyEnable": "仅允许机关控制。",
     "PortcullisAnimationEnable": "启用动画。"
+  },
+  "cookui.json": {
+    "AutoOpen": "打开烹饪界面时自动展开配方助手。",
+    "ShowOvenPanel": "在烤炉旁显示烘焙面板。"
+  },
+  "immersivemapsapi-client.json": {
+    "IconScale": "纸图标记图标的整体缩放，范围 0.5～3。",
+    "FontScale": "纸图文字缩放，范围 0.5～3。",
+    "PlayerScale": "玩家标记缩放，范围 0.5～3。",
+    "HandZoom": "手持纸图的缩放，范围 0.7～1.6。",
+    "HandHeight": "手持纸图的上下偏移，范围 −1～1。",
+    "Navigation": "手持已绘制地图时在屏幕顶部显示固定航点。",
+    "Distances": "在服务端允许时显示航点距离。",
+    "PlayerMarker": "显示玩家位置标记。",
+    "RightClickOpensList": "持已绘制地图且副手为空时，右键打开标记列表。",
+    "NorthUp": "让地图朝北显示，启用时限制手动旋转。",
+    "HideCoordinates": "本机隐藏地图坐标，关闭也不能绕过服务端限制。",
+    "AutoUpdate": "在服务端允许时自动重绘地图。",
+    "AutoProspecting": "在服务端允许时自动保存自己的勘探读数。",
+    "ShowOverlays": "显示已获授权的附加图层。",
+    "MountedRange": "显示墙图地形和标记的距离，范围 8～64 格。",
+    "MountedBrightness": "墙图亮度补偿，范围 0～96，设为 0 使用环境光。",
+    "OutsideWarning": "离开图纸覆盖范围时显示提醒。"
+  },
+  "immersivemapsapi-server.json": {
+    "HideCoordinates": "隐藏地图坐标，禁止手动指定标记坐标。",
+    "ShowDistances": "允许客户端显示固定航点的距离。",
+    "AllowNavigation": "允许手持地图时显示顶部导航条。",
+    "AllowPlayerMarker": "允许显示玩家标记和出界提示。",
+    "AllowTemporalMaps": "允许使用时空齿轮升级普通纸图并使用时空地图。",
+    "RequireFirstStroke": "首次绘制需要手持书写工具落笔，关闭时自动初始化空白纸图。",
+    "AllowCopy": "允许复制标记和向墙上空白纸拓印。",
+    "AllowMounting": "允许将普通地图或空白纸贴在支撑面上。",
+    "AllowDrawings": "允许在纸图上绘制和编辑范围。",
+    "AllowPinWhenLocked": "允许在地图锁定时更改固定标记。",
+    "AllowAutoUpdate": "允许自动重绘。",
+    "AutoUpdateDistance": "自动重绘所需的移动距离，单位为格。",
+    "MaxWaypoints": "每张图允许的标记上限，范围 1～256。",
+    "EditIntervalMs": "相邻两次编辑的最短间隔，单位为毫秒。",
+    "NavigationRange": "导航显示范围，单位为格，范围 10～1024。",
+    "PrintWearPerSheet": "拓印时每张实际覆盖的纸消耗的书写工具耐久。",
+    "AllowOverlays": "允许扩展模组推送纸图图层。",
+    "MaxOverlayCells": "每个图层允许的矩形数量上限，范围 1～512。",
+    "AllowHotbarTools": "副手为空时允许使用快捷栏前十格的书写工具。",
+    "AllowProspecting": "允许把本人实际产生的勘探读数保存到地图。",
+    "AllowAutoProspecting": "允许自动记录勘探结果，还需客户端启用。",
+    "AllowNorthUp": "允许客户端使用朝北显示。",
+    "ExtraWritingTools": "额外可用的书写工具完整物品代码，不支持通配符。",
+    "AllowMapZoom": "允许手持缩放和只读图册。",
+    "AllowMarkerScale": "允许单独调整标记图标大小。",
+    "PasteWear": "粘贴标记时消耗的书写工具耐久。",
+    "AllowRemoteWaypoints": "只有同时关闭 HideCoordinates 才允许手动指定标记坐标。",
+    "EnableNativeTools": "认可沉浸地图原有的书写工具。",
+    "ExtraToolUses": "没有原生耐久的额外书写工具的使用次数。",
+    "OverlayIntervalMs": "同一玩家同一图层两次推送的最小间隔，单位为毫秒。",
+    "RequireLoreForTemporalMaps": "允许时空地图时，进一步要求世界已开启传说。"
   }
 }

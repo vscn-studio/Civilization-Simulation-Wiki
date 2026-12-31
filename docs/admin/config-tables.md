@@ -1,7 +1,7 @@
 <!-- generated:start -->
 # 整合包配置字段表
 
-已收录 **117** 份实例文件，共 **5098** 行。按模组查可选文件、世界设置与包内参数，见[配置教程总表](/admin/modconfig-inventory)。
+已收录 **119** 份实例文件，共 **5136** 行。按模组查可选文件、世界设置与包内参数，见[配置教程总表](/admin/modconfig-inventory)。
 
 当前值来自这个整合包实例的 `ModConfig`。点击文件名可查每项设置的作用、类型、实例值及验证步骤。玩家标识、认证信息、设备名称和连接地址已隐藏。当前源码已弃用且不再读取的历史兼容字段不会列出。
 
@@ -12,7 +12,6 @@
 | [Billposting.json](/reference/configs/eced774ffc59) | [Billposting](/mods/entries/billposting) | 服务端 | 1 |
 | [BloodTrail-Client.json](/reference/configs/b0cf462804b5) | [BloodTrail](/mods/entries/bloodtrail) | 客户端 | 22 |
 | [BloodTrail-Server.json](/reference/configs/2b81f6212d3a) | [BloodTrail](/mods/entries/bloodtrail) | 服务端 | 7 |
-| [Buildwright.json](/reference/configs/e81fac76ed59) | [Buildwright](/mods/entries/buildwright) | 客户端 | 10 |
 | [ButcheringConfigV3.json](/reference/configs/acdd86c50284) | [Butchering](/mods/entries/butchering) | 服务端 | 14 |
 | [candela.json](/reference/configs/22e5915655c9) | [Candela](/mods/entries/candela) | 服务端 | 9 |
 | [CarryOnConfig.json](/reference/configs/a6f19371500e) | [Carry On](/mods/entries/carryon) | 服务端 | 119 |
@@ -21,6 +20,7 @@
 | [ChineseCompass.json](/reference/configs/0fbd4d5e91b8) | [Chinese Compass — Sinan and Mariner's Compass](/mods/entries/chinesecompass) | 服务端 | 1 |
 | [ChineseLineBreak.json](/reference/configs/83c6cff788f1) | [中文换行修复](/mods/entries/chineselinebreak) | 客户端 | 8 |
 | [commercially-core.json](/reference/configs/da72924b9a8b) | [Commercially](/mods/entries/commercially) | 共用 | 1 |
+| [cookui.json](/reference/configs/ca2e103c06b6) | [Cook UI](/mods/entries/cookui) | 客户端 | 2 |
 | [cottageindustry.json](/reference/configs/9b103b93b2d1) | [Cottage Industry](/mods/entries/cottageindustry) | 两端分组 | 108 |
 | [CrawlAndDiveServer.json](/reference/configs/332f7e40e128) | [Crawl&amp;Dive](/mods/entries/crawlanddive) | 服务端 | 8 |
 | [dead.json](/reference/configs/a73888b38ecf) | [Dead](/mods/entries/dead) | 服务端 | 22 |
@@ -45,6 +45,8 @@
 | [hudclock/settings.json](/reference/configs/1ad40368be8a) | [HUD Clock](/mods/entries/hudclockpatch) | 客户端 | 38 |
 | [imgui.json](/reference/configs/7ba94d685c17) | [Dear ImGui](/mods/entries/vsimgui) | 客户端 | 2 |
 | [ImmersiveHideworking.json](/reference/configs/f6888907156a) | [Immersive Hideworking](/mods/entries/hideracks) | 服务端 | 2 |
+| [immersivemapsapi-client.json](/reference/configs/347ad9ac190e) | [Immersive Maps API](/mods/entries/immersivemapsapi) | 客户端 | 17 |
+| [immersivemapsapi-server.json](/reference/configs/2f72e7544f85) | [Immersive Maps API](/mods/entries/immersivemapsapi) | 服务端 | 31 |
 | [immersivequicklime.limeproducing.json](/reference/configs/5493989fa9a2) | [Immersive Quicklime Fork](/mods/entries/immersivequicklimefork) | 服务端 | 7 |
 | [jaunt.json](/reference/configs/9268e0bdce60) | [Jaunt: Extended Riding System](/mods/entries/jaunt) | 两端分项 | 25 |
 | [komet-hud.json](/reference/configs/28ebd6b74982) | [Komet](/mods/entries/komet) | 客户端 | 58 |
@@ -67,7 +69,7 @@
 | [rusticcookery.json](/reference/configs/c7ad7b9cb8b1) | [Rustic Cookery](/mods/entries/rusticcookery) | 服务端 | 154 |
 | [scaffolding.json](/reference/configs/b8bbbbeefa53) | [Scaffolding](/mods/entries/scaffolding) | 服务端 | 5 |
 | [seasonalflowers.json](/reference/configs/aa8575b94eb1) | [Seasonal Flowers](/mods/entries/seasonalflowers) | 两端分项 | 107 |
-| [SeraphCivilizationLoreRestrictions.json](/reference/configs/724d35c5eb79) | [Seraph Civilization Simulation](/mods/entries/vsscsmod) | 服务端 | 25 |
+| [SeraphCivilizationLoreRestrictions.json](/reference/configs/724d35c5eb79) | [Seraph Civilization Simulation](/mods/entries/vsscsmod) | 服务端 | 24 |
 | [SeraphCivilizationSimulation.json](/reference/configs/d2628d9448f0) | [Seraph Civilization Simulation](/mods/entries/vsscsmod) | 服务端 | 135 |
 | [seraphguide.json](/reference/configs/783ed68b6a8a) | [Seraph Survival Guide](/mods/entries/seraphguide) | 服务端 | 1 |
 | [SeraphLeveling.json](/reference/configs/3c1e1a2f48c4) | [Seraph Leveling](/mods/entries/seraphleveling) | 服务端 | 200 |
@@ -96,7 +98,7 @@
 | [VSInstrumentsRedux_Server.json](/reference/configs/1c9f2d43f3ee) | [VSInstrumentsRedux](/mods/entries/vsinstrumentsredux) | 服务端 | 96 |
 | [vsmechanicallocks.json](/reference/configs/6b2bf04474c1) | [Mechanical Locks &amp; Keys](/mods/entries/vsmechanicallocks) | 服务端 | 9 |
 | [VSRoofingConfig.json](/reference/configs/ba2fc0bba2c2) | [VS Roofing Mod](/mods/entries/vsroofing) | 服务端 | 3 |
-| [vsscpmod-privacy.json](/reference/configs/316dfa50d60d) | [Seraph Civilization Patches](/mods/entries/vsscpmod) | 服务端 | 7 |
+| [vsscpmod-privacy.json](/reference/configs/316dfa50d60d) | [Seraph Civilization Patches](/mods/entries/vsscpmod) | 服务端 | 6 |
 | [vsslssmod.Server.json](/reference/configs/9ed44761146e) | [Seraph A Living Survival Simulation](/mods/entries/vsslssmod) | 服务端 | 116 |
 | [vssttmod.json](/reference/configs/d00e4e8fc704) | [炽天使：科技树](/mods/entries/vssttmod) | 服务端 | 10 |
 | [WalkableEntitiesConfig.json](/reference/configs/18b33f1d46e7) | [Walkable Entities](/mods/entries/walkableentities) | 服务端 | 34 |

@@ -5,9 +5,9 @@
 | --- | --- |
 | 模组名称 | Carry On |
 | 模组 ID | <code>carryon</code> |
-| 模组版本 | 2.0.0-rc.2 |
+| 模组版本 | 2.0.0 |
 | 声明运行端 | 未单独声明 |
-| 声明依赖 | 游戏本体 1.22.0、[搬运依赖库](/mods/entries/carryonlib) 1.0.0-rc.2 |
+| 声明依赖 | 游戏本体 1.22.0、[搬运依赖库](/mods/entries/carryonlib) 1.0.0 |
 | 玩法分类 | 交通、地图与搬运 |
 
 ## 使用教程 {#guide}
@@ -505,6 +505,7 @@
 | <code>transformGroups.*.overrides[].alphaTestOpaque</code> | 不透明绘制时的透明像素阈值。 |
 | <code>transformGroups.*.overrides[].climateTintMap</code> | 气候着色图。 |
 | <code>transformGroups.*.overrides[].cullFaces</code> | 剔除背向观察者的面。 |
+| <code>transformGroups.*.overrides[].enabled</code> | 决定是否加载这条定义。 |
 | <code>transformGroups.*.overrides[].id</code> | 供其他条目引用的标识。 |
 | <code>transformGroups.*.overrides[].item</code> | 用于绘制附件的物品。 |
 | <code>transformGroups.*.overrides[].originY</code> | 变换中心的垂直坐标。 |
@@ -541,6 +542,7 @@
 | <code>transformGroups.*.overrides[].alphaTestOpaque</code> | 不透明绘制时的透明像素阈值。 |
 | <code>transformGroups.*.overrides[].climateTintMap</code> | 气候着色图。 |
 | <code>transformGroups.*.overrides[].cullFaces</code> | 剔除背向观察者的面。 |
+| <code>transformGroups.*.overrides[].enabled</code> | 决定是否加载这条定义。 |
 | <code>transformGroups.*.overrides[].id</code> | 供其他条目引用的标识。 |
 | <code>transformGroups.*.overrides[].item</code> | 用于绘制附件的物品。 |
 | <code>transformGroups.*.overrides[].originY</code> | 变换中心的垂直坐标。 |

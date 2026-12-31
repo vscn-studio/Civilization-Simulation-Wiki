@@ -31,7 +31,7 @@ SP
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 P | 浮冰（不融化）<br><code>game:packedglacierice</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 P | 压实冰川冰（不融化）<br><code>game:packedglacierice</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 冰川冰（不融化）<br><code>game:glacierice</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：1。
@@ -231,7 +231,7 @@ GG
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 S | 冰锯子<br><code>icesaw</code> | 未声明；按配方类型判定 | 工具 |
-| 投入 P | 浮冰（不融化）<br><code>game:packedglacierice</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 P | 压实冰川冰（不融化）<br><code>game:packedglacierice</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 致密蓝冰<br><code>game:ice-packedglacier</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
@@ -343,6 +343,8 @@ B
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 I | 致密蓝冰<br><code>game:ice-packedglacier</code> | 4 | 未声明附加限制 |
 | 产物 | 冰锯片<br><code>icesawblade</code> | 1 | 未声明附加限制 |
 
@@ -473,7 +475,7 @@ P
 
 </details>
 
-<details><summary>浮冰（不融化） · packedglacierice</summary>
+<details><summary>压实冰川冰（不融化） · packedglacierice</summary>
 
 **方案 1**
 
@@ -481,7 +483,7 @@ P
 | --- | --- | --- | --- |
 | 投入 S | 冰锯子<br><code>icesaw</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 P | 致密蓝冰<br><code>game:ice-packedglacier</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 浮冰（不融化）<br><code>game:packedglacierice</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 压实冰川冰（不融化）<br><code>game:packedglacierice</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：2。
 
@@ -496,7 +498,7 @@ SP
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 G | 冰川冰（不融化）<br><code>game:glacierice</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 浮冰（不融化）<br><code>game:packedglacierice</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 压实冰川冰（不融化）<br><code>game:packedglacierice</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
 

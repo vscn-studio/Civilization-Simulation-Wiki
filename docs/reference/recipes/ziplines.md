@@ -48,6 +48,7 @@
 | --- | --- | --- | --- |
 | 投入 R | 锡铜棒<br><code>game:rod-tinbronze</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 O | 锡铜箍<br><code>game:hoop-tinbronze</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：2 |
 | 产物 | 名称未汉化（见物品代码）<br><code>ziplines:piton-tinbronze-north-none</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -66,6 +67,7 @@ H
 | --- | --- | --- | --- |
 | 投入 R | 铋铜棒<br><code>game:rod-bismuthbronze</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 O | 铋铜箍<br><code>game:hoop-bismuthbronze</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：2 |
 | 产物 | 名称未汉化（见物品代码）<br><code>ziplines:piton-bismuthbronze-north-none</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -84,6 +86,7 @@ H
 | --- | --- | --- | --- |
 | 投入 R | 黑铜棒<br><code>game:rod-blackbronze</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 O | 黑铜箍<br><code>game:hoop-blackbronze</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：2 |
 | 产物 | 名称未汉化（见物品代码）<br><code>ziplines:piton-blackbronze-north-none</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -102,6 +105,7 @@ H
 | --- | --- | --- | --- |
 | 投入 R | 铁棒<br><code>game:rod-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 O | 铁箍<br><code>game:hoop-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：2 |
 | 产物 | 名称未汉化（见物品代码）<br><code>ziplines:piton-iron-north-none</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -120,6 +124,7 @@ H
 | --- | --- | --- | --- |
 | 投入 R | 陨铁棒<br><code>game:rod-meteoriciron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 O | 陨铁箍<br><code>game:hoop-meteoriciron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：2 |
 | 产物 | 名称未汉化（见物品代码）<br><code>ziplines:piton-meteoriciron-north-none</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -138,6 +143,7 @@ H
 | --- | --- | --- | --- |
 | 投入 R | 钢棒<br><code>game:rod-steel</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 O | 钢箍<br><code>game:hoop-steel</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：2 |
 | 产物 | 名称未汉化（见物品代码）<br><code>ziplines:piton-steel-north-none</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。

@@ -3,7 +3,7 @@
     "slug": "vsscpmod",
     "name": "Seraph Civilization Patches",
     "id": "vsscpmod",
-    "version": "1.0.18",
+    "version": "1.0.24",
     "category": "三个核心模组",
     "title": "文明兼容补丁"
   },
@@ -11,7 +11,7 @@
     "slug": "vsscsmod",
     "name": "Seraph Civilization Simulation",
     "id": "vsscsmod",
-    "version": "1.0.12",
+    "version": "1.0.13",
     "category": "三个核心模组",
     "title": "文明模拟"
   },
@@ -19,7 +19,7 @@
     "slug": "vsslssmod",
     "name": "Seraph A Living Survival Simulation",
     "id": "vsslssmod",
-    "version": "1.0.33",
+    "version": "1.0.44",
     "category": "三个核心模组",
     "title": "生存模拟"
   },
@@ -27,7 +27,7 @@
     "slug": "chinesefarming",
     "name": "中国农耕",
     "id": "chinesefarming",
-    "version": "1.0.4",
+    "version": "1.0.7",
     "category": "农业、饮食与卫生",
     "title": "中国农耕"
   },
@@ -275,7 +275,7 @@
     "slug": "cottageindustry",
     "name": "Cottage Industry",
     "id": "cottageindustry",
-    "version": "1.4.3",
+    "version": "1.4.4",
     "category": "建筑、工业与工艺",
     "title": "家庭工坊"
   },
@@ -312,12 +312,36 @@
     "title": "拾取火把"
   },
   {
+    "slug": "betterbonfires",
+    "name": "Better Bonfires",
+    "id": "betterbonfires",
+    "version": "1.0.1",
+    "category": "建筑、工业与工艺",
+    "title": "更好的篝火"
+  },
+  {
     "slug": "immersivewoodworking",
     "name": "ImmersiveWoodworking",
     "id": "immersivewoodworking",
     "version": "1.4.0",
     "category": "建筑、工业与工艺",
     "title": "木工与树皮"
+  },
+  {
+    "slug": "craftablelocusts",
+    "name": "Craftable Locusts",
+    "id": "craftablelocusts",
+    "version": "2.5.0",
+    "category": "建筑、工业与工艺",
+    "title": "机械蝗虫组装"
+  },
+  {
+    "slug": "modularbeds",
+    "name": "Modular Beds",
+    "id": "modularbeds",
+    "version": "0.7.0",
+    "category": "建筑、工业与工艺",
+    "title": "模块化床"
   },
   {
     "slug": "oillampsanywhere",
@@ -454,14 +478,6 @@
     "version": "1.2.4",
     "category": "建筑、工业与工艺",
     "title": "草绳工艺"
-  },
-  {
-    "slug": "buildwright",
-    "name": "Buildwright",
-    "id": "buildwright",
-    "version": "1.0.11",
-    "category": "建筑、工业与工艺",
-    "title": "蓝图与投影"
   },
   {
     "slug": "stonequarryrepckfipil",
@@ -616,10 +632,18 @@
     "title": "玩家搬运"
   },
   {
+    "slug": "immersivemapsapi",
+    "name": "Immersive Maps API",
+    "id": "immersivemapsapi",
+    "version": "1.0.0",
+    "category": "交通、地图与搬运",
+    "title": "纸图绘制与导航"
+  },
+  {
     "slug": "carryon",
     "name": "Carry On",
     "id": "carryon",
-    "version": "2.0.0-rc.2",
+    "version": "2.0.0",
     "category": "交通、地图与搬运",
     "title": "背负搬运"
   },
@@ -657,9 +681,9 @@
   },
   {
     "slug": "vssamod",
-    "name": "炽天使：成就",
+    "name": "Seraph Achievements",
     "id": "vssamod",
-    "version": "26.12.2",
+    "version": "26.12.10",
     "category": "身体、战斗与成长",
     "title": "个人成就"
   },
@@ -675,7 +699,7 @@
     "slug": "gunsofhistory",
     "name": "Guns of History",
     "id": "gunsofhistory",
-    "version": "1.1.0",
+    "version": "2.0.0",
     "category": "身体、战斗与成长",
     "title": "历史火器"
   },
@@ -755,7 +779,7 @@
     "slug": "vssttmod",
     "name": "炽天使：科技树",
     "id": "vssttmod",
-    "version": "26.12.1",
+    "version": "26.12.0",
     "category": "身体、战斗与成长",
     "title": "领地科技树"
   },
@@ -763,7 +787,7 @@
     "slug": "tranqarrows",
     "name": "Tranq Arrows",
     "id": "tranqarrows",
-    "version": "1.0.1",
+    "version": "1.0.3",
     "category": "身体、战斗与成长",
     "title": "麻醉箭"
   },
@@ -803,7 +827,7 @@
     "slug": "seasonalflowers",
     "name": "Seasonal Flowers",
     "id": "seasonalflowers",
-    "version": "2.0.2",
+    "version": "2.1.0",
     "category": "世界、气候与环境",
     "title": "季节花卉"
   },
@@ -976,14 +1000,6 @@
     "title": "中文换行"
   },
   {
-    "slug": "sheydermod",
-    "name": "SheyderMod",
-    "id": "sheydermod",
-    "version": "2.1.1",
-    "category": "界面、汉化与客户端工具",
-    "title": "光影效果"
-  },
-  {
     "slug": "fontsettings",
     "name": "字体设置",
     "id": "fontsettings",
@@ -1003,7 +1019,7 @@
     "slug": "seraphguidepackage",
     "name": "Seraph Survival Guide Package",
     "id": "seraphguidepackage",
-    "version": "1.0.6",
+    "version": "1.0.7",
     "category": "界面、汉化与客户端工具",
     "title": "实操教学包"
   },
@@ -1035,7 +1051,7 @@
     "slug": "vscnlangpack",
     "name": "中文社区汉化包",
     "id": "vscnlangpack",
-    "version": "26.12.23",
+    "version": "26.12.29",
     "category": "界面、汉化与客户端工具",
     "title": "整合包汉化"
   },
@@ -1043,7 +1059,7 @@
     "slug": "seraphguide",
     "name": "Seraph Survival Guide",
     "id": "seraphguide",
-    "version": "1.0.6",
+    "version": "1.0.7",
     "category": "界面、汉化与客户端工具",
     "title": "新手引导"
   },
@@ -1056,12 +1072,28 @@
     "title": "时钟显示补丁"
   },
   {
+    "slug": "clothingzfightfix",
+    "name": "Clothing Z-Fight Fix",
+    "id": "clothingzfightfix",
+    "version": "1.0.1",
+    "category": "界面、汉化与客户端工具",
+    "title": "服装与盔甲闪烁修复"
+  },
+  {
     "slug": "vscnlangpackupdater",
     "name": "中文社区汉化包更新器",
     "id": "vscnlangpackupdater",
-    "version": "26.12.23",
+    "version": "26.12.29",
     "category": "界面、汉化与客户端工具",
     "title": "汉化更新"
+  },
+  {
+    "slug": "cookui",
+    "name": "Cook UI",
+    "id": "cookui",
+    "version": "0.0.9",
+    "category": "界面、汉化与客户端工具",
+    "title": "烹饪助手"
   },
   {
     "slug": "seraphstatushud",
@@ -1160,6 +1192,14 @@
     "title": "多方块碰撞依赖"
   },
   {
+    "slug": "attributerenderinglibrary",
+    "name": "Attribute Rendering Library",
+    "id": "attributerenderinglibrary",
+    "version": "3.2.0",
+    "category": "依赖、兼容与管理工具",
+    "title": "属性渲染库"
+  },
+  {
     "slug": "butcheringseraphlevelingcompatibility",
     "name": "Butchering + Seraph Leveling Compatibility",
     "id": "butcheringseraphlevelingcompatibility",
@@ -1171,7 +1211,7 @@
     "slug": "carryonlib",
     "name": "CarryOnLib",
     "id": "carryonlib",
-    "version": "1.0.0-rc.2",
+    "version": "1.0.0",
     "category": "依赖、兼容与管理工具",
     "title": "搬运依赖库"
   },

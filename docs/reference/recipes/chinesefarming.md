@@ -32,13 +32,13 @@
 
 手持种子右键耧斗，可混装 64 粒。看向耧车即可查看余量。空手右键后扶把，放下耧脚后沿耕地向前推。每只耧脚每次落一粒，落在不能种植的位置时，种子会掉到地上。转弯或赶路前，空手 Shift + 右键抬起耧脚。
 
-两人协作
+畜力牵引
 
-手持 [handbook://item-chinesefarming:draftharness] 农用挽具右键马或鹿。把可骑乘的成年役畜牵到农具 4 格以内，持牵绳右键农具。一人骑乘控制前进，另一人空手握住扶把调整方向。若牵绳丢失，可在连接前用普通绳索右键戴有挽具的役畜。
+手持 [handbook://item-chinesefarming:draftharness] 农用挽具右键马或鹿。把可骑乘的成年役畜牵到农具 4 格以内，持牵绳右键农具。放下犁铧或耧脚，骑上役畜向前走即可翻耕或播种。也可以让另一人扶把调整方向。若牵绳丢失，可在连接前用普通绳索右键戴有挽具的役畜。
 
 卸具与收起
 
-连接前，持牵绳 Ctrl + 右键役畜可收回挽具。连接后，先松开扶把，由套挽具的人空手 Ctrl + 右键农具卸具。农具无人握持且未连接役畜时，空手 Ctrl + 右键即可收起。耧斗中的余种会掉在地上。
+连接前，持牵绳 Ctrl + 右键役畜可收回挽具。连接后，由套挽具的人空手 Ctrl + 右键农具卸具。农具无人握持且未连接役畜时，空手 Ctrl + 右键即可收起。耧斗中的余种会掉在地上。
 
 [handbook://block-chinesefarming:noria-south] 筒车
 
@@ -60,6 +60,8 @@
 
 7. 再次右键启动筒车
 
+重装时，手持桩基支架右键河床，再依次手持提水轮和接水槽右键底座，最后空手右键启动。支架自带底座，无需另备原料。
+
 以底座所在格为第 1 层，在第 4 层对准任一侧轴承的外端面接木制传动轴或转角齿轮。直齿轮要装到有实心支撑的外接传动轴上。运转时站上轮缘会被带落。
 
 顺流预留 9 格，横向 5 格，高 7 格。底座中心下方需要实心支撑，或在上游和下游各支撑至少一根桩。
@@ -74,7 +76,7 @@
 
 木渠末端前方留空，水会向下落入下一格的低处木渠。Primitive Survival 的犁沟应放在筒车出水口旁边并低一格，同高度的犁沟不会接水。停机或关闸后，犁沟水面随供水停止显示，农田已获得的湿度保留。
 
-在中心向出水口方向第 3 格、槽口下方摆放 Primitive Survival 的灌溉罐，每次可接 1 升水。接罐后停止直接浇田，满罐时也会保持分流。
+筒车出水口或木渠末端落水处可摆放水桶、Primitive Survival 灌溉罐或 Cottage Industry 的木制踩踏桶、石制踩踏槽、发酵筒仓和未密封的架放木桶。有顶盖时，请对准打开的舱口。每次最多补充 1 升。
 
 累计运转 4 小时后停机。手持一块木板右键维修。拆下重装会保留磨损。
 
@@ -82,9 +84,9 @@
 
 [handbook://block-chinesefarming:bamboocage] 镂空竹笼有 8 格。放置后右键开盖，关盖后空手 Ctrl + 右键连货收起。
 
-右键地面放下 [handbook://item-chinesefarming:wheelbarrow] 独轮车或 [handbook://item-chinesefarming:carryingpole] 竹扁担。手持箱、筐、袋、桶或罐，右键车架两侧的前后位置或扁担两端挂载。容器保留原尺寸，请在两侧留出空间。右键开箱，空手 Ctrl + 右键单独取下。带格子的容器除竹笼外，单独卸下前需清空。桶和部分模组容器只能整件搬运，空手右键即可取回。
+手持空笼右键兔子、鸡、蝴蝶等小动物或昆虫，一笼可装一只。手持装有生物的竹笼右键空旷地面放生。按原版规则，生物在笼中最多能存活两个游戏日，请留意提示中的剩余时间。蝴蝶需要在 0°C 及以上放生。
 
-空手右键车把推行，再次右键松手。空车可用 Ctrl + 右键收起。空手右键扁担中间即可整副挑起，放下时两端容器仍连在扁担上。
+右键平地放下 [handbook://item-chinesefarming:carryingpole] 竹扁担。手持箱、筐、袋、桶、罐或竹笼，右键扁担两端挂载。为两端货物留出空间。右键开箱，空手 Ctrl + 右键单独取下。装有生物的竹笼、水桶和部分模组容器只能整件搬运，空手右键即可取回。空手右键扁担中间即可整副挑起，放下时两端容器仍连在扁担上。
 
 ## 配方清单
 
@@ -100,6 +102,7 @@
 | 投入 2 | 犁壁<br><code>chinesefarming:ploughpart-mouldboard</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 3 | 犁底（犁床）<br><code>chinesefarming:ploughpart-sole</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 4 | 压鑱<br><code>chinesefarming:ploughpart-shareclamp</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：3 |
 | 投入 N | 铁钉子和垫片<br><code>game:metalnailsandstrips-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 犁床总成<br><code>chinesefarming:ploughassembly-head</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -120,6 +123,7 @@
 | 投入 2 | 犁箭<br><code>chinesefarming:ploughpart-standard</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 3 | 曲犁辕<br><code>chinesefarming:ploughpart-beam</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 4 | 犁盘<br><code>chinesefarming:ploughpart-crossbar</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：3 |
 | 投入 R | 绳索捆<br><code>game:rope</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 牵引犁架<br><code>chinesefarming:ploughassembly-drawframe</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -139,6 +143,7 @@
 | 投入 1 | 犁梢<br><code>chinesefarming:ploughpart-handle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 2 | 犁评<br><code>chinesefarming:ploughpart-regulator</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 3 | 犁建<br><code>chinesefarming:ploughpart-wedge</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：3 |
 | 产物 | 扶手调深总成<br><code>chinesefarming:ploughassembly-handlegear</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
@@ -157,6 +162,7 @@ _2H
 | 投入 1 | 犁床总成<br><code>chinesefarming:ploughassembly-head</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 2 | 牵引犁架<br><code>chinesefarming:ploughassembly-drawframe</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 3 | 扶手调深总成<br><code>chinesefarming:ploughassembly-handlegear</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：3 |
 | 投入 N | 铁钉子和垫片<br><code>game:metalnailsandstrips-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 唐代曲辕犁<br><code>chinesefarming:quyuanli</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -329,6 +335,7 @@ _2H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具；耐久消耗：3 |
 | 投入 D | 皮革<br><code>game:leather-normal-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 铁钉子和垫片<br><code>game:metalnailsandstrips-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 R | 绳索捆<br><code>game:rope</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -390,7 +397,9 @@ RDR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 O | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 产物 | 犁底（犁床）<br><code>chinesefarming:ploughpart-sole</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
@@ -406,7 +415,9 @@ OOC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 投入 O | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具；耐久消耗：3 |
 | 产物 | 压鑱<br><code>chinesefarming:ploughpart-shareclamp</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。
@@ -422,6 +433,7 @@ _K
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 投入 O | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 T | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 策额<br><code>chinesefarming:ploughpart-brace</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -439,6 +451,8 @@ OT
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 投入 O | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 T | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 犁箭<br><code>chinesefarming:ploughpart-standard</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -457,7 +471,10 @@ T_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 A | 斧头<br><code>tool-axe</code> | 未声明；按配方类型判定 | 工具；耐久消耗：6 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:log-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 产物 | 曲犁辕<br><code>chinesefarming:ploughpart-beam</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -474,7 +491,10 @@ S__
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 A | 斧头<br><code>tool-axe</code> | 未声明；按配方类型判定 | 工具；耐久消耗：6 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:log-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 产物 | 犁梢<br><code>chinesefarming:ploughpart-handle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：3。
@@ -491,6 +511,8 @@ _C
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具；耐久消耗：3 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 犁评<br><code>chinesefarming:ploughpart-regulator</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -507,6 +529,7 @@ P_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 T | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 犁建<br><code>chinesefarming:ploughpart-wedge</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -524,6 +547,8 @@ _T
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 投入 T | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 O | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 犁盘<br><code>chinesefarming:ploughpart-crossbar</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -941,6 +966,7 @@ PSP
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：6 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:log-placed-*-ud</code> | 2 | 未声明附加限制 |
 | 投入 N | 铁钉子和垫片<br><code>game:metalnailsandstrips-iron</code> | 2 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>chinesefarming:noria-south</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1005,6 +1031,7 @@ _L_
 | 投入 I | 铁耧铧<br><code>chinesefarming:seeddrillpart-ironshare</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 耧斗与拨种杆总成<br><code>chinesefarming:seeddrillpart-hopper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 F | 耧架、输种管与耧脚总成<br><code>chinesefarming:seeddrillpart-frame</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 投入 N | 铁钉子和垫片<br><code>game:metalnailsandstrips-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 汉代三脚耧车<br><code>chinesefarming:sanjiaolou</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -1022,8 +1049,10 @@ I_N
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 K | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 产物 | 耧斗与拨种杆总成<br><code>chinesefarming:seeddrillpart-hopper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -1040,8 +1069,10 @@ C_P
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 工具；耐久消耗：5 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 T | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 产物 | 耧架、输种管与耧脚总成<br><code>chinesefarming:seeddrillpart-frame</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -1171,29 +1202,9 @@ CT_
 
 </details>
 
-<details><summary>独轮车、竹扁担、镂空竹笼 · transport</summary>
+<details><summary>竹扁担、镂空竹笼 · transport</summary>
 
 **方案 1**
-
-| 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
-| --- | --- | --- | --- |
-| 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 2 | 未声明附加限制 |
-| 投入 L | 变体材料（按代码匹配）<br><code>game:log-placed-*-ud</code> | 1 | 未声明附加限制 |
-| 投入 A | 名称未汉化（见物品代码）<br><code>game:woodenaxle-ud</code> | 1 | 未声明附加限制 |
-| 投入 N | 铁钉子和垫片<br><code>game:metalnailsandstrips-iron</code> | 2 | 未声明附加限制 |
-| 产物 | 独轮车<br><code>chinesefarming:wheelbarrow</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-
-**加工条件：** 网格宽度：3；网格高度：3。
-
-**摆放步骤：** 将上表格位符号对应的材料按下列网格放置；逗号分隔行，空白或下划线表示空位。工具按配方标注保留或消耗耐久。
-
-```text
-PHP
-LAL
-PNP
-```
-
-**方案 2**
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
@@ -1210,7 +1221,7 @@ BBB
 R_R
 ```
 
-**方案 3**
+**方案 2**
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
@@ -1233,45 +1244,6 @@ BBB
 
 ```json
 [
-  {
-    "ingredientPattern": "PHP,LAL,PNP",
-    "width": 3,
-    "height": 3,
-    "ingredients": {
-      "P": {
-        "type": "item",
-        "code": "game:plank-*",
-        "quantity": 2
-      },
-      "H": {
-        "type": "item",
-        "tags": [
-          "tool-hammer"
-        ],
-        "isTool": true,
-        "toolDurabilityCost": 5
-      },
-      "L": {
-        "type": "block",
-        "code": "game:log-placed-*-ud",
-        "quantity": 1
-      },
-      "A": {
-        "type": "block",
-        "code": "game:woodenaxle-ud",
-        "quantity": 1
-      },
-      "N": {
-        "type": "item",
-        "code": "game:metalnailsandstrips-iron",
-        "quantity": 2
-      }
-    },
-    "output": {
-      "type": "item",
-      "code": "chinesefarming:wheelbarrow"
-    }
-  },
   {
     "ingredientPattern": "BBB,R_R",
     "width": 3,

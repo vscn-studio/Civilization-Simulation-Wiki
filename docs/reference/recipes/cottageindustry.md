@@ -100,7 +100,7 @@
 
 黑土
 
-向堆肥中加入 [handbook://item-powder-charcoal] 木炭粉和 [handbook://item-bonemeal] 骨粉。每 16 份堆肥、8 份木炭粉和 8 份骨粉可腐熟为 2 块 [handbook://block-soil-high-none] 黑土。也可以使用整块木炭和骨头，但需要多等 10 天。
+向堆肥中加入 [handbook://item-powder-charcoal] 木炭粉和 [handbook://item-bonemeal] 骨粉。每 16 份堆肥、8 份木炭粉和 8 份骨粉可腐熟为 2 块 [handbook://block-soil-high-none] 黑土。也可以使用整块木炭、骨头、小骨头和鱼骨，但需要多等 10 天。
 
 提示：食物残渣会引来浣熊和熊。如果野生动物让你头疼，就尽量多用褐色材料。
 
@@ -142,7 +142,7 @@
 
 环境条件
 
-只有所有开口都封住、活板门也关好时，筒仓才会发酵液体。如果筒仓敞开并接触空气，苹果酒等已发酵的液体，以及正在发酵的果汁，都会逐渐变成醋。没有屋顶，或下雨时活板门开着，筒仓还会积存雨水。
+只有所有开口都封住、活板门也关好时，筒仓才会发酵液体。如果筒仓敞开并接触空气，苹果酒等已发酵的液体，以及正在发酵的果汁，都会在 4 天后变成醋。没有屋顶，或下雨时活板门开着，筒仓还会积存雨水。
 
 使用筒仓
 
@@ -173,7 +173,7 @@
 
 装入物品
 
-沿梯子爬到顶部，瞄准仓内，按rightmouse逐个加入物品，按ctrl + rightmouse加入一整堆；也可以手持 [handbook://block-cottageindustry:sack] 麻袋按rightmouse，倒入袋中物品。直接扔进去的物品也会被收纳，还可以通过滑槽或漏斗从顶部进料。
+沿梯子爬到顶部，瞄准仓内，按rightmouse逐个加入物品，按ctrl + rightmouse加入一整堆；也可以手持 [handbook://block-cottageindustry:sack] 麻袋按rightmouse，倒入袋中物品。直接扔进去的物品也会被收纳，还可以通过滑槽或漏斗从顶部进料。扔进或滑进筒仓的麻袋会自动倒空。
 
 取出物品
 
@@ -196,17 +196,19 @@
 
 巨型风箱
 
-高式锻铁炉需要 [handbook://block-cottageindustry:highbloomerybellows-east] 巨型风箱鼓风才能达到冶炼高温。风箱长、宽、高各 3 格，紧贴炉座的侧壁或后壁安装，一个就够。将它接上 [handbook://block-cottageindustry:largewaterwheel-clean-north] 大型水车、风车或 [handbook://craftinginfo-animalpower] 畜力转杆等机械动力源。传动轴转得越快，风就越强，炉温也越高。
+高式锻铁炉需要 [handbook://block-cottageindustry:highbloomerybellows-east] 巨型风箱鼓风才能达到冶炼高温。风箱长、宽、高各 3 格，紧贴炉座的侧壁或后壁安装。将它接上 [handbook://block-cottageindustry:largewaterwheel-clean-north] 大型水车、风车或 [handbook://craftinginfo-animalpower] 畜力转杆等机械动力源。传动轴转得越快，送风量就越大，炉子升温和冶炼的速度也就越快。装一个巨型风箱就能开炉，每多装一个，送风量就会增加。
 
 装料
 
 爬上炉顶，对炉口按 rightmouse 添加炉料，按 ctrl + rightmouse 可批量添加。燃料的添加方式相同。
 
-一次只能熔炼一种材料。空手按 shift + rightmouse 即可取回材料。矿石随时可以取出，但炉火燃烧时取出的矿石会很烫。燃料则要等炉火熄灭后才能取出。开炉后仍可继续加料。
+同一炉的材料必须能炼出同一种产物。例如，铜矿石可以和铜金属粒、铜板、铜制工具头及其他铜制零件一起熔炼。凑不够一整锭的金属会以金属粒的形式出炉。铁制和钢制零件都不能和铁矿石混炼。空手按 shift + rightmouse 即可取回材料。矿石随时可以取出，但炉火燃烧时取出的矿石会很烫。燃料则要等炉火熄灭后才能取出。开炉后仍可继续加料。
+
+误投的杂物会散落在炉内，不会消失。空手对着炉口或敞开的炉门按 shift + rightmouse 即可全部拾取。
 
 开炉
 
-手持火把按 shift + rightmouse 点火。可以先烧木柴或泥炭预热，升温后再换成木炭等燃料，也可以从一开始就用木炭。应按所需温度选择燃料。没有风箱时炉火仍会消耗燃料，但无法冶炼铁等需要高温的材料。石灰是个例外，单烧泥炭就能达到烧制生石灰所需的温度。
+建议先用木柴、泥炭或褐煤预热，也可以直接开炉。手持火把按 shift + rightmouse 即可点火，也可以把点燃的火把扔进炉口。升温后可以换用木炭等燃料，也可以从头到尾都用木炭。应按所需温度选择燃料。没有风箱时炉火仍会消耗燃料，但无法冶炼铁等需要高温的材料。烧制生石灰是个例外，单用泥炭或褐煤就够热。每节炉身能装 128 份石灰，整炉石灰会同时烧成生石灰。炉温达到 900 °C 后，新加的燃料会自行点燃。
 
 敞开炉门会散热。炉子仍可工作，但升温和冶炼都会变慢，耗费更多燃料。炉体冷却也需要时间，连续使用能省下不少燃料。
 
@@ -314,7 +316,7 @@
 
 保鲜
 
-每个容器可装一整堆物品，自身在物品栏中只占一格。食物放进合适的容器后，腐败速度会比露天存放更慢。按ctrl + rightmouse可将容器直接拿进物品栏，也可以在世界中将它们堆放成方块，或放进陶罐。将这类容器放进陶罐或地窖，还能进一步提升保鲜效果，方便准备远行补给或整理地窖。
+每个容器可装一整堆物品，自身在物品栏中只占一格。食物放进合适的容器后，腐败速度会比露天存放更慢。按shift + rightmouse可将容器直接拿进物品栏，也可以在世界中将它们堆放成方块，或放进陶罐。将这类容器放进陶罐或地窖，还能进一步提升保鲜效果，方便准备远行补给或整理地窖。
 
 自动化
 
@@ -341,7 +343,7 @@
 
 排出液体
 
-在槽体侧面安装 [handbook://item-cottageindustry:spigot-copper] 龙头或 [handbook://item-cottageindustry:bung] 木塞，即可控制排液。在出液口正下方放置容器，就能接住槽内流出的液体。空手按shift + rightmouse可取出残余果泥。
+在槽体侧面安装 [handbook://item-cottageindustry:spigot-copper] 龙头或 [handbook://item-cottageindustry:bung] 木塞，即可控制排液。在出液口正下方放置容器，就能接住槽内流出的液体。发酵好的液体在敞口槽中放上 4 天就会变成醋。空手按shift + rightmouse可取出残余果泥。
 
 浸泡、染色与鞣制
 
@@ -360,7 +362,7 @@
 
 装卸
 
-手持材料按 rightmouse 可放入一件，按 ctrl + rightmouse 可放入一组。架上一次只能放一种材料，最多两整组。空手按 rightmouse 取一件，按 ctrl + rightmouse 取一组。打掉架子时，材料会全部掉落。
+手持材料按 rightmouse 可放入一件，按 ctrl + rightmouse 可放入一组。架上一次只能放一种材料，最多两整组。空手按 rightmouse 取一件，按 ctrl + rightmouse 取一组。风化开始后再加材料会使进度倒退。打掉架子时，材料会全部掉落。
 
 方块变体
 
@@ -472,6 +474,7 @@
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 F | 木柴<br><code>game:firewood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
 | 产物 | 木桶止挡<br><code>cottageindustry:barrelchock</code> | 2 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。
@@ -680,6 +683,7 @@ SN
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具；耐久消耗：2 |
 | 投入 F | 木柴<br><code>game:firewood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 木塞<br><code>cottageindustry:bung</code> | 2 | 未声明附加限制 |
 
@@ -1038,7 +1042,7 @@ P_P	C_C	CCC
 
 </details>
 
-<details><summary>名称未汉化（见物品代码）、大型木制冠齿轮 · gears</summary>
+<details><summary>名称未汉化（见物品代码）、大型木齿轮 · gears</summary>
 
 **方案 1**
 
@@ -1046,7 +1050,7 @@ P_P	C_C	CCC
 | --- | --- | --- | --- |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 A | 名称未汉化（见物品代码）<br><code>game:woodenaxle-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 A | 木制传动轴<br><code>game:woodenaxle-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>cottageindustry:lanternpinion-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -1063,7 +1067,7 @@ SPS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 G | 大型木制冠齿轮<br><code>game:largegear3</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 G | 大型木齿轮<br><code>game:largegear3</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>cottageindustry:verticalgear-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：1。
@@ -1079,7 +1083,7 @@ G
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 G | 名称未汉化（见物品代码）<br><code>cottageindustry:verticalgear-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 产物 | 大型木制冠齿轮<br><code>game:largegear3</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 产物 | 大型木齿轮<br><code>game:largegear3</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：1。
 
@@ -1160,6 +1164,7 @@ G
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 投入 F | 干草叉<br><code>cottageindustry:pitchfork</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 投入 R | 变体材料（按代码匹配）<br><code>game:rock-*</code> | 未声明；按配方类型判定 | 允许变体：['andesite', 'chalk', 'chert', 'conglomerate', 'limestone', 'claystone', 'granite', 'sandstone', 'shale', 'basalt', 'peridotite', 'phyllite', 'slate', 'bauxite'] |
 | 产物 | 变体材料（按代码匹配）<br><code>cottageindustry:staddlestone-{rock}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1311,6 +1316,7 @@ NCN	C_C	CCC
 | --- | --- | --- | --- |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:log-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 2 | 未声明附加限制 |
+| 投入 A | 斧头<br><code>tool-axe</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 产物 | 谷物筒仓支柱<br><code>cottageindustry:silostilt</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -1653,6 +1659,7 @@ GRG
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 干草捆<br><code>cottageindustry:haybale</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具；耐久消耗：1 |
 | 产物 | 干草<br><code>game:drygrass</code> | 64 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -1724,6 +1731,7 @@ BK
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具；耐久消耗：2 |
 | 投入 F | 木柴<br><code>game:firewood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 干草堆<br><code>cottageindustry:haystack</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -2388,9 +2396,10 @@ PPP
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：20 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:hub-light4way-*</code> | 未声明；按配方类型判定 | 允许变体：['iron', 'meteoriciron', 'steel'] |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:bracket-heavy-*</code> | 未声明；按配方类型判定 | 允许变体：['iron', 'meteoriciron', 'steel'] |
-| 投入 A | 名称未汉化（见物品代码）<br><code>game:woodenaxle-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 A | 木制传动轴<br><code>game:woodenaxle-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>cottageindustry:largewaterwheel-clean-north</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
@@ -2496,6 +2505,7 @@ LHL	LLL	LHL
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 P | 铁板<br><code>game:metalplate-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：20 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:debarkedlog-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 R | 变体材料（按代码匹配）<br><code>game:rock-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 压榨螺杆<br><code>cottageindustry:pressscrew</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2512,6 +2522,7 @@ _P_	LCR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 工具；耐久消耗：8 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:debarkedlog-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 压榨木块<br><code>cottageindustry:pressblock</code> | 8 | 未声明附加限制 |
 
@@ -2768,6 +2779,8 @@ PNP	PPP
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：10 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：20 |
 | 投入 R | 变体材料（按代码匹配）<br><code>game:rock-*</code> | 未声明；按配方类型判定 | 允许变体：['granite', 'andesite', 'basalt', 'limestone', 'sandstone', 'peridotite', 'chalk'] |
 | 产物 | 变体材料（按代码匹配）<br><code>cottageindustry:millstone-{rock}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -2838,6 +2851,8 @@ H__	_C_	__R
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：20 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：40 |
 | 投入 R | 变体材料（按代码匹配）<br><code>game:rock-*</code> | 未声明；按配方类型判定 | 允许变体：['granite', 'andesite', 'basalt', 'sandstone', 'peridotite'] |
 | 产物 | 变体材料（按代码匹配）<br><code>cottageindustry:millstones-{rock}-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -2853,6 +2868,8 @@ RRH	RRC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：20 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：40 |
 | 投入 R | 变体材料（按代码匹配）<br><code>game:rock-*</code> | 未声明；按配方类型判定 | 允许变体：['granite', 'andesite', 'basalt', 'sandstone', 'peridotite'] |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>cottageindustry:runnerstone-{rock}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -3068,6 +3085,7 @@ PNP	P_P	PPP
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 干草叉<br><code>cottageindustry:pitchfork</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：3。
@@ -3220,6 +3238,7 @@ FNF
 | --- | --- | --- | --- |
 | 投入 T | 亚麻线<br><code>game:flaxtwine</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:linen-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 麻袋<br><code>cottageindustry:sack</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：2。

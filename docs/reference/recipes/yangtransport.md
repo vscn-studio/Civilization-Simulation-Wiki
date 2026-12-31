@@ -2336,7 +2336,7 @@ A__
 | --- | --- | --- | --- |
 | 投入 A | 铜棒<br><code>game:rod-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 木桶<br><code>game:barrel</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 C | 名称未汉化（见物品代码）<br><code>game:windmillrotor-wood-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 木制风车轴<br><code>game:windmillrotor-wood-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 D | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>yangtransport:steamengine-primitive-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -2357,7 +2357,7 @@ _D_
 | 投入 A | 变体材料（按代码匹配）<br><code>game:metalplate-*</code> | 未声明；按配方类型判定 | 允许变体：['brass', 'tinbronze', 'bismuthbronze', 'blackbronze'] |
 | 投入 B | 锅炉<br><code>game:verticalboiler-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 阿基米德螺旋泵<br><code>game:archimedesscrew-straight</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 D | 名称未汉化（见物品代码）<br><code>game:windmillrotor-wood-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 D | 木制风车轴<br><code>game:windmillrotor-wood-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>yangtransport:steamengine-simple-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
@@ -2374,7 +2374,7 @@ ACD
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 A | 铁棒<br><code>game:rod-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 B | 名称未汉化（见物品代码）<br><code>game:windmillrotor-metal-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 B | 金属风车轴<br><code>game:windmillrotor-metal-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 C | 铁板<br><code>game:metalplate-iron</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>yangtransport:steamengine-standard-north</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 

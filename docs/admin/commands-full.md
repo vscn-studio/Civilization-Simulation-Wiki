@@ -1,7 +1,7 @@
 <!-- generated:start -->
 # 整合包指令参考
 
-本站收录了 33 个模组的聊天指令。下表按模组列出入口，点击模组名可查看共 475 条指令与具体用法，包含分列的子指令和需要兼容模组的操作。每条列出功能、权限、参数和输入示例。
+本站收录了 34 个模组的聊天指令。下表按模组列出入口，点击模组名可查看共 451 条指令与具体用法，包含分列的子指令和需要兼容模组的操作。每条列出功能、权限、参数和输入示例。
 
 在聊天框输入完整指令。以斜线开头的是服务端指令，以英文句点开头的是客户端指令。用 `/help` 和 `.help` 可查看所在世界和本机开放的命令。
 
@@ -58,7 +58,10 @@
 | [工具锻造](/mods/entries/toolsmith#commands) | <code>/setMultiPartRenderingRotation</code>、<code>/setMultiPartRenderingOffset</code>、<code>/changeToolsmithAttribute</code>、<code>/printAttributesToLog</code>、<code>/smprr</code>、<code>/smpro</code>、<code>/cta</code>、<code>/pa</code> |
 | [扩展材料](/mods/entries/em#commands) | 未收录独立指令 |
 | [拾取火把](/mods/entries/clickuptorches#commands) | 未收录独立指令 |
+| [更好的篝火](/mods/entries/betterbonfires#commands) | 未收录独立指令 |
 | [木工与树皮](/mods/entries/immersivewoodworking#commands) | 未收录独立指令 |
+| [机械蝗虫组装](/mods/entries/craftablelocusts#commands) | 未收录独立指令 |
+| [模块化床](/mods/entries/modularbeds#commands) | 未收录独立指令 |
 | [油灯放置](/mods/entries/oillampsanywhere#commands) | 未收录独立指令 |
 | [灯具](/mods/entries/candela#commands) | 未收录独立指令 |
 | [灰烬材料](/mods/entries/ashes#commands) | 未收录独立指令 |
@@ -76,7 +79,6 @@
 | [花坛](/mods/entries/flowerbeds#commands) | 未收录独立指令 |
 | [草类材料](/mods/entries/duncansgrass#commands) | 未收录独立指令 |
 | [草绳工艺](/mods/entries/grasstoropes#commands) | 未收录独立指令 |
-| [蓝图与投影](/mods/entries/buildwright#commands) | <code>.bw</code> |
 | [采石工艺](/mods/entries/stonequarryrepckfipil#commands) | 未收录独立指令 |
 | [钉子制作](/mods/entries/betternails#commands) | 未收录独立指令 |
 | [锻造改进](/mods/entries/smithingplusplus#commands) | <code>/smithingplus</code>、<code>/sp</code> |
@@ -101,6 +103,7 @@
 | [滑索与绳桥](/mods/entries/ziplines#commands) | 未收录独立指令 |
 | [爬行与潜水](/mods/entries/crawlanddive#commands) | 未收录独立指令 |
 | [玩家搬运](/mods/entries/carried#commands) | 未收录独立指令 |
+| [纸图绘制与导航](/mods/entries/immersivemapsapi#commands) | <code>.imma</code> |
 | [背负搬运](/mods/entries/carryon#commands) | <code>/carryon-reload</code>、<code>/carryon-recover</code>、<code>.carryon</code>、<code>.packadj</code> |
 | [运输交互兼容](/mods/entries/yttenhancedinteractionfiltering#commands) | 未收录独立指令 |
 | [造船](/mods/entries/shipwright#commands) | <code>/shipwright</code> |
@@ -113,7 +116,7 @@
 | --- | --- |
 | [个人成就](/mods/entries/vssamod#commands) | 未收录独立指令 |
 | [倒地系统](/mods/entries/downed#commands) | <code>/downed</code> |
-| [历史火器](/mods/entries/gunsofhistory#commands) | 未收录独立指令 |
+| [历史火器](/mods/entries/gunsofhistory#commands) | <code>.gohtune</code> |
 | [技能成长](/mods/entries/seraphleveling#commands) | <code>/trait</code> |
 | [武器锻造](/mods/entries/toolsmithweapons#commands) | 未收录独立指令 |
 | [死亡扩展](/mods/entries/dead#commands) | <code>/dead</code> |
@@ -166,7 +169,6 @@
 | --- | --- |
 | [Komet 性能监测与优化](/mods/entries/komet#commands) | <code>.komet</code> |
 | [中文换行](/mods/entries/chineselinebreak#commands) | 未收录独立指令 |
-| [光影效果](/mods/entries/sheydermod#commands) | 未收录独立指令 |
 | [字体设置](/mods/entries/fontsettings#commands) | 未收录独立指令 |
 | [实体交互改进](/mods/entries/betterentityinteraction#commands) | 未收录独立指令 |
 | [实操教学包](/mods/entries/seraphguidepackage#commands) | 未收录独立指令 |
@@ -176,7 +178,9 @@
 | [整合包汉化](/mods/entries/vscnlangpack#commands) | 未收录独立指令 |
 | [新手引导](/mods/entries/seraphguide#commands) | 未收录独立指令 |
 | [时钟显示补丁](/mods/entries/hudclockpatch#commands) | 未收录独立指令 |
+| [服装与盔甲闪烁修复](/mods/entries/clothingzfightfix#commands) | 未收录独立指令 |
 | [汉化更新](/mods/entries/vscnlangpackupdater#commands) | 未收录独立指令 |
+| [烹饪助手](/mods/entries/cookui#commands) | 未收录独立指令 |
 | [状态图标](/mods/entries/seraphstatushud#commands) | 未收录独立指令 |
 | [精确拾取](/mods/entries/precisepickedup#commands) | 未收录独立指令 |
 | [自动保存提示](/mods/entries/autosaveindicator#commands) | 未收录独立指令 |
@@ -194,6 +198,7 @@
 | [图形界面库](/mods/entries/vsimgui#commands) | 未收录独立指令 |
 | [地形采样工具](/mods/entries/algernonsterrainsampler#commands) | <code>/terrainsampler</code> |
 | [多方块碰撞依赖](/mods/entries/collisionflowfields#commands) | 未收录独立指令 |
+| [属性渲染库](/mods/entries/attributerenderinglibrary#commands) | 未收录独立指令 |
 | [屠宰与技能兼容](/mods/entries/butcheringseraphlevelingcompatibility#commands) | 未收录独立指令 |
 | [搬运依赖库](/mods/entries/carryonlib#commands) | 未收录独立指令 |
 | [游戏内模组管理](/mods/entries/integratedmodmanager#commands) | 未收录独立指令 |

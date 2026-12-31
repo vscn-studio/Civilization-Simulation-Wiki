@@ -31,6 +31,17 @@
     "dependencies": {}
   },
   {
+    "slug": "attributerenderinglibrary",
+    "name": "Attribute Rendering Library",
+    "id": "attributerenderinglibrary",
+    "version": "3.2.0",
+    "file": "AttributeRenderingLibrary-v3.2.0 (1).zip",
+    "side": "未单独声明",
+    "dependencies": {
+      "game": "1.22.0"
+    }
+  },
+  {
     "slug": "autosaveindicator",
     "name": "Autosave Indicator",
     "id": "autosaveindicator",
@@ -70,6 +81,18 @@
     "side": "未单独声明",
     "dependencies": {
       "game": "1.22.0"
+    }
+  },
+  {
+    "slug": "betterbonfires",
+    "name": "Better Bonfires",
+    "id": "betterbonfires",
+    "version": "1.0.1",
+    "file": "betterbonfires-1.0.1.zip",
+    "side": "通用",
+    "dependencies": {
+      "game": "1.22.7",
+      "survival": "1.22.7"
     }
   },
   {
@@ -116,17 +139,6 @@
     "side": "未单独声明",
     "dependencies": {
       "game": ""
-    }
-  },
-  {
-    "slug": "buildwright",
-    "name": "Buildwright",
-    "id": "buildwright",
-    "version": "1.0.11",
-    "file": "buildwright-1.0.11.zip",
-    "side": "客户端",
-    "dependencies": {
-      "game": "1.22.0"
     }
   },
   {
@@ -179,20 +191,20 @@
     "slug": "carryon",
     "name": "Carry On",
     "id": "carryon",
-    "version": "2.0.0-rc.2",
-    "file": "CarryOn-1.22.0_v2.0.0-rc.2.zip",
+    "version": "2.0.0",
+    "file": "CarryOn-1.22.0_v2.0.0.zip",
     "side": "未单独声明",
     "dependencies": {
       "game": "1.22.0",
-      "carryonlib": "1.0.0-rc.2"
+      "carryonlib": "1.0.0"
     }
   },
   {
     "slug": "carryonlib",
     "name": "CarryOnLib",
     "id": "carryonlib",
-    "version": "1.0.0-rc.2",
-    "file": "CarryOnLib-1.22.0_v1.0.0-rc.2.zip",
+    "version": "1.0.0",
+    "file": "CarryOnLib-1.22.0_v1.0.0.zip",
     "side": "未单独声明",
     "dependencies": {
       "game": "1.22.0"
@@ -246,8 +258,8 @@
     "slug": "chinesefarming",
     "name": "中国农耕",
     "id": "chinesefarming",
-    "version": "1.0.4",
-    "file": "chinesefarming-1.0.4.zip",
+    "version": "1.0.7",
+    "file": "chinesefarming-1.0.7.zip",
     "side": "通用",
     "dependencies": {
       "game": "1.22.7",
@@ -303,6 +315,17 @@
     "dependencies": {}
   },
   {
+    "slug": "clothingzfightfix",
+    "name": "Clothing Z-Fight Fix",
+    "id": "clothingzfightfix",
+    "version": "1.0.1",
+    "file": "clothingzfightfix_1.0.1.zip",
+    "side": "通用",
+    "dependencies": {
+      "game": "1.22.0"
+    }
+  },
+  {
     "slug": "collisionflowfields",
     "name": "Collision Flow Fields",
     "id": "collisionflowfields",
@@ -335,11 +358,31 @@
     }
   },
   {
+    "slug": "cookui",
+    "name": "Cook UI",
+    "id": "cookui",
+    "version": "0.0.9",
+    "file": "cookui_0.0.9.zip",
+    "side": "客户端",
+    "dependencies": {
+      "game": "1.22.0"
+    }
+  },
+  {
     "slug": "cottageindustry",
     "name": "Cottage Industry",
     "id": "cottageindustry",
-    "version": "1.4.3",
-    "file": "cottageindustry_1.4.3.zip",
+    "version": "1.4.4",
+    "file": "cottageindustry_1.4.4.zip",
+    "side": "通用",
+    "dependencies": {}
+  },
+  {
+    "slug": "craftablelocusts",
+    "name": "Craftable Locusts",
+    "id": "craftablelocusts",
+    "version": "2.5.0",
+    "file": "craftablelocusts.zip",
     "side": "通用",
     "dependencies": {}
   },
@@ -611,8 +654,8 @@
     "slug": "gunsofhistory",
     "name": "Guns of History",
     "id": "gunsofhistory",
-    "version": "1.1.0",
-    "file": "gunsofhistory_1.1.0.zip",
+    "version": "2.0.0",
+    "file": "gunsofhistory_2.0.0.zip",
     "side": "通用",
     "dependencies": {
       "game": "1.22.0"
@@ -707,6 +750,18 @@
     "side": "通用",
     "dependencies": {
       "game": "1.22.7"
+    }
+  },
+  {
+    "slug": "immersivemapsapi",
+    "name": "Immersive Maps API",
+    "id": "immersivemapsapi",
+    "version": "1.0.0",
+    "file": "immersivemapsapi_1.0.0.zip",
+    "side": "通用",
+    "dependencies": {
+      "game": "1.22.7",
+      "immersivemaps": "1.2.1"
     }
   },
   {
@@ -832,6 +887,19 @@
     "dependencies": {
       "game": "1.22.0",
       "survival": "1.22.0"
+    }
+  },
+  {
+    "slug": "modularbeds",
+    "name": "Modular Beds",
+    "id": "modularbeds",
+    "version": "0.7.0",
+    "file": "ModularBeds_0.7.0.zip",
+    "side": "通用",
+    "dependencies": {
+      "game": "1.22.7",
+      "survival": "1.22.7",
+      "attributerenderinglibrary": "3.2.0"
     }
   },
   {
@@ -1040,8 +1108,8 @@
     "slug": "seasonalflowers",
     "name": "Seasonal Flowers",
     "id": "seasonalflowers",
-    "version": "2.0.2",
-    "file": "Seasonal Flowers-2.0.2.zip",
+    "version": "2.1.0",
+    "file": "seasonalflowers_2.1.0.zip",
     "side": "未单独声明",
     "dependencies": {}
   },
@@ -1061,8 +1129,8 @@
     "slug": "seraphguide",
     "name": "Seraph Survival Guide",
     "id": "seraphguide",
-    "version": "1.0.6",
-    "file": "seraphguide-1.0.6.zip",
+    "version": "1.0.7",
+    "file": "seraphguide-1.0.7.zip",
     "side": "通用",
     "dependencies": {
       "game": "1.22.7",
@@ -1073,11 +1141,11 @@
     "slug": "seraphguidepackage",
     "name": "Seraph Survival Guide Package",
     "id": "seraphguidepackage",
-    "version": "1.0.6",
-    "file": "seraphguidepackage-1.0.6.zip",
+    "version": "1.0.7",
+    "file": "seraphguidepackage-1.0.7.zip",
     "side": "通用",
     "dependencies": {
-      "seraphguide": "1.0.6"
+      "seraphguide": "1.0.7"
     }
   },
   {
@@ -1098,17 +1166,6 @@
     "version": "3.0.0",
     "file": "serverbridge.zip",
     "side": "服务端",
-    "dependencies": {
-      "game": "1.22.0"
-    }
-  },
-  {
-    "slug": "sheydermod",
-    "name": "SheyderMod",
-    "id": "sheydermod",
-    "version": "2.1.1",
-    "file": "SheyderMod 2.1.1.zip",
-    "side": "客户端",
     "dependencies": {
       "game": "1.22.0"
     }
@@ -1298,8 +1355,8 @@
     "slug": "tranqarrows",
     "name": "Tranq Arrows",
     "id": "tranqarrows",
-    "version": "1.0.1",
-    "file": "TranqArrows_1.0.1.zip",
+    "version": "1.0.3",
+    "file": "TranqArrows_1.0.3.zip",
     "side": "通用",
     "dependencies": {
       "game": "1.22.0",
@@ -1399,6 +1456,15 @@
     }
   },
   {
+    "slug": "vscnlangpack",
+    "name": "中文社区汉化包",
+    "id": "vscnlangpack",
+    "version": "26.12.29",
+    "file": "vscnlangpack-26.12.29.zip",
+    "side": "客户端",
+    "dependencies": {}
+  },
+  {
     "slug": "vsdirector",
     "name": "VS Director",
     "id": "vsdirector",
@@ -1432,21 +1498,21 @@
   },
   {
     "slug": "vssamod",
-    "name": "炽天使：成就",
+    "name": "Seraph Achievements",
     "id": "vssamod",
-    "version": "26.12.2",
-    "file": "vssamod-26.12.2.zip",
+    "version": "26.12.10",
+    "file": "vssamod-26.12.10.zip",
     "side": "通用",
     "dependencies": {
-      "game": "1.22.7"
+      "game": "1.22.3"
     }
   },
   {
     "slug": "vsscpmod",
     "name": "Seraph Civilization Patches",
     "id": "vsscpmod",
-    "version": "1.0.18",
-    "file": "vsscpmod_1.0.18.zip",
+    "version": "1.0.24",
+    "file": "vsscpmod_1.0.24.zip",
     "side": "通用",
     "dependencies": {
       "game": "1.22.3"
@@ -1456,8 +1522,8 @@
     "slug": "vsscsmod",
     "name": "Seraph Civilization Simulation",
     "id": "vsscsmod",
-    "version": "1.0.12",
-    "file": "vsscsmod_1.0.12.zip",
+    "version": "1.0.13",
+    "file": "vsscsmod_1.0.13.zip",
     "side": "通用",
     "dependencies": {
       "game": "1.22.3"
@@ -1467,8 +1533,8 @@
     "slug": "vsslssmod",
     "name": "Seraph A Living Survival Simulation",
     "id": "vsslssmod",
-    "version": "1.0.33",
-    "file": "vsslssmod-1.0.33.zip",
+    "version": "1.0.44",
+    "file": "vsslssmod-1.0.44.zip",
     "side": "通用",
     "dependencies": {
       "game": "1.22.0"
@@ -1478,8 +1544,8 @@
     "slug": "vssttmod",
     "name": "炽天使：科技树",
     "id": "vssttmod",
-    "version": "26.12.1",
-    "file": "vssttmod-26.12.1.zip",
+    "version": "26.12.0",
+    "file": "vssttmod-26.12.0.zip",
     "side": "通用",
     "dependencies": {
       "game": "1.22.0"
@@ -1583,20 +1649,11 @@
     }
   },
   {
-    "slug": "vscnlangpack",
-    "name": "中文社区汉化包",
-    "id": "vscnlangpack",
-    "version": "26.12.23",
-    "file": "中文社区汉化包-26.12.23.zip",
-    "side": "客户端",
-    "dependencies": {}
-  },
-  {
     "slug": "vscnlangpackupdater",
     "name": "中文社区汉化包更新器",
     "id": "vscnlangpackupdater",
-    "version": "26.12.23",
-    "file": "中文社区汉化包更新器-26.12.23.zip",
+    "version": "26.12.29",
+    "file": "中文社区汉化包更新器-26.12.29.zip",
     "side": "客户端",
     "dependencies": {
       "game": "1.22.0"

@@ -12,6 +12,40 @@ def display_name(code,domain,langs,kind='item'):
         if value and re.search('[\u4e00-\u9fff]',value): return re.sub('<[^>]*>','',value)
     return '变体材料（按代码匹配）' if '*' in code or '{' in code else '名称未汉化（见物品代码）'
 
+def bed_disassembly(data, langs):
+    """Combine the wood and metal variants only when every pair has the same yield per frame."""
+    frames = {'bed': '普通单人', 'slattedbed': '板条单人', 'sturdybed': '加固单人',
+              'doublebed': '普通双人', 'doubleslattedbed': '板条双人', 'doublesturdybed': '加固双人'}
+    woods, metals, yields, variants = {}, {}, {}, set()
+    for recipe in data:
+        frame, saw = (recipe['ingredients'][k] for k in ('F', 'A'))
+        attrs = frame['attributes']['types']
+        wood, metal = attrs['wood'], attrs['metal']
+        planks, nails = recipe['output'], frame['returnedStack']
+        code = frame['code']
+        counts = (planks['quantity'], nails['quantity'])
+        if not (recipe.get('shapeless') and frame['quantity'] == 1 and '-bare-' in code
+                and saw['tags'] == ['tool-saw'] and saw['toolDurabilityCost'] == 1
+                and planks['code'] == 'game:plank-'+wood and nails['code'] == 'game:metalnailsandstrips-'+metal
+                and yields.setdefault(code, counts) == counts):
+            raise ValueError('Review the bed disassembly rules before grouping variants')
+        woods[wood] = display_name(planks['code'], 'game', langs)
+        metals[metal] = display_name(nails['code'], 'game', langs)
+        variants.add((code, wood, metal))
+    if len(variants) != len(data) or len(variants) != len(woods)*len(metals)*len(yields):
+        raise ValueError('Incomplete or duplicate bed disassembly variants')
+
+    out = [f'共 {len(data)} 种组合。把空床架与锯（<code>tool-saw</code>）放入制作格，位置不限。每次消耗 1 点锯耐久，木板与钉子组件保留原来的材质。', '',
+           '| 床架 | 投入 1 件 | 返还木板 | 返还钉子组件 |', '| --- | --- | ---: | ---: |']
+    for code, (planks, nails) in yields.items():
+        name = frames[code.split(':')[1].split('-')[0]]
+        out.append(f'| {name} | <code>{safe(code)}</code> | {planks} | {nails} |')
+    for title, names in [('木板', woods), ('钉子组件', metals)]:
+        labels = [safe(name) if not name.startswith('名称未汉化') else safe(code) for code, name in names.items()]
+        out += ['', f'**{title}（{len(labels)} 种）**　'+'、'.join(labels)+'。']
+    return out+['']
+
+
 def recipe_summary(data,domain,langs):
     out=[]
     recipes=data if isinstance(data,list) else [data]
@@ -24,8 +58,15 @@ def recipe_summary(data,domain,langs):
             if isinstance(obj,list):
                 for j,v in enumerate(obj): collect(v,f'{label} {j+1}')
             elif isinstance(obj,dict):
-                if 'code' in obj:
-                    code=obj['code']; name=display_name(code,domain,langs,obj.get('type','item'))
+                if 'code' in obj or obj.get('tags'):
+                    if 'code' in obj:
+                        code=obj['code']; name=display_name(code,domain,langs,obj.get('type','item'))
+                    else:
+                        tags = obj['tags']
+                        code = ', '.join(tags) if isinstance(tags, list) else tags
+                        name = {'tool-saw':'锯', 'tool-knife':'刀', 'tool-hammer':'锤', 'tool-chisel':'凿子',
+                                'tool-axe':'斧头', 'tool-shears':'剪刀', 'tool-solderingiron':'烙铁',
+                                'tool-trimming':'修剪工具', 'flux':'助熔剂', 'bark-fiber':'树皮纤维'}.get(code, '按标签匹配')
                     quantity=obj.get('quantity',obj.get('stacksize',obj.get('stackSize','未声明；按配方类型判定')))
                     if 'litres' in obj: quantity=f'{obj["litres"]} 升'
                     notes=[]

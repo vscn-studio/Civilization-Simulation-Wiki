@@ -132,6 +132,7 @@
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 C | 变体材料（按代码匹配）<br><code>ancienttools:leather-normal-{color}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
 
@@ -147,6 +148,7 @@ KC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 C | 名称未汉化（见物品代码）<br><code>ancienttools:buckskin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-atleather</code> | 2 | 未声明附加限制 |
 
@@ -571,6 +573,7 @@ P_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 C | 变体材料（按代码匹配）<br><code>tailorsdelight:cloth-{color}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
 
@@ -638,6 +641,7 @@ KC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 L | 名称未汉化（见物品代码）<br><code>tailorsdelight:leather-darkblue</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
@@ -653,6 +657,7 @@ KL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 L | 名称未汉化（见物品代码）<br><code>tailorsdelight:leather-darkbrown</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
@@ -668,6 +673,7 @@ KL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 L | 名称未汉化（见物品代码）<br><code>tailorsdelight:leather-darkgreen</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
@@ -683,6 +689,7 @@ KL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 L | 名称未汉化（见物品代码）<br><code>tailorsdelight:leather-darkred</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
@@ -698,6 +705,7 @@ KL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 L | 名称未汉化（见物品代码）<br><code>tailorsdelight:leather-nadiyan</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
@@ -880,6 +888,7 @@ KL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 C | 变体材料（按代码匹配）<br><code>wool:cloth-wool-{color}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 羊毛布条<br><code>toolsmith:fabricstrips-wool</code> | 2 | 未声明附加限制 |
 
@@ -958,6 +967,7 @@ KC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 S | 砂纸<br><code>toolsmith:sandpaper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 W | 变体材料（按代码匹配）<br><code>*:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 专业工具手柄<br><code>toolsmith:carpentedhandle</code> | 1 | 未声明附加限制 |
@@ -1014,6 +1024,7 @@ W_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 W | 木柴<br><code>game:firewood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 粗糙的工具手柄<br><code>toolsmith:crudehandle</code> | 1 | 未声明附加限制 |
 
@@ -1067,6 +1078,7 @@ W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 C | 变体材料（按代码匹配）<br><code>game:cloth-{color}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
 
@@ -1082,6 +1094,7 @@ KC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 C | 变体材料（按代码匹配）<br><code>game:linen-*-down</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 布条<br><code>toolsmith:fabricstrips-cloth</code> | 2 | 未声明附加限制 |
 
@@ -1186,6 +1199,7 @@ KC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:leather-normal-{color}</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 皮革条<br><code>toolsmith:fabricstrips-leather</code> | 2 | 未声明附加限制 |
 
@@ -1260,6 +1274,7 @@ KL
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 R | 小型生皮<br><code>game:hide-raw-small</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生皮条<br><code>toolsmith:fabricstrips-rawhide</code> | 2 | 未声明附加限制 |
 
@@ -1275,6 +1290,7 @@ KR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 R | 中型生皮<br><code>game:hide-raw-medium</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生皮条<br><code>toolsmith:fabricstrips-rawhide</code> | 4 | 未声明附加限制 |
 
@@ -1290,6 +1306,7 @@ KR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 R | 大型生皮<br><code>game:hide-raw-large</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生皮条<br><code>toolsmith:fabricstrips-rawhide</code> | 6 | 未声明附加限制 |
 
@@ -1305,6 +1322,7 @@ KR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 R | 巨型生皮<br><code>game:hide-raw-huge</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 生皮条<br><code>toolsmith:fabricstrips-rawhide</code> | 10 | 未声明附加限制 |
 
@@ -1424,6 +1442,7 @@ KR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 S | 坚固皮革<br><code>game:leather-sturdy-plain</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 坚固皮革条<br><code>toolsmith:fabricstrips-sturdy</code> | 2 | 未声明附加限制 |
 
@@ -1538,6 +1557,7 @@ Q_Q
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 W | 变体材料（按代码匹配）<br><code>*:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 雕刻工具手柄<br><code>toolsmith:handle</code> | 1 | 未声明附加限制 |
 
@@ -1591,6 +1611,7 @@ W
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 H | 粗糙的工具手柄<br><code>toolsmith:crudehandle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 木棍<br><code>game:stick</code> | 1 | 未声明附加限制 |
 
@@ -1606,6 +1627,7 @@ KH
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 H | 雕刻工具手柄<br><code>toolsmith:handle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 木柴<br><code>game:firewood</code> | 1 | 未声明附加限制 |
 
@@ -1621,6 +1643,7 @@ KH
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 H | 专业工具手柄<br><code>toolsmith:carpentedhandle</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 木柴<br><code>game:firewood</code> | 1 | 未声明附加限制 |
 
@@ -1884,6 +1907,7 @@ P_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 P | 变体材料（按代码匹配）<br><code>*:plank-*</code> | 3 | 未声明附加限制 |
 | 投入 Q | 变体材料（按代码匹配）<br><code>*:plank-*</code> | 2 | 未声明附加限制 |
 | 产物 | 工作台<br><code>toolsmith:workbench-north</code> | 1 | 未声明附加限制 |

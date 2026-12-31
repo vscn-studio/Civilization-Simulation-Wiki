@@ -27,7 +27,6 @@
 | <code>/TemporalAmuletTeleport</code> | boolean | <code>true</code> | 限制时空齿轮护符的传送功能。 |
 | <code>/TemporalWinterSkip</code> | boolean | <code>true</code> | 限制通过时空功能跳过冬季。 |
 | <code>/EquusRevival</code> | boolean | <code>true</code> | 限制 Equus 的复活功能。 |
-| <code>/ImmersiveTemporalMaps</code> | boolean | <code>true</code> | 限制 Immersive Maps 的时空地图。 |
 | <code>/TemporalTemperatureForecaster</code> | boolean | <code>true</code> | 限制时空温度预测仪。 |
 | <code>/ScribeClockmakerNotebookRecipe</code> | boolean | <code>true</code> | 移除 Scribe 钟表匠笔记的合成配方。 当前包未安装 Scribe。 |
 | <code>/VinconomyCatalogRecipe</code> | boolean | <code>true</code> | 移除 Vinconomy 目录的合成配方。 |
@@ -39,7 +38,7 @@
 
 ## SeraphCivilizationSimulation.json
 
-在管理员界面修改或编辑主文件，执行 /vsscsmod reload config。用 /vsscsmod tribe solo status 核对单人建部落开关。
+在管理员界面修改或编辑主文件，执行 /vsscsmod reload config。用 /vsscsmod tribe solo status 核对单人建部落开关。ModPolicy 中的 ID 是准入规则，实际安装情况请查[模组清单](/mods/)。
 
 [SeraphCivilizationSimulation.json](/reference/configs/d2628d9448f0)
 
@@ -194,7 +193,6 @@
 | <code>/HideCoordinates</code> | boolean | <code>true</code> | 隐藏坐标显示。 |
 | <code>/HideDebugInfo</code> | boolean | <code>true</code> | 隐藏受限的调试信息。 |
 | <code>/BlockInformationCommands</code> | boolean | <code>true</code> | 阻止可能泄露受限信息的查询指令。 |
-| <code>/HideImmersiveMapsCoordinateUi</code> | boolean | <code>true</code> | 隐藏沉浸地图显示坐标的界面。 |
 | <code>/RedactCoordinateNotifications</code> | boolean | <code>true</code> | 在通知里遮盖可能泄露位置的坐标。 |
 
 ## vsslssmod.Server.json

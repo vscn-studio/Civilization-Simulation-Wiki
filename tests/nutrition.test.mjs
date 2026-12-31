@@ -57,3 +57,20 @@ test('中文多词、大小写物品代码与完整CSV导出',()=>{
   const csv=csvText(rows.slice(0,37),{basis:'100',quantity:1})
   assert.equal(csv.split('\r\n').length,38);assert(csv.includes('维生素 C'));assert(csv.includes('每100克'))
 })
+test('只给最终成品的微量营养加成，食材、热量和电解质不叠加',()=>{
+  for (const [code,percent] of [['game:cheese-blue-1slice',10],['game:cheese-cheddar-4slice',8],
+    ['pemmican:mushroompatebar',8],['pemmican:pemmican-cooked',5],['pemmican:pemmican-salt',5]]) {
+    const row=find(code), eaten=displayedDose(row), ingredient=displayedDose(row,{process:'cooked'})
+    assert(row.dose.values.calciumMg>0)
+    near(eaten.values.calciumMg,row.dose.values.calciumMg*(1+percent/100))
+    near(ingredient.values.calciumMg,row.cookedDose.values.calciumMg)
+    for (const key of ['energy','electrolytes','fat']) near(eaten.values[key],row.dose.values[key])
+  }
+  const crust=find('game:dough-spelt'), apple=find('game:fruit-redapple')
+  const pie=level=>pieDose(crust,Array(4).fill(apple),true,level)
+  const baked=pie(2), charred=pie(3)
+  near(baked.values.vitaminCMg,charred.values.vitaminCMg*1.05)
+  near(baked.values.energy,charred.values.energy)
+  const slice=rows.find(r=>r.id===`pie:${crust.code}:${apple.code}:1:baked`)
+  near(displayedDose(slice).values.vitaminCMg,baked.values.vitaminCMg/4)
+})

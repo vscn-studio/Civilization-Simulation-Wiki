@@ -55,7 +55,7 @@
 | --- | --- | --- | --- |
 | 基础代谢 | kcal/h | kcal/游戏小时表示维持身体的基础耗能需求，静止也存在；身体状态和代谢负荷会影响它。食物消化后供能。休息不会将基础需求关掉；不要把这个速率当作已储存热量。 | <details><summary>标识与计算</summary>标识：<code>energybasal</code><br><code>s.HasEnergySnapshot ? s.EnergyBasalKcalPerGameHour : null</code></details> |
 | 寒冷产热 | kcal/h | kcal/游戏小时表示额外御寒需求，冷暴露与发抖使其增加。避风雨、干燥保暖和合适热源可降低。持续高值会更快消耗燃料，储能不足时更难保温；温暖时为零正常。 | <details><summary>标识与计算</summary>标识：<code>energycold</code><br><code>s.HasEnergySnapshot ? s.EnergyColdKcalPerGameHour : null</code></details> |
-| 活动消耗 | kcal/h | kcal/游戏小时表示走跑、工具、攻击等活动需求。强活动提高，停止活动后下降；间歇操作按窗口平均。高值消耗燃料并增加活动负担，不能用反复点按避免实际劳动费用；坐姿手工可减轻部分费用。 | <details><summary>标识与计算</summary>标识：<code>energyactivity</code><br><code>s.HasEnergySnapshot ? s.EnergyActivityKcalPerGameHour : null</code></details> |
+| 活动消耗 | kcal/h | kcal/游戏小时表示走跑、攀爬、工具、攻击等活动需求。脂肪超过 30 kg 后，身体需要承担额外重量，额外活动耗能由脂肪供给。强活动提高，停止活动后下降；间歇操作按窗口平均。高值消耗燃料并增加活动负担，不能用反复点按避免实际劳动费用；坐姿手工可减轻部分费用。 | <details><summary>标识与计算</summary>标识：<code>energyactivity</code><br><code>s.HasEnergySnapshot ? s.EnergyActivityKcalPerGameHour : null</code></details> |
 | 修复 | kcal/h | kcal/游戏小时表示恢复过程的能量需求。伤口修复、造血等需要资源，恢复工作减少后速率降低。高值不一定是坏事；结合伤势改善、实际储能与蛋白补给判断。缺资源时低速也可能表示恢复受限。 | <details><summary>标识与计算</summary>标识：<code>energyrecovery</code><br><code>s.HasEnergySnapshot ? s.EnergyRecoveryKcalPerGameHour : null</code></details> |
 | 总需求 | kcal/h | kcal/游戏小时为基础、御寒、活动和恢复的合计需求，悬浮显示实际燃料来源。需求不是已支付热量，也不是进食量。通过休息和改善冷暴露减少，靠消化吸收补充燃料；看糖原、脂肪趋势判断是否入不敷出。 | <details><summary>标识与计算</summary>标识：<code>energytotal</code><br><code>s.HasEnergySnapshot ? s.EnergyTotalKcalPerGameHour : null</code></details> |
 
@@ -64,13 +64,13 @@
 | 属性 | 单位 | 含义与读法 | 技术说明 |
 | --- | --- | --- | --- |
 | 意识 | % | 相对意识能力，低值会限制动作与闪避。头伤、循环不足、缺氧、气体、酒精、镇静和血液废物等会降低；肾上腺素可短时提高。按悬浮原因处理，优先脱离危险、止血和恢复呼吸，不能靠冲刺提神替代治疗。 | <details><summary>标识与计算</summary>标识：<code>consciousness</code><br><code>(f.Consciousness) * 100</code></details> |
-| 移动 | % | 悬停查看生理能力和其他模组的加成。腿伤、疲劳、缺水、异常体温、肠道过满和脂肪过多等限制中，只有最强的一项决定移动上限。脂肪超过 30 kg 后，每多 1 kg，上限降低 5 个百分点，最低为 25%。糖原耗尽时再乘以 0.85，吃富含碳水的食物可补充糖原。肌肉量过低、B 族维生素缺乏会进一步减速，肾上腺素可短时提速。 | <details><summary>标识与计算</summary>标识：<code>mobility</code><br><code>combined * 100</code></details> |
+| 移动 | % | 悬停查看生理能力和其他模组的加成。腿伤、疲劳、缺水、异常体温、肠道过满和脂肪过多等限制中，只有最强的一项决定移动上限。脂肪超过 30 kg 后，每多 1 kg，上限降低 2 个百分点，最低为 60%。糖原耗尽时再乘以 0.85，吃富含碳水的食物可补充糖原。肌肉量过低、B 族维生素缺乏会进一步减速，肾上腺素可短时提速。 | <details><summary>标识与计算</summary>标识：<code>mobility</code><br><code>(NativeStatInputs.Multiplier(s.Player.Entity, "行走速度属性")) * 100</code></details> |
 | 呼吸 | % | 相对呼吸能力，低值影响耐受与氧气恢复。胸部损伤、呼吸道疾病、烟雾及气体负荷会降低。离开烟雾、恢复可呼吸空气并休息，伤病需要时间恢复；空气污染降到零不代表体内剂量已消失。 | <details><summary>标识与计算</summary>标识：<code>respiratory</code><br><code>(f.RespiratoryCapacity) * 100</code></details> |
 | 泵血 | % | 相对循环能力，支撑行动耐受、造血、过滤及乳酸清除。低血量、脱水和躯干损伤使其降低。先止血，再补水与恢复伤势；心率高不代表循环能力高。 | <details><summary>标识与计算</summary>标识：<code>circulation</code><br><code>(f.Circulation) * 100</code></details> |
 | 食物消化 | % | 食物消化倍率；缺水、腹部损伤、肠病、胃部温度损伤、危险体温和能量不足可降低。补水、调温并处理病因有助恢复。吸水有独立路径，不随严重脱水造成的食物消化降至 15%，睡眠也不把吸水降至 35%；腹伤和肠病仍可减慢吸水。 | <details><summary>标识与计算</summary>标识：<code>digestion</code><br><code>(f.Digestion) * 100</code></details> |
 | 免疫 | % | 有效免疫效率，与免疫系统窗口的有效值相同。免疫储备、微量营养支持、躯干损伤和毒性共同决定；低值提高易感性并拖慢病程恢复。改善营养、睡眠、体温和伤势可逐渐恢复；高值不等于绝对不会感染。 | <details><summary>标识与计算</summary>标识：<code>immunity</code><br><code>(f.Immunity) * 100</code></details> |
 | 操作 | % | 相对手部操作能力，手臂或手部损伤、严重肌肉不足、疲劳和意识等工作限制会降低。实际攻击、挖掘、拉弓还各有动作门槛；严重伤势可禁用。停工恢复耐力和疲劳，护理对应部位并补给，查看具体受限原因。 | <details><summary>标识与计算</summary>标识：<code>manipulation</code><br><code>(f.Manipulation) * 100</code></details> |
-| 跳跃能力 | % | 实际起跳速度倍率；受腿部功能、冷却与是否允许跳跃影响。不要把语言资源中旧的“跳跃增加乳酸”描述代替当前体力系统实现。 | <details><summary>标识与计算</summary>标识：<code>jump</code><br><code>jumpValue * 100</code></details> |
+| 跳跃能力 | % | 实际起跳速度倍率；受腿部功能、冷却与是否允许跳跃影响。不要把语言资源中旧的“跳跃增加乳酸”描述代替当前体力系统实现。 | <details><summary>标识与计算</summary>标识：<code>jump</code><br><code>(NativeInjuryActionBridge.AppliedJumpMultiplier(f.Jump, JumpAllowed(s))) * 100</code></details> |
 | 滤血 | % | 与血液窗口的过滤能力为同一功能百分比。失血、缺水和躯干损伤降低它，止血、补水和修复可恢复。实际清除量还受待滤废物与肠道空间限制；高能力不等于每小时必定排出固定量。 | <details><summary>标识与计算</summary>标识：<code>filtration</code><br><code>(f.Filtration) * 100</code></details> |
 | 闪避 | % | 基础闪避概率，仅适用于支持闪避的战斗命中。意识与供能不足降低，肾上腺素暂时提高；睡眠、K 休息或不自主完全闭眼时为零。睁眼、恢复意识与燃料可恢复；高睡压本身不直接扣此概率。 | <details><summary>标识与计算</summary>标识：<code>dodge</code><br><code>(eyesClosed ? 0 : f.Dodge) * 100</code></details> |
 | 正面闪避 | % | 面对攻击者时的闪避概率，通常高于基础值和背后值。完全闭眼为零，意识和供能条件仍生效。转身面向威胁有帮助，但闪避不保证成功，也不能抵消火焰、寒冷等持续环境伤害。 | <details><summary>标识与计算</summary>标识：<code>dodgefront</code><br><code>(eyesClosed ? 0 : CombatFunctions.FacingDodge(f.Dodge, 1)) * 100</code></details> |
@@ -118,7 +118,7 @@
 | 环境温度 | °C | 当前位置空气温度，受天气、季节和局部环境影响；它不是核心体温。低温增加散热与御寒需求，高温会妨碍散热。通过转移地点、避风雨、遮阳或调整热源改善暴露，再观察核心温度趋势。 | <details><summary>标识与计算</summary>标识：<code>airtemp</code><br><code>s.Environment?.AirTemperatureC</code></details> |
 | 湿度 | % | 空气相对湿度，不是衣服湿度。高湿会降低蒸发散热效率，低湿有利蒸发但仍消耗体水。热天高湿时降低劳动、寻找较凉环境并补水；寒冷中不要把弄湿衣服当作安全通风办法。 | <details><summary>标识与计算</summary>标识：<code>humidity</code><br><code>s.Environment?.RelativeHumidity * 100</code></details> |
 | 风速 | m/s | m/s 表示当前位置风速。风可加强皮肤换热和蒸发，在冷湿环境增加失温风险，在合适温度下帮助散热。进入遮蔽处可减弱暴露，离开遮蔽可增强；是否有益取决于气温、衣物和皮肤温度。 | <details><summary>标识与计算</summary>标识：<code>wind</code><br><code>s.Environment?.WindSpeedMps</code></details> |
-| 室内增温 | °C | °C 表示房间热源造成的空气温度增量，不是另一套体温或炉温。有效热源与房间条件影响它；熄火、移开热源或离开房间可降低。寒冷时有助保温，过热时会妨碍散热，注意同时检查烟雾。 | <details><summary>标识与计算</summary>标识：<code>roomheat</code><br><code>s.Environment?.RoomHeatDeltaC</code></details> |
+| 室内增温 | °C | 同一封闭房间内，热源让整屋空气升温。房间越大、通风越强，单个篝火的增温越小。熄火后余热逐渐散去。靠近火源还能直接取暖，留意烟雾。 | <details><summary>标识与计算</summary>标识：<code>roomheat</code><br><code>s.Environment?.RoomHeatDeltaC</code></details> |
 | 通风 | % | 房间换气条件的百分比，开放处通常高于封闭处。低值会降低睡眠环境支持，并增加近距离呼吸道传播的空气滞留因素。改变房间开敞情况或到室外可改善；它不是烟雾浓度，实际排烟还取决于烟道和 Real Smoke 气流。 | <details><summary>标识与计算</summary>标识：<code>ventilation</code><br><code>s.Environment?.RoomVentilation * 100</code></details> |
 | 空气污染 | % | 当前环境烟雾读数，与烟雾造成的脏污使用同一最终采样。悬浮列出眼部烟雾及附属来源；目前不能定位每团烟对应哪座火塘。离开烟团、停火或改善排烟可降低。0% 不表示既有烟雾剂量已清除，也不排除土壤污染和直接弄脏事件。 | <details><summary>标识与计算</summary>标识：<code>airpollution</code><br><code>s.Environment?.AirPollution * 100</code></details> |
 | 环境污染 | % | 环境生物污染，取局部生物污染与区域土壤病原残留中的较高值。粪便/堆肥、动物聚集、尸体和腐败物可贡献；移除来源后残留仍需时间衰减。悬浮查看来源，再搬离、清理或密封暴露废物，并保护水源；它不是空气烟雾百分比。土壤残留是本区块的历史生物污染，篝火不会产生它；15°C 时约 2 游戏小时减半，低温更慢，离线不推进。 | <details><summary>标识与计算</summary>标识：<code>environmentalcontamination</code><br><code>s.Environment?.EnvironmentalContamination * 100</code></details> |

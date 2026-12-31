@@ -585,6 +585,7 @@
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 C | 红色布料<br><code>game:cloth-red</code> | 1 | 未声明附加限制 |
 | 产物 | 画家贝雷帽<br><code>clothes-head-beret</code> | 1 | 未声明附加限制 |
 
@@ -600,6 +601,7 @@ CSC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 C | 小型狐狸毛皮<br><code>game:hide-pelt-fox-red</code> | 1 | 未声明附加限制 |
 | 产物 | 画家贝雷帽<br><code>clothes-head-beret</code> | 1 | 未声明附加限制 |
 
@@ -1747,6 +1749,7 @@ CC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 1 | 未声明附加限制 |
 | 产物 | 调色板<br><code>palette</code> | 1 | 未声明附加限制 |
 
@@ -1807,6 +1810,7 @@ KP
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 C | 木炭<br><code>game:charcoal</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 炭条<br><code>pastel-carbonblack</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -1822,6 +1826,7 @@ CK
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 C | 白垩岩石块<br><code>game:stone-chalk</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 白垩条<br><code>pastel-chalkwhite</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -1837,6 +1842,7 @@ CK
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 C | 石灰岩石块<br><code>game:stone-limestone</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 白垩条<br><code>pastel-chalkwhite</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -1939,6 +1945,7 @@ CK
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:linen-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 J | 变体材料（按代码匹配）<br><code>paintjar-*-fired</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 松节油抹布<br><code>rag</code> | 1 | 未声明附加限制 |
 
@@ -2061,6 +2068,7 @@ H
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 P | 中型毛皮<br><code>game:hide-pelt-medium</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 J | 变体材料（按代码匹配）<br><code>paintjar-*-fired</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 犊皮纸<br><code>vellum</code> | 1 | 未声明附加限制 |
 
@@ -2077,6 +2085,7 @@ PKJ
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 P | 大型毛皮<br><code>game:hide-pelt-large</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 J | 变体材料（按代码匹配）<br><code>paintjar-*-fired</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 犊皮纸<br><code>vellum</code> | 2 | 未声明附加限制 |
 
@@ -2093,6 +2102,7 @@ PKJ
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 P | 巨型毛皮<br><code>game:hide-pelt-huge</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 J | 变体材料（按代码匹配）<br><code>paintjar-*-fired</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 犊皮纸<br><code>vellum</code> | 4 | 未声明附加限制 |
 

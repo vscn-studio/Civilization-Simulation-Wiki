@@ -5,7 +5,7 @@
 | --- | --- |
 | 模组名称 | Seraph Civilization Simulation |
 | 模组 ID | <code>vsscsmod</code> |
-| 模组版本 | 1.0.12 |
+| 模组版本 | 1.0.13 |
 | 声明运行端 | 通用 |
 | 声明依赖 | 游戏本体 1.22.3 |
 | 玩法分类 | 三个核心模组 |
@@ -21,15 +21,7 @@
 | 文件 | 使用端 | 修改与验证 |
 | --- | --- | --- |
 | [SeraphCivilizationLoreRestrictions.json](/reference/configs/724d35c5eb79) | 服务端 | 检查 Enabled 与 OnlyWhenLoreDisabled，再调整实体、掉落与配方限制。重启后在符合条件的世界核对。 |
-| [SeraphCivilizationSimulation.json](/reference/configs/d2628d9448f0) | 服务端 | 在管理员界面修改或编辑主文件，执行 /vsscsmod reload config。用 /vsscsmod tribe solo status 核对单人建部落开关。 |
-| <code>vsscs-map-client.json</code>（本实例未生成） | 客户端 | 在地图窗口的设置中调整 IconScale、FontScale 并保存。两项默认 1，可选 0.5 至 3。 |
-
-### vsscs-map-client.json
-
-| 字段 | 默认值或计量基准 | 作用 |
-| --- | --- | --- |
-| <code>IconScale</code> | 1 | 地图图标大小倍率，范围 0.5～3。 |
-| <code>FontScale</code> | 1 | 地图文字大小倍率，范围 0.5～3。 |
+| [SeraphCivilizationSimulation.json](/reference/configs/d2628d9448f0) | 服务端 | 在管理员界面修改或编辑主文件，执行 /vsscsmod reload config。用 /vsscsmod tribe solo status 核对单人建部落开关。ModPolicy 中的 ID 是准入规则，实际安装情况请查[模组清单](/mods/)。 |
 
 ## 聊天指令 {#commands}
 

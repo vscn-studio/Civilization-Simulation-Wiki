@@ -39,7 +39,7 @@
 | <code>RepairableToolDurabilityMultiplier</code> | float | <code>1</code> | {"min": 0, "max": 1} | 所有可修复工具的全局耐久度倍率<br>（例如 0.9 表示耐久度降低 10%） |
 | <code>BrokenToolVoxelPercent</code> | float | <code>0.8</code> | {"min": 0, "max": 1} | 工具损坏时损失的体素百分比 |
 | <code>RepairableToolSelector</code> | string | <code>@.*(pickaxe&#124;shovel&#124;saw&#124;axe&#124;hoe&#124;knife&#124;hammer&#124;chisel&#124;shears&#124;sword&#124;spear&#124;bow&#124;shield&#124;sickle&#124;scythe&#124;tongs&#124;wrench&#124;solderingiron&#124;cleaver&#124;prospectingpick&#124;crossbow&#124;pistol&#124;rifle&#124;shotgun&#124;blade&#124;halberd&#124;poleaxe&#124;quarterstaff&#124;pike).*</code> | — | 用于匹配可修复工具的正则表达式 |
-| <code>ToolHeadSelector</code> | string | <code>@(.*)(head&#124;blade&#124;boss&#124;barrel&#124;stirrup&#124;part)(.*)</code> | — | 用于匹配损坏工具可回收工具头的正则表达式 |
+| <code>ToolHeadSelector</code> | string | <code>@(.*)(head&#124;blade&#124;boss&#124;barrel&#124;stirrup&#124;part)(.*)</code> | — | 用正则表达式指定工具损坏后<br>可以回收哪些工具头。 |
 | <code>IngotSelector</code> | string | <code>@(.*):ingot-(.*)</code> | — | 用于匹配可锻造金属锭、确定修复材料的正则表达式。<br>仅采用自定义命名规则的金属模组需要设置。不匹配时，本模组不会影响该工具。 |
 | <code>WorkItemSelector</code> | string | <code>@(.*):workitem-(.*)</code> | — | 用于匹配可锻造加工件、确定修复材料的正则表达式。<br>仅采用自定义命名规则的金属模组需要设置。不匹配时，本模组不会影响该工具。 |
 | <code>DontRepairBrokenToolHeads</code> | boolean | <code>false</code> | — | 使损坏的工具头无法在铁砧上修复 |

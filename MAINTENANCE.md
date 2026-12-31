@@ -19,14 +19,18 @@
 | 命令 | 更新内容 |
 | --- | --- |
 | npm run inventory | 模组名称、ID、版本、分类与条目 |
-| npm run asset-catalogue | 营养查询数据、配方、游戏内手册、科技树、成就与实操教程 |
+| npm run asset-catalogue | 营养查询数据、食物校准表、配方、游戏内手册、任务书、成就与实操教程 |
 | npm run source-details | 疾病、属性与身体异常说明 |
 | npm run source-feature-pages | 生存配置含义、当前值与校验 |
 | npm run config-inventory 或 npm run config-tables | 从安装包及 ModConfig 重建逐字段说明、当前值、配置教程总表、模组条目和指令索引 |
 
 更换整合包后依次运行 inventory、asset-catalogue、config-tables、source-details、source-feature-pages。模组按包内 modinfo 的 ID 和版本识别。清理整页均由生成器维护的退役条目时，保留有人工正文的页面。
 
-`scripts/progression.py` 按安装包内的科技树、教学章节和中文翻译生成进度资料。实操教程按已安装模组筛选。成就目录会与安装包内嵌的文本逐行比对，若不一致，应选择对应发布版本的成就项目再生成。
+`scripts/progression.py` 读取科技树模组的 `config/starter.json`，并与实例的 `ModConfig/vssttmod/questbook.json` 核对。若两份任务书内容不同，生成会停止。先审阅实例任务书，确认可公开的章节并更新对应教程和测试。实操教程按已安装模组筛选。
+
+成就以安装包内嵌的文本为准。脚本逐行核对成就项目中的章节、标识、说明和解锁条件，允许图标列不同。其余字段不一致时，选择对应发布版本的成就项目再生成。
+
+`scripts/asset_catalogue.py` 同步更新 `docs/develop/food-calibration.md` 标记内的表格。生成后查阅 `scripts/asset-catalogue-errors.json`，在配方索引中核对未读入的资源。
 
 逐项配置释义保存在 `scripts/field-help.json`。模组自带的字段帮助也会参与匹配，未收录的字段会使配置生成报错。实例文件归属、使用端、验证步骤与可选文件结构见 `scripts/mod_settings.py`。包内资源的逐字段释义见 `scripts/resource-field-help.json`，同结构文件共用一张表。先核对读取程序再关联文件，避免收录已卸载版本的状态。过滤私有值后只发布字段表，模组的世界参数和资源清单保存在 `scripts/pack-settings.json`。
 

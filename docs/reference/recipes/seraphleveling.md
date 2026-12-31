@@ -103,8 +103,4 @@
 致服务器管理员
 
 各项上限、速率和可选规则均可在 ModConfig/SeraphLeveling.json 中设置，包括 GlobalXPRateMultiplier、DeathPenaltyFullReset、EnableClassCapOffsets、CancelNegativeTraits、HungerSaturationThresholdPercent、技能衰减、睡眠增益，以及默认关闭的时隙和武器速度特质。在游戏中输入 /trait reloadconfig 可重新加载配置。管理员可用 /trait export 和 /trait import 在世界之间迁移进度，用 /trait setplayer、/trait resetplayer 和 /trait resetall 调整或重置玩家进度。
-
-## 配方清单
-
-每个折叠项保留完整配方；`ingredients` 是投入，`output` 是产物，`pattern` 是网格或逐层锻造/陶塑图。
 <!-- generated:end -->

@@ -2,7 +2,7 @@ const item = (text, link) => ({ text, link })
 const group = (text, items) => ({ text, collapsed: false, items })
 export const nav = [item('玩家指南', '/guide/start'), item('核心模组', '/core/'), item('整合包玩法', '/pack/overview'), item('资料查询', '/reference/'), item('管理员', '/admin/'), item('开发者', '/develop/')]
 const player = [
-  group('开始游戏', [item('新玩家入门', '/guide/start'), item('生存系统概览', '/guide/survival')]),
+  group('开始游戏', [item('新玩家入门', '/guide/start'), item('生存系统概览', '/guide/survival'), item('生火与铺床 ↗', '/pack/camp')]),
   group('学习与协作', [item('手册实操教程', '/guide/workshops'), item('领地科技树', '/guide/technology'), item('个人成就', '/guide/achievements'), item('语音与建造工具', '/guide/tools')]),
   group('饮食与饮水', [item('营养与消化', '/guide/nutrition'), item('食物营养查询 ↗', '/guide/food-catalogue'), item('饮水与卫生教程 ↗', '/pack/water-and-sanitation')]),
   group('身体与休息', [item('C 键窗口使用', '/guide/character-panel'), item('身体属性速查', '/guide/metric-sources'), item('全部窗口与快捷入口', '/guide/windows')]),
@@ -12,7 +12,7 @@ const player = [
 const core = [group('三个核心模组', [item('模组总览', '/core/'), item('文明模拟', '/mods/entries/vsscsmod'), item('生存模拟', '/mods/entries/vsslssmod'), item('文明补丁', '/mods/entries/vsscpmod')]), group('服务器自研玩法', [item('手册实操教程 ↗', '/guide/workshops'), item('领地科技树 ↗', '/guide/technology'), item('个人成就 ↗', '/guide/achievements'), item('语音与建造工具 ↗', '/guide/tools')])]
 const pack = [
   group('安装与开局', [item('整合包玩法路线', '/pack/overview'), item('安装与启动', '/pack/install'), item('阶段推进', '/pack/progression')]),
-  group('生产与生活', [item('农业、食物与储存', '/pack/food-and-nutrition'), item('水与卫生设施', '/pack/water-and-sanitation'), item('建筑、工业与自动化', '/pack/industry'), item('交通与搬运', '/pack/transport')]),
+  group('生产与生活', [item('生火、做饭与铺床', '/pack/camp'), item('农业、食物与储存', '/pack/food-and-nutrition'), item('水与卫生设施', '/pack/water-and-sanitation'), item('建筑、工业与自动化', '/pack/industry'), item('交通与搬运', '/pack/transport')]),
   group('遇到问题', [item('兼容与排障', '/pack/compatibility'), item('配置操作 ↗', '/pack/configuration'), item('按玩法查找模组 ↗', '/mods/')])
 ]
 const reference = [group('快速查阅', [item('资料查询首页', '/reference/'), item('食物营养表', '/guide/food-catalogue'), item('领地科技树 ↗', '/guide/technology'), item('个人成就 ↗', '/guide/achievements'), item('实操教程 ↗', '/guide/workshops'), item('疾病速查 ↗', '/guide/diseases'), item('属性速查 ↗', '/guide/metric-sources'), item('配方与手册', '/reference/recipes/'), item('模组分类目录', '/mods/'), item('常用术语', '/reference/glossary')])]

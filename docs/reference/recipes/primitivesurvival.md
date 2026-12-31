@@ -122,6 +122,7 @@
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>floralzonescaperegion:log-*</code> | 1 | 允许变体：['placed-afrocarpusfalcatus-ud', 'placed-searsialancea-ud'] |
 | 投入 G | 变体材料（按代码匹配）<br><code>game:glassslab-*-down-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>primitivesurvival:fireflies-empty-straight</code> | 4 | 未声明附加限制 |
@@ -308,6 +309,7 @@ CCC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>floralzonescaperegion:log-*</code> | 1 | 允许变体：['placed-afrocarpusfalcatus-ud', 'placed-searsialancea-ud'] |
 | 投入 G | 树脂<br><code>game:resin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 木罐架<br><code>primitivesurvival:woodjarholder-north</code> | 4 | 未声明附加限制 |
@@ -434,6 +436,7 @@ BBB
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>floralzonescaribbeanregion:log-*</code> | 1 | 允许变体：['placed-lysilomalatisiliquum-ud'] |
 | 投入 G | 变体材料（按代码匹配）<br><code>game:glassslab-*-down-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>primitivesurvival:fireflies-empty-straight</code> | 4 | 未声明附加限制 |
@@ -619,6 +622,7 @@ CCC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>floralzonescaribbeanregion:log-*</code> | 1 | 允许变体：['placed-lysilomalatisiliquum-ud'] |
 | 投入 G | 树脂<br><code>game:resin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 木罐架<br><code>primitivesurvival:woodjarholder-north</code> | 4 | 未声明附加限制 |
@@ -743,6 +747,7 @@ BBB
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>floralzonescentralaustralianregion:log-*</code> | 1 | 允许变体：['placed-corymbiaaparrerinja-ud', 'placed-eucalyptuscamaldulensis-ud'] |
 | 投入 G | 变体材料（按代码匹配）<br><code>game:glassslab-*-down-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>primitivesurvival:fireflies-empty-straight</code> | 4 | 未声明附加限制 |
@@ -929,6 +934,7 @@ CCC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>floralzonescentralaustralianregion:log-*</code> | 1 | 允许变体：['placed-corymbiaaparrerinja-ud', 'placed-eucalyptuscamaldulensis-ud'] |
 | 投入 G | 树脂<br><code>game:resin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 木罐架<br><code>primitivesurvival:woodjarholder-north</code> | 4 | 未声明附加限制 |
@@ -1055,6 +1061,7 @@ BBB
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>floralzonesneozeylandicregion:log-*</code> | 1 | 允许变体：['placed-araucariaheterophylla-ud', 'placed-dacrydiumcupressinum-ud', 'placed-nothofagusmenziesii-ud', 'podocarpustotara'] |
 | 投入 G | 变体材料（按代码匹配）<br><code>game:glassslab-*-down-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>primitivesurvival:fireflies-empty-straight</code> | 4 | 未声明附加限制 |
@@ -1243,6 +1250,7 @@ CCC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>floralzonesneozeylandicregion:log-*</code> | 1 | 允许变体：['placed-araucariaheterophylla-ud', 'placed-dacrydiumcupressinum-ud', 'placed-nothofagusmenziesii-ud', 'podocarpustotara'] |
 | 投入 G | 树脂<br><code>game:resin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 木罐架<br><code>primitivesurvival:woodjarholder-north</code> | 4 | 未声明附加限制 |
@@ -1375,6 +1383,8 @@ BBB
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
+| 投入 A | 斧头<br><code>tool-axe</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:log-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 R | 绳索<br><code>primitivesurvival:cordage</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>palisademod:palisade-{wood}-four-rope-west</code> | 4 | 未声明附加限制 |
@@ -1410,6 +1420,8 @@ L
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
+| 投入 A | 斧头<br><code>tool-axe</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:log-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 R | 绳索<br><code>primitivesurvival:cordage</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>palisademod:palisade-{wood}-three-rope-west</code> | 4 | 未声明附加限制 |
@@ -1599,6 +1611,8 @@ L
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
+| 投入 A | 斧头<br><code>tool-axe</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:log-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 R | 绳索<br><code>primitivesurvival:cordage</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>palisademod:palisade-{wood}-four-toprope-west</code> | 4 | 未声明附加限制 |
@@ -1634,6 +1648,8 @@ L
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
+| 投入 A | 斧头<br><code>tool-axe</code> | 未声明；按配方类型判定 | 工具；耐久消耗：4 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:log-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 R | 绳索<br><code>primitivesurvival:cordage</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>palisademod:palisade-{wood}-three-toprope-west</code> | 4 | 未声明附加限制 |
@@ -2142,6 +2158,7 @@ L
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 B | 骨头<br><code>game:bone</code> | 1 | 未声明附加限制 |
 | 产物 | 鱼钩（骨制）<br><code>primitivesurvival:fishinghook-bone</code> | 1 | 未声明附加限制 |
 
@@ -2158,6 +2175,7 @@ _K
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 B | 骨头<br><code>game:bone</code> | 1 | 未声明附加限制 |
 | 产物 | 鱼钩（骨制）<br><code>primitivesurvival:fishinghook-bone</code> | 1 | 未声明附加限制 |
 
@@ -2396,6 +2414,7 @@ L
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 R | 绳索捆<br><code>game:rope</code> | 1 | 未声明附加限制 |
 | 产物 | 绳索<br><code>primitivesurvival:cordage</code> | 2 | 未声明附加限制 |
 
@@ -2645,6 +2664,7 @@ _S
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:log-*</code> | 1 | 允许变体：['placed-birch-ud', 'placed-oak-ud', 'placed-maple-ud', 'placed-pine-ud', 'placed-acacia-ud', 'placed-kapok-ud', 'placed-baldcypress-ud', 'placed-larch-ud', 'placed-redwood-ud', 'placed-ebony-ud', 'placed-walnut-ud', 'placed-purpleheart-ud'] |
 | 投入 G | 变体材料（按代码匹配）<br><code>game:glassslab-*-down-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>primitivesurvival:fireflies-empty-straight</code> | 4 | 未声明附加限制 |
@@ -2761,6 +2781,7 @@ S
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 A | 斧头<br><code>tool-axe</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 L | 变体材料（按代码匹配）<br><code>treehollow*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 木柴<br><code>game:firewood</code> | 4 | 未声明附加限制 |
 
@@ -3179,6 +3200,7 @@ SPS
 | --- | --- | --- | --- |
 | 投入 P | 绳索<br><code>primitivesurvival:cordage</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 木棍<br><code>game:stick</code> | 1 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 名称未汉化（见物品代码）<br><code>primitivesurvival:fishingspear-wood</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -3195,6 +3217,7 @@ KSP
 | --- | --- | --- | --- |
 | 投入 P | 绳索<br><code>primitivesurvival:cordage</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 竹桩捆<br><code>game:bamboostakes</code> | 1 | 未声明附加限制 |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 名称未汉化（见物品代码）<br><code>primitivesurvival:fishingspear-bamboo</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：1；网格高度：3。
@@ -3451,6 +3474,8 @@ B
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具 |
+| 投入 K | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 V | 名称未汉化（见物品代码）<br><code>game:storagevessel-blue-fired</code> | 1 | 未声明附加限制 |
 | 产物 | 灌溉容器（深棕）<br><code>primitivesurvival:irrigationvessel-normal</code> | 1 | 未声明附加限制 |
 
@@ -3483,6 +3508,8 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具 |
+| 投入 K | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 V | 变体材料（按代码匹配）<br><code>game:storagevessel-*-fired</code> | 1 | 允许变体：['fire', 'black', 'brown', 'cream', 'gray', 'orange', 'earthyorange', 'red', 'tan'] |
 | 产物 | 变体材料（按代码匹配）<br><code>primitivesurvival:irrigationvessel-{type}</code> | 1 | 未声明附加限制 |
 
@@ -3668,6 +3695,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 H | 生野味<br><code>game:bushmeat-raw</code> | 1 | 未声明附加限制 |
 | 产物 | 野味干（生）<br><code>primitivesurvival:jerky-bushmeat-raw</code> | 4 | 未声明附加限制 |
 
@@ -3721,6 +3749,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 H | 生鱼片<br><code>game:fish-raw</code> | 4 | 未声明附加限制 |
 | 投入 S | 盐<br><code>game:salt</code> | 1 | 未声明附加限制 |
 | 产物 | 鱼肉干（生）<br><code>primitivesurvival:jerky-fish-raw</code> | 16 | 未声明附加限制 |
@@ -3781,6 +3810,7 @@ S
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 H | 生红肉<br><code>game:redmeat-raw</code> | 1 | 未声明附加限制 |
 | 产物 | 红肉干（生）<br><code>primitivesurvival:jerky-redmeat-raw</code> | 4 | 未声明附加限制 |
 
@@ -3883,6 +3913,7 @@ _R_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 I | 变体材料（按代码匹配）<br><code>primitivesurvival:metalfishinghook-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>game:metalbit-{metal}</code> | 3 | 未声明附加限制 |
 
@@ -3899,6 +3930,7 @@ I
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 I | 变体材料（按代码匹配）<br><code>primitivesurvival:fishinglure-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>game:metalbit-{metal}</code> | 5 | 未声明附加限制 |
 
@@ -3915,6 +3947,7 @@ I
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 I | 变体材料（按代码匹配）<br><code>primitivesurvival:spikeplate-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>game:metalbit-{metal}</code> | 40 | 未声明附加限制 |
 
@@ -4233,6 +4266,7 @@ CCC
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 B | 黑鼠蛇<br><code>primitivesurvival:snake-blackrat</code> | 1 | 未声明附加限制 |
 | 产物 | 蛇肉（生）<br><code>primitivesurvival:snakemeat-raw</code> | 6 | 未声明附加限制 |
 
@@ -4249,6 +4283,7 @@ B
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 B | 链蛇<br><code>primitivesurvival:snake-chainviper</code> | 1 | 未声明附加限制 |
 | 产物 | 蛇肉（生）<br><code>primitivesurvival:snakemeat-raw</code> | 8 | 未声明附加限制 |
 
@@ -4265,6 +4300,7 @@ B
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 B | 鞭蛇<br><code>primitivesurvival:snake-coachwhip</code> | 1 | 未声明附加限制 |
 | 产物 | 蛇肉（生）<br><code>primitivesurvival:snakemeat-raw</code> | 4 | 未声明附加限制 |
 
@@ -4281,6 +4317,7 @@ B
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 B | 蝮蛇<br><code>primitivesurvival:snake-pitviper</code> | 1 | 未声明附加限制 |
 | 产物 | 蛇肉（生）<br><code>primitivesurvival:snakemeat-raw</code> | 3 | 未声明附加限制 |
 
@@ -4465,6 +4502,7 @@ _S
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 S | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 木刺捆<br><code>primitivesurvival:woodspikebundle</code> | 1 | 未声明附加限制 |
 
@@ -4482,6 +4520,7 @@ SSS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 S | 竹桩捆<br><code>game:bamboostakes</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 木刺捆<br><code>primitivesurvival:woodspikebundle</code> | 1 | 未声明附加限制 |
 
@@ -4498,6 +4537,7 @@ _K_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 H | 木棍<br><code>game:stick</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>stake-empty</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -4514,6 +4554,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 H | 竹桩捆<br><code>game:bamboostakes</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>stake-empty</code> | 3 | 未声明附加限制 |
 
@@ -4639,6 +4680,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:*-raw</code> | 4 | 允许变体：['redmeat', 'poultry', 'fish', 'bushmeat'] |
 | 投入 T | 亚麻线<br><code>game:flaxtwine</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>primitivesurvival:trussedmeat-{meat}-raw</code> | 1 | 未声明附加限制 |
@@ -4655,6 +4697,7 @@ KMT
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:*-raw</code> | 4 | 允许变体：['redmeat', 'poultry', 'fish', 'bushmeat'] |
 | 投入 T | 绳索<br><code>primitivesurvival:cordage</code> | 1 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>primitivesurvival:trussedmeat-{meat}-raw</code> | 1 | 未声明附加限制 |
@@ -4672,6 +4715,7 @@ KMT
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 M | 变体材料（按代码匹配）<br><code>primitivesurvival:trussedmeat-*-raw</code> | 1 | 允许变体：['redmeat', 'poultry', 'fish', 'bushmeat'] |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 变体材料（按代码匹配）<br><code>game:{meat}-raw</code> | 4 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -4803,6 +4847,7 @@ MK
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:log-*</code> | 1 | 允许变体：['placed-birch-ud', 'placed-oak-ud', 'placed-maple-ud', 'placed-pine-ud', 'placed-acacia-ud', 'placed-kapok-ud', 'placed-baldcypress-ud', 'placed-larch-ud', 'placed-redwood-ud', 'placed-ebony-ud', 'placed-walnut-ud', 'placed-purpleheart-ud'] |
 | 投入 G | 树脂<br><code>game:resin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 木罐架<br><code>primitivesurvival:woodjarholder-north</code> | 4 | 未声明附加限制 |

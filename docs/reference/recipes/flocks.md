@@ -35,8 +35,4 @@
 常见鸟类
 
 [handbook://item-flocks:creature-greylag] 灰雁、 [handbook://item-flocks:creature-mallard] 绿头鸭、 [handbook://item-flocks:creature-heron] 苍鹭、 [handbook://item-flocks:creature-eagle] 金雕、 [handbook://item-flocks:creature-gull] 银鸥、 [handbook://item-flocks:creature-crow] 小嘴乌鸦和 [handbook://item-flocks:creature-owl] 灰林鸮。
-
-## 配方清单
-
-每个折叠项保留完整配方；`ingredients` 是投入，`output` 是产物，`pattern` 是网格或逐层锻造/陶塑图。
 <!-- generated:end -->

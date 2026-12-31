@@ -2295,7 +2295,7 @@ IS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
-| 投入 I | 浮冰（不融化）<br><code>game:packedglacierice</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 I | 压实冰川冰（不融化）<br><code>game:packedglacierice</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:saw-*</code> | 未声明；按配方类型判定 | 工具 |
 | 产物 | 冰砖<br><code>cutice</code> | 8 | 未声明附加限制 |
 

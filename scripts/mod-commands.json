@@ -3,34 +3,11 @@
     ["/terrainsampler columnheight", "玩家", "显示脚下地形的采样高度。", "/terrainsampler columnheight"],
     ["/terrainsampler samplecolumn", "玩家", "查看当前位置更详细的地形柱采样。", "/terrainsampler samplecolumn"]
   ],
-  "buildwright": [
-    [".bw workspace", "客户端", "打开工作台。", ".bw workspace"],
-    [".bw library", "客户端", "查看本地蓝图库。", ".bw library"],
-    [".bw list", "客户端", "列出本地蓝图。", ".bw list"],
-    [".bw corner1", "客户端", "指定第一个角及锚点。", ".bw corner1"],
-    [".bw corner2", "客户端", "指定第二个角。", ".bw corner2"],
-    [".bw status", "客户端", "查看选区或建造状态。", ".bw status"],
-    [".bw clear", "客户端", "取消选区，保留投影和世界方块。", ".bw clear"],
-    [".bw save <名称> [overwrite]", "客户端", "把选区保存为蓝图，追加 overwrite 会覆盖同名文件。", ".bw save hut"],
-    [".bw info <名称>", "客户端", "检查依赖和兼容性。", ".bw info hut"],
-    [".bw duplicate <原名> <新名>", "客户端", "复制本地蓝图。", ".bw duplicate hut hut2"],
-    [".bw template <原名> <新名>", "客户端", "生成可复用的模板副本。", ".bw template hut wall"],
-    [".bw load <名称> [匹配模式]", "客户端", "加载本地蓝图。", ".bw load hut"],
-    [".bw paste <名称> [匹配模式]", "客户端", "与 load 相同。", ".bw paste hut"],
-    [".bw place", "客户端", "切换锁定投影和跟随准星。", ".bw place"],
-    [".bw rotate [次数]", "客户端", "每次旋转四分之一圈。", ".bw rotate 1"],
-    [".bw move <X> <Y> <Z>", "客户端", "按三个坐标轴的格数移动投影。", ".bw move 0 1 0"],
-    [".bw move-relative <前> <右> <上>", "客户端", "按玩家朝向移动锁定的投影。", ".bw move-relative 2 0 1"],
-    [".bw display <full|missing|wrong|difference>", "客户端", "切换完整、缺失、错误或全部差异显示。", ".bw display missing"],
-    [".bw clip <轴> <最小> <最大>", "客户端", "限制投影显示的局部坐标范围。", ".bw clip y 0 3"],
-    [".bw opacity <数值>", "客户端", "设置投影不透明度，范围 0.05 到 1。", ".bw opacity 0.4"],
-    [".bw mirror", "客户端", "切换投影镜像。", ".bw mirror"],
-    [".bw mode <loose|medium|strict>", "客户端", "选择宽松、中等或严格匹配。", ".bw mode strict"],
-    [".bw materials", "客户端", "查看所需材料与背包数量。", ".bw materials"],
-    [".bw materials-sort <name|required|missing|completed>", "客户端", "选择材料清单排序方法。", ".bw materials-sort missing"],
-    [".bw materials-copy", "客户端", "把清单复制到剪贴板。", ".bw materials-copy"],
-    [".bw close", "客户端", "关闭投影或移动预览，保留选区。", ".bw close"],
-    [".bw cancel", "客户端", "取消选区并关闭投影。", ".bw cancel"]
+  "gunsofhistory": [
+    [".gohtune [check|props|fit|hold|poses] [参数]", "客户端", "打开手持模型的姿态调试器。check 将当前持握位置写入日志。", ".gohtune check"]
+  ],
+  "immersivemapsapi": [
+    [".imma", "客户端", "打开纸图快捷设置，可调整手持缩放、导航与墙图显示，或进入图册。服务器禁用的选项会隐藏。", ".imma"]
   ],
   "carryon": [
     ["/carryon-reload", "controlserver", "从磁盘重读搬运规则。", "/carryon-reload"],
@@ -523,6 +500,7 @@
     ["/vsslssmod mode <survival|shadow|observe>", "controlserver", "切换应用生理效果、仅模拟或观察模式。", "/vsslssmod mode survival"],
     ["/vsslssmod compat", "controlserver", "列出能力、提供者和当前负责模组。", "/vsslssmod compat"],
     ["/vsslssmod probe", "controlserver，游戏内玩家", "强制采集本人诊断快照。", "/vsslssmod probe"],
+    ["/vsslssmod dreamsample", "controlserver，玩家", "清醒时立即请求采集自己的梦境画面，完成后重新计算自动采样间隔。", "/vsslssmod dreamsample"],
     ["/vsslssmod speed <倍率>", "controlserver", "显示日历调速提示。测试游戏日历速度使用原版 /time speed。", "/vsslssmod speed 1"],
     [".vsslssmodhud", "客户端", "切换人体部位图。", ".vsslssmodhud"],
     [".slssdebug", "客户端", "切换活动调试显示。", ".slssdebug"],

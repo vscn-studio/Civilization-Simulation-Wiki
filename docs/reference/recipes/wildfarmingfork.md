@@ -918,6 +918,7 @@ H
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 F | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 2 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -933,6 +934,7 @@ KF
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 K | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 F | 变体材料（按代码匹配）<br><code>game:fruit-*</code> | 2 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
@@ -1042,6 +1044,7 @@ KF
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1058,6 +1061,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1074,6 +1078,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1090,6 +1095,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1106,6 +1112,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1122,6 +1129,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1138,6 +1146,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1154,6 +1163,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1170,6 +1180,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1186,6 +1197,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1202,6 +1214,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1218,6 +1231,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1234,6 +1248,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1250,6 +1265,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1266,6 +1282,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1282,6 +1299,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1298,6 +1316,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1314,6 +1333,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1330,6 +1350,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 1 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 1 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -1346,6 +1367,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 1 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 1 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2640,6 +2662,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2656,6 +2679,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2672,6 +2696,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2688,6 +2713,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2704,6 +2730,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2720,6 +2747,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2736,6 +2764,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2752,6 +2781,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2768,6 +2798,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2784,6 +2815,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2800,6 +2832,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2816,6 +2849,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2832,6 +2866,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2848,6 +2883,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2864,6 +2900,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2880,6 +2917,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2896,6 +2934,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2912,6 +2951,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 未声明；按配方类型判定 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -2928,6 +2968,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 1 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 1 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 2 | 未声明附加限制 |
@@ -2944,6 +2985,7 @@ XYS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 S | 剪刀<br><code>tool-shears</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 X | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 1 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 投入 Y | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-*-free</code> | 1 | 允许变体：['beautyberry', 'blackberry', 'blueberry', 'cloudberry', 'cranberry', 'blackcurrant', 'raspberry', 'redcurrant', 'whitecurrant', 'strawberry'] |
 | 产物 | 变体材料（按代码匹配）<br><code>game:fruitingbushcutting-{fruit}-free</code> | 2 | 未声明附加限制 |

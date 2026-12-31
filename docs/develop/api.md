@@ -1,6 +1,6 @@
 # 开发者 API 与兼容接入
 
-适用于生存模拟 **1.0.33**，公开接口版本为 V1。
+适用于生存模拟 **1.0.44**，公开接口版本为 V1。
 
 入口：`api.ModLoader.GetModSystem<Seraph.SeraphModSystem>()`，版本常量 `SeraphModSystem.DeveloperApiVersion == 1`。参数类型主要位于 `Seraph.Api`、`Seraph.Server`、`Seraph.Core.Framework`。在附属模组 `modinfo.json` 中声明对 `vsslssmod` 的依赖；引用主包的 `vsslssmod.dll`、`vsslssmod.Core.dll` 和 `vsslssmod.Application.dll`，不要把这些 DLL 再打进附属包。
 
@@ -114,6 +114,8 @@ if (seraph.TryPrepareWaterTransferV1(stored, source, requestedUnits, capacityUni
 | 接口 | 用途 |
 | --- | --- |
 | `WaterBatch.Mix(other)` | 按水量加权混合 |
+| `WaterHeating.DisinfectionTemperature(water)` | 读取当前这批水的消毒目标温度，条件见[水处理公式](/develop/formulas#水处理) |
+| `WaterHeating.AtTemperature(water, temperature)` | 写入温度，达到目标时更新病原、肠道危害和处理阶段 |
 | `WaterHeating.Advance(water, furnaceC, seconds)` | 加热、消毒和蒸发，返回水质与蒸发量 |
 | `WaterHeating.Evaporate(water, litres)` | 蒸发与浓缩 |
 | `WaterFiltration.Process(input, layeredFilter, cloth)` | 分层过滤/布过滤，保留溶解盐 |
@@ -159,6 +161,12 @@ if (seraph.TryPrepareWaterTransferV1(stored, source, requestedUnits, capacityUni
 | `CancelTreatment(player)` | 取消未完成动作 |
 
 旧 `RegisterTreatment` 会抛出异常，必须使用 `RegisterTreatmentV1`。治疗定义的生理持续时间按游戏秒，使用动作/心跳时序按现实秒；以 `TreatmentDefinition` 字段说明为准。已有公开 Core 类型中的算法方法可以离线计算，但不会自动连接游戏：`IRoomEnvironmentAdapter`、`IExposureAdapter`、`IInjuryAdapter` 等早期声明不等于已经安装的运行时注册入口，应使用本页的版本化入口。
+
+## 纸图与领地
+
+[Immersive Maps API](/mods/entries/immersivemapsapi) 管理纸图交互。服务端可用 `IServerMaps.Apply` 提交标记修改，订阅 `Changed` 获取变更。领地服务用 `RegisterTerritoryHandler` 接收范围并校验玩家权限和世界边界。保存地图范围和变更领地是两次独立操作。
+
+纸图附加层由提供数据的模组授权。服务端可用 `SendOverlay` 向指定玩家推送，客户端用 `SetOverlay` 显示已有数据。当前生存模拟没有独立污染图层。
 
 ## 科技树领地查询
 

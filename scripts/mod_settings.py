@@ -3,9 +3,11 @@ from fnmatch import fnmatchcase
 
 # Each line names one config file (or a directory pattern), its reader and a way to verify a change.
 FILES = {
-    'vssttmod': [('vssttmod.json', '服务端', '把补查量调低后，走近领地内已有设施，再放置新设施比较登记时间。')],
+    'vssttmod': [('vssttmod.json', '服务端', '调整补查量后，走近领地内已有设施核对进度。另见 [vssttmod/questbook.json 任务书与发布方法](/guide/technology#编辑与发布)。')],
     'seraphguide': [('seraphguide.json', '服务端', '重启后用首次加入的新角色核对保护提示。')],
-    'buildwright': [('Buildwright.json', '客户端', '修改投影透明度后用B打开工作台，加载同一蓝图比较。')],
+    'cookui': [('cookui.json', '客户端', '重启后分别打开烹饪锅和烤炉，检查面板是否按设置出现。')],
+    'immersivemapsapi': [('immersivemapsapi-client.json', '客户端', '用 .imma 修改并保存，手持已绘制的纸图检查缩放和导航。服务器限制优先。'),
+                         ('immersivemapsapi-server.json', '服务端', '修改后重启服务端。用普通玩家测试空白图首次绘制、添加标记、挂图和导航范围。')],
     'vsdirector': [('VSDirectorServer.json', '服务端', '在测试服授权后，用远处机位检查区块加载范围与超时释放。'), ('VSDirector.json', '客户端', '按F9打开面板，录制短片并核对帧率、音轨和回放。')],
     'catchlivestock': [('CatchLivestockConfig.json', '服务端', '调整最低世代后，用门槛上下的两只家畜验证。'), ('CatchLivestockClientConfig.json', '客户端', '重启后在控制设置中确认捕捉快捷键。')],
     'flocks': [('flocks.json', '客户端', '调节鸟群鸣叫音量，在同一迁徙季节比较。'), ('flocks-server.json', '服务端', '在同一湖岸检查常驻雁群数量，另用稻草人测试护田范围。')],
@@ -63,7 +65,7 @@ FILES = {
     'rusticcookery': [('rusticcookery.json', '服务端', '按文件中原料或烹饪分组调整设置。用同样的肉块、炖液和配菜完成一盘，再查看成品。')],
     'scaffolding': [('scaffolding.json', '服务端', '修改 MaxStability 或 ClimbUpSpeedMult，搭设同样跨度的架体，分别比较支撑和攀爬速度。')],
     'seasonalflowers': [('seasonalflowers.json', '两端分项', '按文件内 Client Side 和 Server Side 注释区分字段。客户端可先调整 HighlightHiddenFlowers 检查隐藏花朵的显示。')],
-    'vsscsmod': [('SeraphCivilizationSimulation.json', '服务端', '在管理员界面修改或编辑主文件，执行 /vsscsmod reload config。用 /vsscsmod tribe solo status 核对单人建部落开关。'), ('SeraphCivilizationLoreRestrictions.json', '服务端', '检查 Enabled 与 OnlyWhenLoreDisabled，再调整实体、掉落与配方限制。重启后在符合条件的世界核对。'), ('vsscs-map-client.json', '客户端', '在地图窗口的设置中调整 IconScale、FontScale 并保存。两项默认 1，可选 0.5 至 3。')],
+    'vsscsmod': [('SeraphCivilizationSimulation.json', '服务端', '在管理员界面修改或编辑主文件，执行 /vsscsmod reload config。用 /vsscsmod tribe solo status 核对单人建部落开关。ModPolicy 中的 ID 是准入规则，实际安装情况请查[模组清单](/mods/)。'), ('SeraphCivilizationLoreRestrictions.json', '服务端', '检查 Enabled 与 OnlyWhenLoreDisabled，再调整实体、掉落与配方限制。重启后在符合条件的世界核对。')],
     'vsslssmod': [('vsslssmod.Server.json', '服务端', '停止服务端，保留 Format 与 ConfigVersion，编辑所需分组后重启。先 /vsslssmod check 查看自身，再由管理员 /vsslssmod probe 检查快照。'), ('vsslssmod.Foods.json', '服务端', '可选覆盖。以包内 assets/vsslssmod/config/foods.json 为模板，保留完整结构，调整 Foods 中对应代码的份量和每百克组成，重启后查看食物手册。')],
     'vsscpmod': [('vsscpmod-privacy.json', '服务端', '编辑 HideTime、HideCoordinates 等开关后由管理员在游戏中执行 /vsscpmod info reload，再用 info status 核对。')],
     'seraphleveling': [('SeraphLeveling.json', '服务端', 'MiningBaseBlocksPerIncrement 和 MiningIncrementStep 控制采矿进阶。保存后由管理员运行 /trait reloadconfig，再用 /trait mining 查看。')],
@@ -100,7 +102,6 @@ OPTIONAL_FIELDS = {
         ('RenderAttachedBlocks','true','绘制货物上附着的方块。'), ('CaptureAttachedWallSigns','true','搬起时收取附着的壁牌。'),
         ('IconTextureMode','Standalone','选择 HUD 图标纹理，枚举值为 Standalone、Atlas、StandaloneFallback、Disabled。')],
     'fieldsofsalt.json': [('MaxSpeedMultiplier','10','随温度变化的蒸发速度倍率上限。'),('BaseTemperature','−30 °C','温度换算蒸发速率时的基准，20 °C 对应正常速率。')],
-    'vsscs-map-client.json': [('IconScale','1','地图图标大小倍率，范围 0.5～3。'),('FontScale','1','地图文字大小倍率，范围 0.5～3。')],
     'serverbridge.json': [
         ('Enabled','false','开启服务端和启动器之间的桥接监听。'),('Port','19090','监听使用的端口。'),('AccessToken','空字符串','设置授权连接所用令牌，通过实例管理界面维护。'),
         ('MaxCommandLength','4096','单条桥接命令允许的最大字符数。'),('QueryTimeoutMilliseconds','5000','等待查询返回的最长毫秒数。'),

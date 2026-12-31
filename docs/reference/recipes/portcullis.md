@@ -16428,6 +16428,7 @@ KON
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 W | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 6 | 允许变体：['aged', 'veryaged'] |
 | 投入 D | 书架暗门图纸<br><code>portcullis:schematic-secretdoor</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-{metal}</code> | 2 | 未声明附加限制 |
@@ -16505,6 +16506,7 @@ WBN
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 A | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 24 | 未声明附加限制 |
 | 投入 C | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 2 | 未声明附加限制 |
 | 投入 D | 书架暗门图纸<br><code>portcullis:schematic-secretdoor</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -16529,6 +16531,7 @@ JOI
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 A | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 24 | 未声明附加限制 |
 | 投入 C | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 2 | 未声明附加限制 |
 | 投入 D | 书架暗门图纸<br><code>portcullis:schematic-secretdoor</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -16553,6 +16556,7 @@ KOI
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 A | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 24 | 未声明附加限制 |
 | 投入 C | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 2 | 未声明附加限制 |
 | 投入 D | 书架暗门图纸<br><code>portcullis:schematic-secretdoor</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -16577,6 +16581,7 @@ LOI
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 A | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 24 | 未声明附加限制 |
 | 投入 C | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 2 | 未声明附加限制 |
 | 投入 D | 书架暗门图纸<br><code>portcullis:schematic-secretdoor</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -16601,6 +16606,7 @@ MOI
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 A | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 24 | 未声明附加限制 |
 | 投入 C | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 2 | 未声明附加限制 |
 | 投入 D | 书架暗门图纸<br><code>portcullis:schematic-secretdoor</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -16964,6 +16970,7 @@ NOI
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 A | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 24 | 未声明附加限制 |
 | 投入 C | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 2 | 未声明附加限制 |
 | 投入 D | 书架暗门图纸<br><code>portcullis:schematic-secretdoor</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -16988,6 +16995,7 @@ GHI
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 A | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 24 | 未声明附加限制 |
 | 投入 C | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 2 | 未声明附加限制 |
 | 投入 D | 书架暗门图纸<br><code>portcullis:schematic-secretdoor</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -17148,6 +17156,7 @@ GOI
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 D | 书架暗门图纸<br><code>portcullis:schematic-secretdoor</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-{metal}</code> | 4 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:door-ruined-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -20601,8 +20610,10 @@ WHF
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：60 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：40 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:log-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 名称未汉化（见物品代码）<br><code>game:woodenaxle-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 木制传动轴<br><code>game:woodenaxle-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 皮革<br><code>game:leather-normal-plain</code> | 1 | 未声明附加限制 |
 | 投入 R | 树脂<br><code>game:resin</code> | 2 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>axlelever-north</code> | 1 | 未声明附加限制 |
@@ -20621,8 +20632,10 @@ SFR
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：60 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：40 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:logsection-placed-*-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
-| 投入 F | 名称未汉化（见物品代码）<br><code>game:woodenaxle-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 F | 木制传动轴<br><code>game:woodenaxle-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 L | 皮革<br><code>game:leather-normal-plain</code> | 1 | 未声明附加限制 |
 | 投入 R | 树脂<br><code>game:resin</code> | 2 | 未声明附加限制 |
 | 产物 | 名称未汉化（见物品代码）<br><code>axlelever-north</code> | 1 | 未声明附加限制 |
@@ -21482,6 +21495,7 @@ CHS
 | --- | --- | --- | --- |
 | 投入 C | 杂物<br><code>game:clutter</code> | 1 | 未声明附加限制 |
 | 投入 R | 绳索捆<br><code>game:rope</code> | 2 | 未声明附加限制 |
+| 投入 S | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 工具；耐久消耗：14 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 4 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 3 | 允许变体：['copper', 'tinbronze', 'bismuth', 'bismuthbronze', 'blackbronze', 'brass', 'silver', 'gold', 'iron', 'meteoriciron', 'steel', 'molybdochalkos', 'electrum'] |
 | 投入 M | 变体材料（按代码匹配）<br><code>game:metalplate-*</code> | 3 | 允许变体：['copper', 'blackbronze', 'tinbronze', 'bismuthbronze', 'iron', 'silver', 'gold', 'meteoriciron', 'steel', 'electrum'] |
@@ -21915,7 +21929,7 @@ RS_
 | 投入 W | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 12 | 未声明附加限制 |
 | 投入 R | 绳索捆<br><code>game:rope</code> | 2 | 未声明附加限制 |
 | 投入 L | 变体材料（按代码匹配）<br><code>game:log-placed-*-ud</code> | 12 | 未声明附加限制 |
-| 投入 A | 名称未汉化（见物品代码）<br><code>game:woodenaxle-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 A | 木制传动轴<br><code>game:woodenaxle-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-{metal}</code> | 5 | 未声明附加限制 |
 | 投入 P | 铜板<br><code>game:metalplate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:rock-*</code> | 未声明；按配方类型判定 | 允许变体：['andesite', 'granite', 'basalt', 'peridotite'] |

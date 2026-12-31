@@ -31,14 +31,6 @@
 
 要追查症状和病因，打开 [C 键角色窗口](/guide/character-panel)。[状态 HUD 条目](/mods/entries/seraphstatushud)列出了联动条件。
 
-## 蓝图与投影 {#blueprint}
-
-1. 按 **B** 打开 Buildwright 工作台，用 **V** 切换控制模式。取建筑对角的两个点框选，检查边界是否包含屋顶和地基。
-2. 保存为 `.vsbp` 蓝图，选择蓝图并移动预览。确认朝向和基准点后锁定投影。
-3. 查看材料清单，按差异提示逐块施工。整合包只有客户端工具，自动放置已关闭。用 **Ctrl + Shift + K** 为雕刻命名，方便区分相近构件。
-
-`.bw close` 关闭投影并保留选区，`.bw clear` 清除选区，`.bw cancel` 同时取消两者。详见 [Buildwright](/mods/entries/buildwright)。
-
 ## 镜头与回放 {#director}
 
 [VS Director](/mods/entries/vsdirector) 使用 [ImGui](/mods/entries/vsimgui) 绘制界面。按 **F9** 打开面板，先保存起点和终点机位，再设置路径和时间轴。播放预览，检查镜头是否穿墙、目标是否离开画面。

@@ -22,7 +22,7 @@
 | 环境气体暴露 | 吸入的一氧化碳或刺激性气体会增加身体负担。离开烟团和有机污染源，恢复需要时间。 | <details><summary>标识与计算</summary>标识：<code>chemical-exposure</code><br><code>state.ChemicalBurden &gt;= .2 ? state.ChemicalBurden : 0</code></details> |
 | 发热 | 体温调节目标升高，可能寒战并增加耗能；补水休息，监测核心体温。 | <details><summary>标识与计算</summary>标识：<code>fever</code><br><code>DiseaseSyndromes.Severity(state, SymptomKit.Fever)</code></details> |
 | 普通感冒 | 可传播的呼吸道感染。休息、保暖，出现症状时避免近距离接触他人。 | <details><summary>标识与计算</summary>标识：<code>common-cold</code><br><code>DiseaseSyndromes.Severity(state, SymptomKit.CommonCold)</code></details> |
-| 食物中毒症状 | 首次发作将胃内容物转入肠道；症状期新吃食物的85%无法吸收。分次补水休息。 | <details><summary>标识与计算</summary>标识：<code>food-poisoning</code><br><code>DiseaseSyndromes.Severity(state, SymptomKit.FoodPoisoning)</code></details> |
+| 肠胃感染症状 | 首次发作将胃内容物转入肠道；症状期新吃食物的85%无法吸收。分次补水休息。感染可由食物或饮水暴露累积引起。 | <details><summary>标识与计算</summary>标识：<code>food-poisoning</code><br><code>DiseaseSyndromes.Severity(state, SymptomKit.FoodPoisoning)</code></details> |
 | 痢疾症状 | 增加腹泻失水和排便需求；补充洁净水并休息，普通绷带不治疗肠道感染。 | <details><summary>标识与计算</summary>标识：<code>dysentery</code><br><code>DiseaseSyndromes.Severity(state, SymptomKit.Dysentery)</code></details> |
 | 败血症 | 严重感染叠加重度缺水、失血或意识低下时可能引发败血症。每 10 min 损失 5 点生命，与其他全身损伤取较强者。 | <details><summary>标识与计算</summary>标识：<code>sepsis</code><br><code>state.Syndromes.Sepsis ? 1 : 0</code></details> |
 | 虫附着 | 清洗、雨淋或游泳可去虫；附着两h后有叮咬传播疾病的风险。 | <details><summary>标识与计算</summary>标识：<code>insect-carrier</code><br><code>state.Syndromes.VectorAttached ? .5 : 0</code></details> |

@@ -1,6 +1,8 @@
 # 文明模组默认配置
 
-以下是文明模拟 1.0.12 的发布配置示例。实例使用值和操作步骤见[配置教程](/mods/entries/vsscsmod#settings)。主配置支持热重载，传说限制修改后需重启。
+以下是文明模拟 1.0.13 的发布配置示例。实例使用值和操作步骤见[配置教程](/mods/entries/vsscsmod#settings)。主配置支持热重载，传说限制修改后需重启。
+
+时空地图由[纸图扩展](/mods/entries/immersivemapsapi#settings)的 `AllowTemporalMaps` 控制。本实例已关闭。允许时空地图后，`RequireLoreForTemporalMaps` 还可要求世界开启传说。
 
 ## SeraphCivilizationLoreRestrictions.example.json
 
@@ -22,7 +24,6 @@
   "TemporalAmuletTeleport": true,
   "TemporalWinterSkip": true,
   "EquusRevival": true,
-  "ImmersiveTemporalMaps": true,
   "TemporalTemperatureForecaster": true,
   "ScribeClockmakerNotebookRecipe": true,
   "VinconomyCatalogRecipe": true,

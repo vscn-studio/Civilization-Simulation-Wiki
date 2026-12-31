@@ -5,9 +5,9 @@
 | --- | --- |
 | 模组名称 | Seraph Survival Guide Package |
 | 模组 ID | <code>seraphguidepackage</code> |
-| 模组版本 | 1.0.6 |
+| 模组版本 | 1.0.7 |
 | 声明运行端 | 通用 |
-| 声明依赖 | [新手引导](/mods/entries/seraphguide) 1.0.6 |
+| 声明依赖 | [新手引导](/mods/entries/seraphguide) 1.0.7 |
 | 玩法分类 | 界面、汉化与客户端工具 |
 
 ## 使用教程 {#guide}
@@ -60,12 +60,15 @@
 | <code>[].Chapter</code> | 该条目归属的手册章节 ID。 |
 | <code>[].Mod</code> | 该条目所属的模组 ID。 |
 | <code>[].Pages</code> | 此章节包含的手册页面代码。 |
+| <code>[].Steps[].Action</code> | 判断本步是否完成的交互类型。 |
 | <code>[].Steps[].Base</code> | 此步骤使用的基础物品代码。 |
+| <code>[].Steps[].Count</code> | 完成当前步骤所需的数量。 |
 | <code>[].Steps[].Layout</code> | 步骤展示使用的布局资源名称。 |
 | <code>[].Steps[].Motion</code> | 步骤展示的制作动作类型。 |
 | <code>[].Steps[].Part</code> | 此步骤使用的部件物品代码。 |
 | <code>[].Steps[].Props</code> | 步骤展示中额外显示的属性。 |
 | <code>[].Steps[].Result</code> | 此步骤展示的结果物品代码。 |
+| <code>[].Steps[].Target</code> | 本步交互需要匹配的目标代码。 |
 | <code>[].Steps[].Text</code> | 步骤说明文字或对应的翻译键。 |
 | <code>[].Title</code> | 显示标题或对应的翻译键。 |
 

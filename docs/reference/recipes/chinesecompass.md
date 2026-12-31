@@ -1771,6 +1771,7 @@ QQ
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 P | 司南盘片（铜）<br><code>chinesecompass:sinan-blank-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：10 |
 | 产物 | 司南盘（铜）<br><code>chinesecompass:sinan-plate-copper</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。
@@ -1820,6 +1821,7 @@ PC
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 O | 磁铁矿金属粒<br><code>game:nugget-magnetite</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：20 |
 | 产物 | 司南勺（磁铁矿）<br><code>chinesecompass:sinan-spoon-magnetite</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：2；网格高度：1。

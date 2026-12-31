@@ -6,6 +6,18 @@ export default defineConfig({
   // Limit peak memory while rendering the large reference tables.
   buildConcurrency: 8,
   transformPageData: pagePresentation,
+  markdown: {
+    config(md) {
+      // Avoid creating hundreds of thousands of syntax spans inside collapsed recipe lists.
+      const highlight = md.options.highlight
+      md.options.highlight = (code, lang, attrs) => {
+        if (lang === 'json' && code.length > 32768) {
+          return `<pre v-pre tabindex="0"><code>${md.utils.escapeHtml(code)}</code></pre>`
+        }
+        return highlight(code, lang, attrs)
+      }
+    }
+  },
   themeConfig: {
     nav, sidebar,
     search: { provider: 'local', options: {

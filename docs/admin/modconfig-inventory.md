@@ -10,7 +10,7 @@
 | 模组 | 实例配置文件及其他入口 |
 | --- | --- |
 | [文明兼容补丁](/mods/entries/vsscpmod#settings) | [vsscpmod-privacy.json](/reference/configs/316dfa50d60d) |
-| [文明模拟](/mods/entries/vsscsmod#settings) | [SeraphCivilizationLoreRestrictions.json](/reference/configs/724d35c5eb79)、[SeraphCivilizationSimulation.json](/reference/configs/d2628d9448f0)、<code>vsscs-map-client.json</code>（未生成） |
+| [文明模拟](/mods/entries/vsscsmod#settings) | [SeraphCivilizationLoreRestrictions.json](/reference/configs/724d35c5eb79)、[SeraphCivilizationSimulation.json](/reference/configs/d2628d9448f0) |
 | [生存模拟](/mods/entries/vsslssmod#settings) | [vsslssmod.Server.json](/reference/configs/9ed44761146e)、<code>vsslssmod.Foods.json</code>（未生成）、包内参数或资源见模组页 |
 
 ## 农业、饮食与卫生
@@ -58,7 +58,10 @@
 | [工具锻造](/mods/entries/toolsmith#settings) | [Toolsmith.json](/reference/configs/1f3e91ff9462)、[ToolsmithClient.json](/reference/configs/8127b665e0e9)、[ToolsmithPartsStats.json](/reference/configs/54191480cc3a)、包内参数或资源见模组页 |
 | [扩展材料](/mods/entries/em#settings) | 包内参数或资源见模组页 |
 | [拾取火把](/mods/entries/clickuptorches#settings) | 无独立实例配置 |
+| [更好的篝火](/mods/entries/betterbonfires#settings) | 无独立实例配置 |
 | [木工与树皮](/mods/entries/immersivewoodworking#settings) | 包内参数或资源见模组页 |
+| [机械蝗虫组装](/mods/entries/craftablelocusts#settings) | 包内参数或资源见模组页 |
+| [模块化床](/mods/entries/modularbeds#settings) | 无独立实例配置 |
 | [油灯放置](/mods/entries/oillampsanywhere#settings) | 无独立实例配置 |
 | [灯具](/mods/entries/candela#settings) | [candela.json](/reference/configs/22e5915655c9) |
 | [灰烬材料](/mods/entries/ashes#settings) | 包内参数或资源见模组页 |
@@ -76,7 +79,6 @@
 | [花坛](/mods/entries/flowerbeds#settings) | 无独立实例配置 |
 | [草类材料](/mods/entries/duncansgrass#settings) | 无独立实例配置 |
 | [草绳工艺](/mods/entries/grasstoropes#settings) | 包内参数或资源见模组页 |
-| [蓝图与投影](/mods/entries/buildwright#settings) | [Buildwright.json](/reference/configs/e81fac76ed59) |
 | [采石工艺](/mods/entries/stonequarryrepckfipil#settings) | [stonequarry.json](/reference/configs/57798956a0c2)、包内参数或资源见模组页 |
 | [钉子制作](/mods/entries/betternails#settings) | [BetterNails.json](/reference/configs/f91785ad132e) |
 | [锻造改进](/mods/entries/smithingplusplus#settings) | [SmithingPlus.json](/reference/configs/b114078850cb)、包内参数或资源见模组页 |
@@ -101,6 +103,7 @@
 | [滑索与绳桥](/mods/entries/ziplines#settings) | [ziplinesandmore.json](/reference/configs/05fc150ee107) |
 | [爬行与潜水](/mods/entries/crawlanddive#settings) | [CrawlAndDiveServer.json](/reference/configs/332f7e40e128) |
 | [玩家搬运](/mods/entries/carried#settings) | 包内参数或资源见模组页 |
+| [纸图绘制与导航](/mods/entries/immersivemapsapi#settings) | [immersivemapsapi-client.json](/reference/configs/347ad9ac190e)、[immersivemapsapi-server.json](/reference/configs/2f72e7544f85) |
 | [背负搬运](/mods/entries/carryon#settings) | [CarryOnConfig.json](/reference/configs/a6f19371500e)、<code>CarryOnClientConfig.json</code>（未生成）、包内参数或资源见模组页 |
 | [运输交互兼容](/mods/entries/yttenhancedinteractionfiltering#settings) | 无独立实例配置 |
 | [造船](/mods/entries/shipwright#settings) | 包内参数或资源见模组页 |
@@ -166,7 +169,6 @@
 | --- | --- |
 | [Komet 性能监测与优化](/mods/entries/komet#settings) | [komet-hud.json](/reference/configs/28ebd6b74982) |
 | [中文换行](/mods/entries/chineselinebreak#settings) | [ChineseLineBreak.json](/reference/configs/83c6cff788f1) |
-| [光影效果](/mods/entries/sheydermod#settings) | 包内参数或资源见模组页 |
 | [字体设置](/mods/entries/fontsettings#settings) | 无独立实例配置 |
 | [实体交互改进](/mods/entries/betterentityinteraction#settings) | 无独立实例配置 |
 | [实操教学包](/mods/entries/seraphguidepackage#settings) | 包内参数或资源见模组页 |
@@ -176,7 +178,9 @@
 | [整合包汉化](/mods/entries/vscnlangpack#settings) | 包内参数或资源见模组页 |
 | [新手引导](/mods/entries/seraphguide#settings) | [seraphguide.json](/reference/configs/783ed68b6a8a)、包内参数或资源见模组页 |
 | [时钟显示补丁](/mods/entries/hudclockpatch#settings) | [hudclock/settings.json](/reference/configs/1ad40368be8a) |
+| [服装与盔甲闪烁修复](/mods/entries/clothingzfightfix#settings) | 无独立实例配置 |
 | [汉化更新](/mods/entries/vscnlangpackupdater#settings) | [vscnlangpackupdater.json](/reference/configs/7b695cecd9d1) |
+| [烹饪助手](/mods/entries/cookui#settings) | [cookui.json](/reference/configs/ca2e103c06b6) |
 | [状态图标](/mods/entries/seraphstatushud#settings) | 无独立实例配置 |
 | [精确拾取](/mods/entries/precisepickedup#settings) | [PrecisePickedUp.json](/reference/configs/dc4ba9bc9a35) |
 | [自动保存提示](/mods/entries/autosaveindicator#settings) | 无独立实例配置 |
@@ -194,6 +198,7 @@
 | [图形界面库](/mods/entries/vsimgui#settings) | [imgui.json](/reference/configs/7ba94d685c17)、包内参数或资源见模组页 |
 | [地形采样工具](/mods/entries/algernonsterrainsampler#settings) | 无独立实例配置 |
 | [多方块碰撞依赖](/mods/entries/collisionflowfields#settings) | 包内参数或资源见模组页 |
+| [属性渲染库](/mods/entries/attributerenderinglibrary#settings) | 无独立实例配置 |
 | [屠宰与技能兼容](/mods/entries/butcheringseraphlevelingcompatibility#settings) | 无独立实例配置 |
 | [搬运依赖库](/mods/entries/carryonlib#settings) | 无独立实例配置 |
 | [游戏内模组管理](/mods/entries/integratedmodmanager#settings) | 包内参数或资源见模组页 |

@@ -624,6 +624,7 @@ C
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 A | 刀<br><code>tool-knife</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 C | 变体材料（按代码匹配）<br><code>brickyard:claylayer-*</code> | 1 | 允许变体：['red', 'blue', 'fire'] |
 | 产物 | 变体材料（按代码匹配）<br><code>brickyard:wetclaytile-{type}</code> | 4 | 未声明附加限制 |
 

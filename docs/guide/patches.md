@@ -1,12 +1,20 @@
 # 文明补丁与联动操作
 
-客户端与服务端均使用 **1.0.18**。对应模组加载且兼容功能启用后，按以下方式操作。
+客户端与服务端均使用 **1.0.24**。对应模组加载且兼容功能启用后，按以下方式操作。
 
 ## 搬运与装卸
 
 - 用 Carry On 搬运 Stone Quarry 石板，石板内容会保留。搬运时的移速和饥饿惩罚取决于[搬运设置](/mods/entries/carryon#settings)。车船装货时留出连续空位。
 - 手中搬运的树干无法放下时，先在身边留出空间，再用 `/vsscpmod trunkrelease`。
 - Catch Livestock 会跳过 Equus 成年马，右键和捕捉键不会抢占马具拆卸。幼马按捕捉规则处理。
+- [Shipwright](/mods/entries/shipwright) 的 Faering 小船支持 Carry On 搬运。船用板条箱按实际容量显示空格，换箱后核对新箱内容再批量存入。
+- 地面首次堆放失败会清理空堆并同步手持栏。检查已有物品堆和领地权限再重试。
+
+## 畜栏与屠宰
+
+动物长期不受孕时，先把密集的牲畜分到相隔较远的栏舍，等服务端重新检查。原版动物和使用 Genelib 的坐骑都会受拥挤限制。
+
+拾起的完整动物尸体放回地面后，可以用小刀进行[野外屠宰](/mods/entries/butchering)。产量受动物体重和野外掉落倍率影响，产物落在地上。
 
 ## 马拉手推车
 
@@ -16,7 +24,7 @@
 
 ## 烤盘煎炖
 
-烤盘放在围石篝火或石烤炉的烹饪空间，副手持夹钳煎肉。按配方加入配菜和炖液后，主手空手取盘，再放进预热石烤炉的烘焙空间。[乡野烹饪配方](/reference/recipes/rusticcookery)
+烤盘放在[更好的篝火提供的围石篝火](/pack/camp#fire)或石烤炉的烹饪空间，副手持夹钳煎肉。按配方加入配菜和炖液后，主手空手取盘，再放进预热石烤炉的烘焙空间。[乡野烹饪配方](/reference/recipes/rusticcookery)
 
 ## 晾晒架烟熏
 
@@ -28,6 +36,7 @@
 
 | 遇到的情况 | 检查方法 |
 | --- | --- |
+| 收割海草 | 本包保留海草段，植物残渣按 Valley of Ashes 的配置掉落 |
 | 花坛附近蜜蜂缺少蜜源 | 查看 Seasonal Flowers 的 OnlyBloomsAsBeeFood。启用时按花坛位置和花种花期判断 |
 | 雕刻或手刨 | 手刨和高级缩放仪只在实际改动时消耗耐久并写入撤销记录。融雪后显示异常可请管理员使用 `/vsscpmod chiselrefresh` |
 | 脚手架或食品柜不可见 | 查看客户端资源加载状态。食品柜由已启用的 Offline No Spoil 负责修复，避免重复处理 |
@@ -36,6 +45,6 @@
 
 ## 信息限制
 
-服务端通过 `vsscpmod-privacy.json` 控制精确时间、坐标、调试信息、查询命令以及地图坐标界面。管理员用 `/vsscpmod info status` 检查，改动后用 `/vsscpmod info reload` 同步到在线玩家。临时解除只对本人本次连接生效。
+服务端通过 `vsscpmod-privacy.json` 控制精确时间、坐标、调试信息、查询命令和坐标通知。纸图坐标另由[地图扩展的服务端设置](/mods/entries/immersivemapsapi#settings)控制。管理员用 `/vsscpmod info status` 检查，改动后用 `/vsscpmod info reload` 同步到在线玩家。临时解除只对本人本次连接生效。
 
 [设置和指令](/mods/entries/vsscpmod) · [兼容机制](/guide/patches-source)

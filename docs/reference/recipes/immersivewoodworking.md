@@ -13,6 +13,7 @@
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 1 | 按标签匹配<br><code>bark-compost</code> | 8 | 未声明附加限制 |
 | 投入 2 | 水<br><code>game:waterportion</code> | 2 升 | 未声明附加限制 |
 | 产物 | 堆肥土<br><code>game:compost</code> | 1 | 未声明附加限制 |
 
@@ -62,6 +63,7 @@
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 1 | 按标签匹配<br><code>bark-tannin</code> | 1 | 未声明附加限制 |
 | 投入 2 | 弱单宁<br><code>game:weaktanninportion</code> | 1 升 | 未声明附加限制 |
 | 产物 | 强单宁<br><code>game:strongtanninportion</code> | 1 升 | 未声明附加限制 |
 
@@ -73,6 +75,7 @@
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 1 | 按标签匹配<br><code>bark-tannin-dry</code> | 1 | 未声明附加限制 |
 | 投入 2 | 弱单宁<br><code>game:weaktanninportion</code> | 1 升 | 未声明附加限制 |
 | 产物 | 强单宁<br><code>game:strongtanninportion</code> | 1 升 | 未声明附加限制 |
 
@@ -84,6 +87,7 @@
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 1 | 按标签匹配<br><code>bark-tannin-crushed</code> | 1 | 未声明附加限制 |
 | 投入 2 | 弱单宁<br><code>game:weaktanninportion</code> | 2 升 | 未声明附加限制 |
 | 产物 | 强单宁<br><code>game:strongtanninportion</code> | 2 升 | 未声明附加限制 |
 
@@ -178,6 +182,7 @@
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 1 | 按标签匹配<br><code>bark-tannin</code> | 1 | 未声明附加限制 |
 | 投入 2 | 水<br><code>game:waterportion</code> | 1 升 | 未声明附加限制 |
 | 产物 | 弱单宁<br><code>game:weaktanninportion</code> | 1 升 | 未声明附加限制 |
 
@@ -189,6 +194,7 @@
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 1 | 按标签匹配<br><code>bark-tannin-dry</code> | 1 | 未声明附加限制 |
 | 投入 2 | 水<br><code>game:waterportion</code> | 1 升 | 未声明附加限制 |
 | 产物 | 弱单宁<br><code>game:weaktanninportion</code> | 1 升 | 未声明附加限制 |
 
@@ -200,6 +206,7 @@
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 1 | 按标签匹配<br><code>bark-tannin-crushed</code> | 1 | 未声明附加限制 |
 | 投入 2 | 水<br><code>game:waterportion</code> | 2 升 | 未声明附加限制 |
 | 产物 | 弱单宁<br><code>game:weaktanninportion</code> | 2 升 | 未声明附加限制 |
 
@@ -710,6 +717,7 @@ S
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：0 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:metalplate-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -774,6 +782,8 @@ PSP
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：0 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：0 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:metalplate-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
@@ -849,6 +859,7 @@ SN_
 | 投入 B | 变体材料（按代码匹配）<br><code>game:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:metalplate-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：0 |
 | 产物 | 名称未汉化（见物品代码）<br><code>chopper-frame-north</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False；网格宽度：3；网格高度：3。
@@ -910,6 +921,7 @@ SHS
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：0 |
 | 投入 D | 劈柴机斧头半块<br><code>chopperheadhalf-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 变体材料（按代码匹配）<br><code>chopperhead-{metal}</code> | 1 | 未声明附加限制 |
 
@@ -962,6 +974,7 @@ _D_
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 A | 斧头<br><code>tool-axe</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 L | 名称未汉化（见物品代码）<br><code>game:log-placed-oak-ud</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 劈柴墩<br><code>choppingblock</code> | 1 | 未声明附加限制 |
 
@@ -1076,6 +1089,7 @@ TC
 | --- | --- | --- | --- |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:metalplate-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：0 |
 | 产物 | 剥皮机刀盘<br><code>debarkerdisc</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
@@ -1130,8 +1144,10 @@ _H_
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 C | 凿子<br><code>tool-chisel</code> | 未声明；按配方类型判定 | 工具；耐久消耗：0 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:metalplate-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：0 |
 | 产物 | 剥皮机驱动<br><code>debarkerdrive</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False；网格宽度：3；网格高度：3。
@@ -1203,6 +1219,7 @@ NH_
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:metalplate-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：0 |
 | 产物 | 剥皮机进料机构<br><code>debarkerfeed</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False；网格宽度：3；网格高度：3。
@@ -1267,6 +1284,7 @@ P_P
 | 投入 N | 变体材料（按代码匹配）<br><code>game:metalnailsandstrips-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:metalplate-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：0 |
 | 产物 | 名称未汉化（见物品代码）<br><code>debarker-frame-north</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 配方开关：False；网格宽度：3；网格高度：3。
@@ -1333,6 +1351,7 @@ BSB
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 K | 剥皮机刀片<br><code>debarkerknifeblank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：0 |
 | 产物 | 变体材料（按代码匹配）<br><code>debarkerknife-{metal}</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：2。
@@ -1687,6 +1706,7 @@ H	F
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 B | 树皮纤维<br><code>bark-fiber</code> | 2 | 未声明附加限制 |
 | 产物 | 绳索捆<br><code>game:rope</code> | 1 | 未声明附加限制 |
 
 **加工条件：** 网格宽度：3；网格高度：1。
@@ -1778,6 +1798,7 @@ SRS
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:metalbit-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 S | 变体材料（按代码匹配）<br><code>game:sawblade-*</code> | 未声明；按配方类型判定 | 允许变体：['copper', 'tinbronze', 'bismuthbronze', 'blackbronze', 'gold', 'silver', 'iron', 'meteoriciron', 'steel'] |
 | 产物 | 变体材料（按代码匹配）<br><code>sawmillblade-{metal}</code> | 1 | 未声明附加限制 |
 
@@ -1845,6 +1866,7 @@ B_B
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
+| 投入 W | 锯<br><code>tool-saw</code> | 未声明；按配方类型判定 | 工具 |
 | 投入 R | 绳索捆<br><code>game:rope</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 G | 生锈齿轮<br><code>game:gear-rusty</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 产物 | 锯木机滑架<br><code>sawmillcarriage</code> | 1 | 未声明附加限制 |
@@ -1957,6 +1979,7 @@ PNP
 
 | 用途／格位符号 | 材料或产物 | 数量 | 工具与变体限制 |
 | --- | --- | --- | --- |
+| 投入 H | 锤<br><code>tool-hammer</code> | 未声明；按配方类型判定 | 工具；耐久消耗：0 |
 | 投入 M | 树脂<br><code>game:resin</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 P | 变体材料（按代码匹配）<br><code>game:plank-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |
 | 投入 B | 变体材料（按代码匹配）<br><code>game:supportbeam-*</code> | 未声明；按配方类型判定 | 未声明附加限制 |

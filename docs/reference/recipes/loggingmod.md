@@ -17,8 +17,4 @@
 多余的木棍可以放进 [handbook://block-loggingmod:stickstorage] 木棍储存架。松树、金合欢树等含有树脂的树干，可放在 [handbook://block-loggingmod:resinrack-fire-north] 树干加热架上收集树脂。要存放更多树干，可以做 [handbook://block-loggingmod:trunksling-north] 树干吊带。装有 Carry On 模组时，还可以把装好树干的吊带背在背上。
 
 进入铜器时代后，建造标准 [handbook://block-loggingmod:sawhorsestandard-oak-copper-north] 锯木架，可以锯出更多木板和去皮原木。到了铁器时代， [handbook://block-loggingmod:sawhorseadvanced-oak-north] 高级锯木架和 [handbook://block-loggingmod:advancedsplittinglog-oak] 高级劈柴桩的出材率最高。你还可以建造 [handbook://block-loggingmod:trunkstorage-oak-empty-north] 树干储物架，将树干装上帆船或 Cartwright 模组的货车运输。
-
-## 配方清单
-
-每个折叠项保留完整配方；`ingredients` 是投入，`output` 是产物，`pattern` 是网格或逐层锻造/陶塑图。
 <!-- generated:end -->

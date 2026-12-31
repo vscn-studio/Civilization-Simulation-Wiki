@@ -7,6 +7,8 @@ def asset_help(path):
     group = directory.split('/')[0]
     if filename == 'configlib-patches.json':
         return '定义上表的设置、默认值、可选区间及应用到游戏资源的补丁。'
+    if path == 'assets/craftablelocusts/config/imm.json':
+        return '定义模组管理器可调整的机械蝗虫零件平均掉落量及寻宝商人的交易参数。'
     if filename == 'imm.json':
         return 'Configuration 声明供模组管理界面识别的配置入口。玩家选项与实际值见本页实例配置。'
     if group in ('weatherevents', 'weatherpatterns', 'windpatterns'):
@@ -61,17 +63,15 @@ def asset_help(path):
         'infusions':'定义草药效果、发酵、调配、陈化及制作参数。',
         'medicinals':'定义药物类别、药剂效果、制作材料及相关成长参数。',
         'smokeables':'定义烟草、烟斗、香类和咀嚼物品的效果与使用参数。',
-        'coverage':'将整合包模组关联到科技树卡片，并记录其目录角色与说明。',
-        'tree':'定义科技树主题、卡片连线、目标、提示和关联代码。',
+        'starter':'未安装自定义任务书时生成的示例内容，包含章节、目标、关联代码和多语言教程。',
+        'commands-zh-cn':'任务书内指令清单的中文说明，仅用于显示。',
+        'calibers':'按游戏内口径类别定义弹药与配件的匹配参数。',
         'recipe-domains':'列出生存指南配方索引收录的资源域。',
         'seraphguide/workshops':'定义手册制作演示及其步骤、材料、动作和结果。',
         'limeproducing':'定义可用于煅烧生石灰的石块代码模式。',
         'barkdrops':'按树种定义树皮采集时可获得的材料与概率。',
         'chapters':'定义生存指南章节及其包含的模组、手册页和配方。',
-        'default':'定义 SheyderMod 各项默认图形效果参数。',
         'news':'模组附带的版本与更新摘要元数据。',
-        'nil':'定义 SheyderMod 的图形效果配置值。',
-        'performance':'定义 SheyderMod 的性能档图形效果配置值。',
         'drum-durations':'以打击乐音符编号为键，值为该音符的声音持续时间。',
         'package-record':'schemaVersion 标记结构，modId 与 packageVersion 标记汉化包，entries 记录所收录翻译。由更新器维护。',
         'refrigerants':'按冰类物品代码映射制冷设备使用的冷却值。',

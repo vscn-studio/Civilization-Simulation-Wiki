@@ -4,7 +4,11 @@
 
 ## 从修路到建房
 
-先用[铲子和锄头](/guide/tools#ground)整平路基，接着用[生存配方](/guide/tools#materials)做门和屋脊梁。重复建造同样的房屋时，用[蓝图工作台](/guide/tools#blueprint)保存一栋样板房，按缺料清单备料。需要试做设备时，在[实操教程](/guide/workshops)里查找设备与材料的加工步骤。
+先用[铲子和锄头](/guide/tools#ground)整平路基，接着用[生存配方](/guide/tools#materials)做门和屋脊梁。需要石材时可以用[火烧采石](/pack/camp#quarry)，或按[采石工艺](/reference/recipes/stonequarryrepckfipil)准备工具。需要试做设备时，在[实操教程](/guide/workshops)里查找设备与材料的加工步骤。
+
+## 组装机械蝗虫
+
+从不同种类的蝗虫收集零件，准备蝗虫灯、头、6 件肢体、4 件内部零件、烙铁和扳手。把灯放在上排中间、头放在下排中间，两侧肢体各放 3 件。另一条配方要求 `tinkerer` 特质。见[完整摆放与工具损耗](/reference/recipes/craftablelocusts)。
 
 ## 已安装资源能做什么
 

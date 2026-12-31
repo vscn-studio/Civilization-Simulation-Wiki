@@ -202,8 +202,4 @@ VS 屋顶模组：配方
 - 1 组铁钉子和垫片 metalnailsandstrips-iron，副手持锤 hammer-copper&#124;hammer-tinbronze&#124;hammer-bismuthbronze&#124;hammer-blackbronze&#124;hammer-gold&#124;hammer-silver&#124;hammer-iron&#124;hammer-meteoriciron&#124;hammer-steel
 
 同一步骤需要多种材料时，第一种是主材料，须放在快捷栏当前选中的格子里并拿在手上。
-
-## 配方清单
-
-每个折叠项保留完整配方；`ingredients` 是投入，`output` 是产物，`pattern` 是网格或逐层锻造/陶塑图。
 <!-- generated:end -->

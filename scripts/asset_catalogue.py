@@ -6,7 +6,7 @@ from functools import lru_cache
 from pathlib import Path
 from wiki_content import write_generated, prune_generated
 from public_content import public_food_data, pack_handbook
-from recipe_presentation import display_name, recipe_summary
+from recipe_presentation import bed_disassembly, display_name, recipe_summary
 from nutrition_catalogue import build_catalogue, expand_variants, compact_catalogue
 from site_catalogue import GROUPS
 
@@ -87,6 +87,23 @@ def plain_rich(text):
     # Preserve inline item references as readable codes, without rendering game markup as HTML.
     text=re.sub(r'<(?:itemstack|a)\b[^>]*(?:code|href)=["\']([^"\']+)["\'][^>]*>',r' [\1] ',text,flags=re.I)
     return html.unescape(re.sub('<[^>]+>','',text))
+
+def write_calibrations(profiles):
+    """Keep the developer reference in sync with the searchable pack data."""
+    lines = [f'共 **{len(profiles)}** 条校准记录。同一行的多个代码共享一组数值。水分、能量和营养成分均按每 100 克列出，液体实际饮用量按密度和体积换算。', '',
+             '| 代码 | 置信度 | 每份克数 | 水 g/100g | 能量 kJ/100g | 碳水/蛋白/脂肪/纤维 g/100g | 微量字段（每100g） |',
+             '| --- | --- | ---: | ---: | ---: | --- | --- |']
+    for p in profiles:
+        def number(n):
+            return '未声明' if n is None else format(n, '.10g')
+        confidence = {'high':'高', 'medium':'中', 'low':'低'}.get(p.get('Confidence'), '未声明')
+        macros = '/'.join(number(p['Per100G'].get(k)) for k in ('carbohydrate','protein','fat','fiber'))
+        micro = '；'.join(f'{k}={number(v)}' for k,v in p['MicroPer100G'].items())
+        cells = ['`'+esc(', '.join(p['Codes']))+'`', confidence, number(p.get('PortionG')),
+                 number(p.get('WaterGPer100G')), number(p.get('EnergyKJPer100G')), macros, esc(micro)]
+        lines.append('| '+' | '.join(cells)+' |')
+    write('docs/develop/food-calibration.md', '\n'.join(lines))
+
 
 def main():
     from progression import generate
@@ -184,6 +201,7 @@ def main():
             food_bytes=archive.read(food_path)
     food_config=json.loads(food_bytes.decode('utf-8-sig'))
     calibrations=food_config['Foods']
+    write_calibrations(calibrations)
     for row in foods:
         row['calibrations']=[i for i,f in enumerate(calibrations) if any(match(c,p) for c in row['codes'] for p in f.get('Codes',[]))]
     public=ROOT/'docs/public/data'; public.mkdir(parents=True,exist_ok=True)
@@ -223,17 +241,27 @@ def main():
                 lines += ['本章节在当前可读取语言资源中没有中文正文。相关材料和加工条件可在下方中文配方摘要查询；原文保留供核对。','','<details><summary>查看手册原文与来源</summary>','']
             lines += [f'来源：`{m["file"]}`。','', '\n\n'.join(esc(p.strip()) for p in m['body'].split('\n') if p.strip()),'']
             if not localized: lines += ['</details>','']
-        lines.extend(['## 配方清单','','每个折叠项保留完整配方；`ingredients` 是投入，`output` 是产物，`pattern` 是网格或逐层锻造/陶塑图。',''])
+        if rec:
+            lines.extend(['## 配方清单','','每个折叠项保留完整配方；`ingredients` 是投入，`output` 是产物，`pattern` 是网格或逐层锻造/陶塑图。',''])
         for a in rec:
-            outputs=[]
-            for pointer,v in walk(a['data']):
-                if pointer.lower().endswith('/output') and isinstance(v,dict): outputs.append(v.get('code',''))
-            names=[display_name(str(code),a['domain'],langs) for code in dict.fromkeys(outputs)]
-            label='、'.join(dict.fromkeys(names)) or '特殊配方'
-            lines.extend([f'<details><summary>{esc(label)} · {esc(Path(a["file"]).stem)}</summary>',''])
-            lines.extend(recipe_summary(a['data'],a['domain'],langs))
+            stem = Path(a['file']).stem
+            disassembly = slug == 'modularbeds' and stem == 'framedisassembly'
+            if disassembly:
+                lines.extend(['### 拆解床架 {#disassembly}', ''])
+                lines.extend(bed_disassembly(a['data'], langs))
+            else:
+                outputs=[]
+                for pointer,v in walk(a['data']):
+                    if pointer.lower().endswith('/output') and isinstance(v,dict): outputs.append(v.get('code',''))
+                names=[display_name(str(code),a['domain'],langs) for code in dict.fromkeys(outputs)]
+                label='、'.join(dict.fromkeys(names)) or '特殊配方'
+                lines.extend([f'<details><summary>{esc(label)} · {esc(stem)}</summary>',''])
+                lines.extend(recipe_summary(a['data'],a['domain'],langs))
             lines.extend(['<details><summary>技术说明：完整配方与资源路径</summary>','',f'来源：`{a["file"]}`','',
-                '```json',json.dumps(a['data'],ensure_ascii=False,indent=2),'```','','</details>','','</details>',''])
+                '```json',json.dumps(a['data'],ensure_ascii=False,indent=2),'```','','</details>',''])
+            if not disassembly:
+                lines.extend(['</details>',''])
+
         write(f'docs/reference/recipes/{slug}.md','\n'.join(lines)+'\n')
     unavailable = [e for e in errors if any('/'+folder+'/' in e['file'].lower() for folder in ('recipes','itemtypes','blocktypes'))]
     if unavailable:

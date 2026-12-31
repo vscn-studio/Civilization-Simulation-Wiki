@@ -60,19 +60,22 @@ assert.deepEqual(pages('docs/mods/entries'),slugs)
 assert.deepEqual(Object.keys(settings).sort(),slugs)
 const selfDeveloped = read('docs/core/index.md')
 for (const id of ['vsscsmod','vsslssmod','vsscpmod','vssttmod','vssamod','seraphguide','seraphguidepackage',
-  'simplevoicechat','vscnlangpack','vscnlangpackupdater','buildwright','vsdirector','seraphstatushud',
+  'simplevoicechat','vscnlangpack','vscnlangpackupdater','betterbonfires','immersivemapsapi','vsdirector','seraphstatushud',
   'offlinenospoil','vscngroundworks','survivalcomplements']) {
   assert(slugs.includes(id) && selfDeveloped.includes('/mods/entries/'+id+')'), 'Project missing from core index: '+id)
 }
 for (const [page, countPattern, rowPattern] of [
-  ['technology', /共 (\d+) 项技术/, /^\| .*?<br>/gm],
-  ['achievements', /包内 (\d+) 项/, /^\| .*?<br><code>/gm],
+  ['technology', /共 (\d+) 张卡片/, /^\| .*?<br>/gm],
+  ['achievements', /筛选出 \*\*(\d+) 项/, /^\| .*?<br><code>/gm],
   ['workshops', /筛选了 (\d+) 个实操示范/, /^### /gm]
 ]) {
   const article = read('docs/guide/'+page+'.md')
   const count = Number(article.match(countPattern)?.[1])
   assert(count>0 && article.match(rowPattern)?.length===count, page+' row count')
 }
+assert.equal(read('docs/develop/food-calibration.md').split('<!-- generated:start -->')[1]
+  .split('<!-- generated:end -->')[0].match(/^\| `/gm).length, data.calibrations.length)
+assert.deepEqual(settings.immersivemapsapi.files, ['immersivemapsapi-client.json','immersivemapsapi-server.json'])
 assert(!settings.vsscpmod.files.includes('vsscpmod-quarry-carry.json'))
 assert(!read('docs/guide/metric-sources.md').includes('石板负重'))
 assert(Object.keys(commandBook).every(id=>slugs.includes(id)))
